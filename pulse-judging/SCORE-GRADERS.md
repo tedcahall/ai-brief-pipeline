@@ -2,20 +2,21 @@
 
 Which judge grades hardest and which grades easiest. Each number is the average score a judge gave across all models that day; lower means a harder grader.
 
-## Overall (30 judged days, 10-28 to 11-29)
+## Overall (31 judged days, 10-28 to 11-30)
 
 | Rank (hardest first) | Judge | Avg grade | Days hardest | Days easiest |
 |---|---|---|---|---|
-| 1 | astra | **2.72** | 17 | 0 |
-| 2 | dsflash | **2.83** | 9 | 0 |
+| 1 | astra | **2.73** | 17 | 0 |
+| 2 | dsflash | **2.82** | 10 | 0 |
 | 3 | grok | **2.96** | 2 | 1 |
 | 4 | opus | **2.99** | 2 | 1 |
-| 5 | glm | **3.42** | 0 | 28 |
+| 5 | glm | **3.41** | 0 | 29 |
 
 ## By day
 
 | Date | opus | glm | astra | grok | dsflash | Hardest | Easiest | Spread |
 |---|---|---|---|---|---|---|---|---|
+| 11-30 | 3.00 | 3.32 | 2.80 | 2.98 | 2.70 | dsflash | glm | 0.62 |
 | 11-29 | 2.98 | 3.30 | 2.78 | 2.67 | 2.85 | grok | glm | 0.63 |
 | 11-28 | 2.98 | 3.59 | 2.65 | 3.13 | 2.83 | astra | glm | 0.94 |
 | 11-27 | 3.07 | 3.26 | 2.78 | 3.09 | 3.02 | astra | glm | 0.48 |
