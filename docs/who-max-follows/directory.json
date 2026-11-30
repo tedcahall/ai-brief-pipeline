@@ -1,6 +1,6 @@
 {
   "title": "Who Max Follows",
-  "profile_snapshot_at": "2026-11-22T14:32:23.424612+00:00",
+  "profile_snapshot_at": "2026-11-30T15:33:46.774851+00:00",
   "accounts": [
     {
       "id": "61559439",
@@ -452,9 +452,21 @@
       "companies": [
         "NVIDIA"
       ],
-      "bio": "Founder of NVIDIA",
+      "bio": "Founder and CEO of NVIDIA",
       "location": "Santa Clara",
-      "entities": {}
+      "entities": {
+        "url": {
+          "urls": [
+            {
+              "display_url": "nvidianews.nvidia.com/bios/jensen-hu…",
+              "end": 23,
+              "expanded_url": "https://nvidianews.nvidia.com/bios/jensen-huang",
+              "start": 0,
+              "url": "https://t.co/kWCNU4aFyt"
+            }
+          ]
+        }
+      }
     },
     {
       "id": "1605",
@@ -762,28 +774,9 @@
       "companies": [
         "Mistral AI"
       ],
-      "bio": "Frontier AI in your hands. Get work done with @MistralVibe at https://t.co/JsGnCVMUFq.",
+      "bio": "Frontier AI in your hands.",
       "location": "Paris, France",
-      "entities": {
-        "description": {
-          "mentions": [
-            {
-              "end": 58,
-              "start": 46,
-              "username": "MistralVibe"
-            }
-          ],
-          "urls": [
-            {
-              "display_url": "mistr.al/vibe",
-              "end": 85,
-              "expanded_url": "http://mistr.al/vibe",
-              "start": 62,
-              "url": "https://t.co/JsGnCVMUFq"
-            }
-          ]
-        }
-      }
+      "entities": {}
     },
     {
       "id": "1995710751097659392",
@@ -1419,20 +1412,9 @@
       "companies": [
         "DAIR.AI"
       ],
-      "bio": "Democratizing AI research, education, and technologies. Learn about AI Agents for FREE at https://t.co/HHXg8rryu4",
+      "bio": "Democratizing AI research, education, and technologies. Building and measuring frontier intelligence.",
       "location": "",
       "entities": {
-        "description": {
-          "urls": [
-            {
-              "display_url": "academy.dair.ai/courses/elemen…",
-              "end": 113,
-              "expanded_url": "https://academy.dair.ai/courses/elements-of-ai-agents",
-              "start": 90,
-              "url": "https://t.co/HHXg8rryu4"
-            }
-          ]
-        },
         "url": {
           "urls": [
             {
@@ -1440,7 +1422,7 @@
               "end": 23,
               "expanded_url": "https://www.dair.ai/",
               "start": 0,
-              "url": "https://t.co/lkqPZtMU5s"
+              "url": "https://t.co/lkqPZtMmfU"
             }
           ]
         }
@@ -2325,7 +2307,7 @@
       "companies": [
         "Google"
       ],
-      "bio": "Kubernetes at Google. Simplicity and optimism. Personal opinions. 🇺🇸🇪🇺",
+      "bio": "ML/AI systems at Google. Simplicity and optimism. Personal opinions. 🇺🇸🇪🇺",
       "location": "San Francisco, CA",
       "entities": {
         "url": {
@@ -3037,7 +3019,7 @@
       "name": "Marc Andreessen 🇺🇸",
       "name_unverified": false,
       "companies": [],
-      "bio": "You’re not talking to someone who woke up a loser. That loser attitude, that loser premise makes no sense to me.",
+      "bio": "We have to protect our geniuses.",
       "location": "Menlo Park, CA",
       "entities": {
         "url": {
@@ -3307,9 +3289,18 @@
       "name": "Riley Brown",
       "name_unverified": false,
       "companies": [],
-      "bio": "Founder, YouTuber, Investor\nReach out: riley@rakugomedia.com\nMy Newsletter ⬇️",
+      "bio": "Founder, YouTuber, Investor\nReach out: riley@rakugomedia.com\nBuilding @v2video\nMy Newsletter ⬇️",
       "location": "Brooklyn",
       "entities": {
+        "description": {
+          "mentions": [
+            {
+              "end": 78,
+              "start": 70,
+              "username": "v2video"
+            }
+          ]
+        },
         "url": {
           "urls": [
             {
@@ -3994,6 +3985,28 @@
               "expanded_url": "http://arcfront.ai",
               "start": 0,
               "url": "https://t.co/oRROyefXHB"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "1706770561903497216",
+      "handle": "METR_Evals",
+      "name": "METR",
+      "name_unverified": false,
+      "companies": [],
+      "bio": "We work to scientifically measure whether and when AI systems might threaten catastrophic harm to society. Nonprofit.",
+      "location": "Berkeley, CA",
+      "entities": {
+        "url": {
+          "urls": [
+            {
+              "display_url": "metr.org",
+              "end": 23,
+              "expanded_url": "http://metr.org",
+              "start": 0,
+              "url": "https://t.co/wkntk3GH8E"
             }
           ]
         }
