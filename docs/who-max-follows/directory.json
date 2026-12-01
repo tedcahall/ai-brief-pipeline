@@ -1,6 +1,6 @@
 {
   "title": "Who Max Follows",
-  "profile_snapshot_at": "2026-11-30T21:32:28.647255+00:00",
+  "profile_snapshot_at": "2026-12-01T21:08:09.861969+00:00",
   "accounts": [
     {
       "id": "61559439",
@@ -3289,7 +3289,7 @@
       "name": "Riley Brown",
       "name_unverified": false,
       "companies": [],
-      "bio": "Founder, YouTuber, Investor\nReach out: riley@rakugomedia.com\nBuilding @v2video\nMy Newsletter ⬇️",
+      "bio": "YouTuber, Founder, Investor\nReach out: riley@rakugomedia.com\nBuilding @v2video\nMy Newsletter ⬇️",
       "location": "Brooklyn",
       "entities": {
         "description": {
@@ -3760,11 +3760,16 @@
       "companies": [
         "SpaceX"
       ],
-      "bio": "cursor & @bot at @spacexsi",
+      "bio": "@build & @bot at @spacexsi",
       "location": "san francisco",
       "entities": {
         "description": {
           "mentions": [
+            {
+              "end": 6,
+              "start": 0,
+              "username": "build"
+            },
             {
               "end": 13,
               "start": 9,
@@ -3784,7 +3789,7 @@
               "end": 23,
               "expanded_url": "http://palmer.gg/links",
               "start": 0,
-              "url": "https://t.co/05Ww1L68QF"
+              "url": "https://t.co/05Ww1L6GGd"
             }
           ]
         }
@@ -4092,6 +4097,39 @@
               "expanded_url": "http://situational-awareness.ai",
               "start": 0,
               "url": "https://t.co/XSH2wseW3E"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "751545566778171392",
+      "handle": "cerebras",
+      "name": "Cerebras",
+      "name_unverified": false,
+      "companies": [],
+      "bio": "The world's fastest AI inference and training.\nTry the latest open models at: https://t.co/jREGhLI2nj",
+      "location": "Sunnyvale, CA",
+      "entities": {
+        "description": {
+          "urls": [
+            {
+              "display_url": "inference.cerebras.ai",
+              "end": 101,
+              "expanded_url": "https://inference.cerebras.ai/",
+              "start": 78,
+              "url": "https://t.co/jREGhLI2nj"
+            }
+          ]
+        },
+        "url": {
+          "urls": [
+            {
+              "display_url": "cerebras.ai",
+              "end": 23,
+              "expanded_url": "https://www.cerebras.ai/",
+              "start": 0,
+              "url": "https://t.co/SUREW9ZthN"
             }
           ]
         }
