@@ -1,6 +1,6 @@
 # API Prices — Models in the AI Brief Comparison
 
-**Rate-card date: Saturday, November 28, 2026 · 24 models · All prices in US dollars per 1 million tokens.**
+**Rate-card date: Tuesday, December 1, 2026 · 24 models · All prices in US dollars per 1 million tokens.**
 
 A readable reference to the saved API pricing used for our model comparisons. Prices describe token categories—not the cost of a finished briefing. For measured run costs, see [token-costs](../token-costs/).
 
@@ -16,8 +16,8 @@ Models are listed alphabetically by their full versioned report IDs. Each distin
 | [deepseek-v4-pro](https://api-docs.deepseek.com/quick_start/pricing/) | Off-peak | $0.66 | $1.98 | $0.022 | — | 2026-10-29 |
 | [fable-5-1](https://platform.claude.com/docs/en/about-claude/pricing) | Standard | $10 | $50 | $0.25 | $12.5 (5m); $20 (1h) | 2026-11-08 |
 | [fable-5-2](https://platform.claude.com/docs/en/about-claude/pricing) | Standard | $8 | $40 | $0.2 | $10 (5m); $16 (1h) | 2026-11-10 |
-| [gemini-4-argon](https://aistudio.google.com/docs/pricing) | Introductory Standard | $2 | $10 | $0.1 | — | 2026-11-08 |
-| [gemini-4-carbon](https://aistudio.google.com/docs/pricing) | Introductory Standard | $2 | $10 | $0.1 | — | 2026-11-11 |
+| [gemini-4-argon](https://aistudio.google.com/docs/pricing) | Standard | $4 | $20 | $0.2 | — | 2026-12-01 |
+| [gemini-4-carbon](https://aistudio.google.com/docs/pricing) | Standard | $4 | $20 | $0.2 | — | 2026-12-01 |
 | [gemini-4-hydrogen](https://aistudio.google.com/docs/pricing) | Standard | $1.50 | $7.50 | $0.075 | — | 2026-11-13 |
 | [gemini-4-neon](https://aistudio.google.com/docs/pricing) | Standard | $3 | $15 | $0.15 | Not separately listed | 2026-11-18 |
 | [glm-5-3](https://docs.z.ai/guides/overview/pricing) | Z.AI direct | $1.4 | $4.4 | $0.26 | — | 2026-10-29 |
@@ -59,8 +59,8 @@ Models are listed alphabetically by their full versioned report IDs. Each distin
 - **DeepSeek:** Peak applies Monday–Friday, 01:00–04:00 and 06:00–10:00 UTC, excluding Chinese public holidays; all other times are off-peak. The card flags a model-version discrepancy between provider materials, so execution identity must be checked before attributing a direct-endpoint run.
 - **Qwen 3.8:** Both saved regional schedules and both cache-read modes are shown. Run-cost reports use the higher regional estimate conservatively; this does not establish the actual execution region. Do not mix implicit and explicit cache rates.
 - **Qwen4 Max:** The exact comparison route is OpenRouter / Alibaba (`qwen/qwen4-max`, canonical endpoint `qwen/qwen4-max-20261115`), with **$1.425/$4.275/$0.07125/$1.78125** input/output/cache-read/cache-write rates per million tokens (lowered 5% on November 17, 2026 from $1.50/$4.50/$0.075/$1.875). These are OpenRouter API list rates, not provider-billed charges or subscription costs. The endpoint reports no implicit caching; cache-write TTL is unspecified, so no 5-minute or 1-hour price is inferred. [Alibaba direct documentation](https://www.alibabacloud.com/help/en/model-studio/qwen4-max) confirms thinking and non-thinking pricing through 1M input tokens and output includes chain of thought plus answer. Direct Global/Beijing input/output prices are $1.413/$4.24, which are not the prices for this OpenRouter route.
-- **Gemini Argon:** The table shows Standard pricing through November 30, 2026. Starting December 1, 2026, Standard input/output/implicit-cache rates are **$4/$20/$0.20** per million tokens. Batch and Flex are **$1/$5/$0.05** currently, then **$2/$10/$0.10**; Priority is **$3.60/$18/$0.18** currently, then **$7.20/$36/$0.36**. Cache read refers to implicit caching; explicit caching is not supported. Scheduled prices are not current rates.
-- **Gemini Carbon:** The table shows Standard pricing through November 30, 2026. Starting December 1, 2026, Standard input/output/implicit-cache rates are **$4/$20/$0.20** per million tokens. Batch and Flex are **$1/$5/$0.05** currently, then **$2/$10/$0.10**; Priority is **$3.60/$18/$0.18** currently, then **$7.20/$36/$0.36**. Output includes thinking tokens. Implicit caching only; explicit caching is unsupported. No free tier. Scheduled prices are not current rates.
+- **Gemini Argon:** Introductory pricing ended November 30, 2026. Standard input/output/implicit-cache rates are **$4/$20/$0.20** per million tokens as of December 1, 2026. Batch and Flex are **$2/$10/$0.10**; Priority is **$7.20/$36/$0.36**. Cache read refers to implicit caching; explicit caching is not supported. The earlier $2/$10/$0.10 introductory row is retained in the history JSON only.
+- **Gemini Carbon:** Introductory pricing ended November 30, 2026. Standard input/output/implicit-cache rates are **$4/$20/$0.20** per million tokens as of December 1, 2026. Batch and Flex are **$2/$10/$0.10**; Priority is **$7.20/$36/$0.36**. Output includes thinking tokens. Implicit caching only; explicit caching is unsupported. No free tier. The earlier $2/$10/$0.10 introductory row is retained in the history JSON only.
 - **Gemini Hydrogen:** Standard input/output/implicit-cache rates are **$1.50/$7.50/$0.075** per million tokens. Batch and Flex: **$0.75/$3.75/$0.0375**; Priority: **$2.70/$13.50/$0.135**. Output includes thinking tokens; implicit caching only. Contributor private preview is invite-only, uses content to improve Google products, and has the same rates as Batch/Flex. Tool fees excluded.
 - **Gemini Neon:** Standard input/output/implicit-cache rates: **$3/$15/$0.15** per million tokens. Batch and Flex: **$1.50/$7.50/$0.075**; Priority: **$5.40/$27/$0.27**. Output includes thinking tokens; implicit caching only, explicit caching unsupported. No free tier. Tool fees excluded.
 - **Cache writes:** “—” means a separate rate was not verified in the saved card, not that writing or storage is free. Durations describe the cache lifetime. Select the applicable lifetime before calculating a cost.
@@ -75,15 +75,15 @@ GPT-6.2 Astra and GPT-6.2 Sol are separate new entries; GPT-6 Astra and GPT-6.1 
 
 ## Freshness and provenance
 
-GLM-5.4 remains a Ted-authorized manual addition using GLM-5.3 proxy rates; the November 29 daily verification covers it as a preserved override, not a verified provider price. Current snapshot: `2026-11-28T080209145863Z/api-pricing.json`; SHA-256: `eacbddf7e501e3400ca7c3bf16dbd9eb2f9c69854ce09d2a1dcc06485c5aad90`.
+GLM-5.4 remains a Ted-authorized manual addition using GLM-5.3 proxy rates; today's daily verification covers it as a preserved override, not a verified provider price. Current snapshot: `2026-12-01T080238073594Z/api-pricing.json`; SHA-256: `c041885907c5ac59305963b454aee22ae4eb3a72033c4cbf690dccc4c312a2b1`.
 
-This document reflects the saved pricing JSON. The daily verification for Monday, November 30, 2026 (08:05 UTC) checked all 24 models (23 verified at their official sources plus the preserved GLM-5.4 override) across 15 freshly captured official sources. All numeric rates and applicability conditions were unchanged, so no new bundle was published and the current snapshot remains `2026-11-28T080209145863Z/api-pricing.json`. November 30 is the final day of the $2/$10/$0.10 introductory Argon and Carbon rates; the already-recorded $4/$20/$0.20 schedules start December 1, 2026, and are expected to be observed by the next daily run.
+This document reflects the saved pricing JSON. The daily verification for Tuesday, December 1, 2026 (08:02 UTC) checked all 24 models (23 verified at their official sources plus the preserved GLM-5.4 override) across 15 freshly captured official sources. It observed that the Gemini 4 Argon and Gemini 4 Carbon introductory $2/$10/$0.10 rates ended November 30, 2026, and published the now-current Standard $4/$20/$0.20 rates in bundle `2026-12-01T080238073594Z`. All other models were unchanged.
 
-- **Daily check:** `2026-11-30T08:05:45.607130+00:00`; status: `unchanged`; 24 models (23 verified, 1 preserved GLM-5.4 override), 15 sources; no numeric rate or condition changes. Prior check `2026-11-29T08:03:00.053415+00:00` (status: `unchanged`); `2026-11-28T08:02:09.145803+00:00` (status: `changed`, condition-only) recorded the Gemini 4 Carbon introductory end date, matching the Argon condition recorded on `2026-11-21`.
+- **Daily check:** `2026-12-01T08:02:38.073497+00:00`; status: `changed`; 24 models (23 verified, 1 preserved GLM-5.4 override), 15 sources; Gemini 4 Argon and Gemini 4 Carbon moved from introductory $2/$10/$0.10 to Standard $4/$20/$0.20 per million tokens (implicit caching only, effective December 1, 2026). Prior checks: `2026-11-30T08:05:45.607130+00:00` (unchanged), `2026-11-29T08:03:00.053415+00:00` (unchanged), `2026-11-28T08:02:09.145803+00:00` (condition-only change recording the Carbon introductory end date, matching Argon on `2026-11-21`).
 - **Qwen4 source:** `https://openrouter.ai/api/v1/models/qwen/qwen4-max/endpoints`, re-verified `2026-11-30T08:02:41Z` at $1.425/$4.275/$0.07125/$1.78125 per million tokens.
-- **Current verified snapshot:** `2026-11-28T080209145863Z/api-pricing.json`.
-- **Current verified SHA-256:** `eacbddf7e501e3400ca7c3bf16dbd9eb2f9c69854ce09d2a1dcc06485c5aad90`.
-- **Scheduled, not current:** the Google capture lists introductory Standard pricing for Gemini 4 Argon and Gemini 4 Carbon through November 30, 2026, with Standard $4/$20/$0.20 per million tokens starting December 1, 2026. The rate card records both introductory end dates; the tables keep the current introductory rates until an observed change.
+- **Current verified snapshot:** `2026-12-01T080238073594Z/api-pricing.json`.
+- **Current verified SHA-256:** `c041885907c5ac59305963b454aee22ae4eb3a72033c4cbf690dccc4c312a2b1`.
+- **Gemini scheduled change now in effect:** the official Google pricing page (captured `2026-12-01T08:01:06.774Z`) bills Gemini 4 Argon and Gemini 4 Carbon at Standard $4/$20/$0.20 per million tokens starting December 1, 2026; the introductory $2/$10/$0.10 tiers are retired and remain only in history.
 
 Model-name links in the table point to the pricing sources recorded in the JSON. Historical run-cost reports retain their original pricing basis; this reference does not retroactively reprice them.
 
