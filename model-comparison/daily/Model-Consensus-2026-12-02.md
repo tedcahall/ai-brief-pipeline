@@ -4,36 +4,37 @@
 
 | Rank | Model | Score | Headline | Stories | Tweets | Time |
 |---|---|---|---|---|---|---|
-| 1 | gemini-4-argon | 90 | 5 | 5/5 | 8/10 | 13m 49s |
-| 1 | gpt-6-1-sol | 90 | 5 | 5/5 | 8/10 | 5m 41s |
-| 1 | kimi-k3-1-pro | 90 | 5 | 5/5 | 8/10 | 7m 41s |
-| 1 | qwen-4-max | 90 | 5 | 5/5 | 8/10 | 12m 35s |
+| 1 | gpt-6-1-sol | 95 | 5 | 5/5 | 9/10 | 5m 41s |
+| 2 | gemini-4-argon | 90 | 5 | 5/5 | 8/10 | 13m 49s |
+| 2 | kimi-k3-1-pro | 90 | 5 | 5/5 | 8/10 | 7m 41s |
+| 2 | qwen-4-max | 90 | 5 | 5/5 | 8/10 | 12m 35s |
 | 5 | gemini-4-carbon | 86 | 5 | 4/5 | 9/10 | 24m 47s |
 | 5 | gemini-4-neon | 86 | 5 | 4/5 | 9/10 | 15m 40s |
+| 7 | gpt-6-astra | 81 | 5 | 4/5 | 8/10 | 4m 02s |
 | 7 | grok-4-7 | 81 | 5 | 4/5 | 8/10 | 10m 46s |
-| 8 | opus-5-5 | 77 | 5 | 3/5 | 9/10 | 4m 37s |
-| 9 | fable-5-2 | 76 | 5 | 4/5 | 7/10 | 5m 42s |
-| 9 | gpt-6-astra | 76 | 5 | 4/5 | 7/10 | 4m 02s |
-| 11 | minimax-m3-1-flash | 75 | 0 | 5/5 | 6/10 | 4m 00s |
-| 12 | qwen-3-8-max-0902 | 72 | 0 | 3/5 | 9/10 | 23m 16s |
-| 13 | fable-5-1 | 71 | 5 | 4/5 | 6/10 | 13m 20s |
-| 13 | gpt-6-1-terra | 71 | 5 | 4/5 | 6/10 | 4m 06s |
-| 13 | gpt-6-luna | 71 | 0 | 4/5 | 7/10 | 20m 36s |
-| 16 | gpt-6-2-astra | 70 | 5 | 5/5 | 4/10 | 5m 31s |
-| 17 | deepseek-v4-1-flash-1017 | 66 | 5 | 4/5 | 5/10 | 6m 49s |
-| 17 | gemini-4-hydrogen | 66 | 0 | 4/5 | 6/10 | 3m 53s |
-| 19 | gpt-6-2-sol | 62 | 5 | 3/5 | 6/10 | 7m 07s |
-| 20 | sonnet-5-5 | 61 | 5 | 4/5 | 4/10 | 3m 15s |
-| 21 | deepseek-v4-pro | 56 | 0 | 4/5 | 4/10 | 18m 15s |
-| 22 | haiku-5-5 | 52 | 5 | 3/5 | 4/10 | 5m 54s |
-| 23 | glm-5-3 | 47 | 0 | 3/5 | 4/10 | 5m 50s |
+| 9 | minimax-m3-1-flash | 80 | 0 | 5/5 | 7/10 | 4m 00s |
+| 10 | opus-5-5 | 77 | 5 | 3/5 | 9/10 | 4m 37s |
+| 11 | fable-5-1 | 76 | 5 | 4/5 | 7/10 | 13m 20s |
+| 11 | fable-5-2 | 76 | 5 | 4/5 | 7/10 | 5m 42s |
+| 11 | gpt-6-1-terra | 76 | 5 | 4/5 | 7/10 | 4m 06s |
+| 14 | gpt-6-2-astra | 75 | 5 | 5/5 | 5/10 | 5m 31s |
+| 15 | qwen-3-8-max-0902 | 72 | 0 | 3/5 | 9/10 | 23m 16s |
+| 16 | gemini-4-hydrogen | 71 | 0 | 4/5 | 7/10 | 3m 53s |
+| 16 | glm-5-4 | 71 | 0 | 4/5 | 7/10 | 3m 55s |
+| 16 | gpt-6-luna | 71 | 0 | 4/5 | 7/10 | 20m 36s |
+| 19 | gpt-6-2-sol | 67 | 5 | 3/5 | 7/10 | 7m 07s |
+| 20 | deepseek-v4-1-flash-1017 | 66 | 5 | 4/5 | 5/10 | 6m 49s |
+| 20 | sonnet-5-5 | 66 | 5 | 4/5 | 5/10 | 3m 15s |
+| 22 | deepseek-v4-pro | 56 | 0 | 4/5 | 4/10 | 18m 15s |
+| 23 | haiku-5-5 | 52 | 5 | 3/5 | 4/10 | 5m 54s |
+| 24 | glm-5-3 | 47 | 0 | 3/5 | 4/10 | 5m 50s |
 
 ## Headline consensus
 
 | Rank | Event | Votes | Selected by |
 |---|---|---|---|
 | 1 | Amazon releases Ergo, a 1.1-trillion-parameter open-weights model for coding and agentic work | 17 | deepseek-v4-1-flash-1017, fable-5-1, fable-5-2, gemini-4-argon, gemini-4-carbon, gemini-4-neon, gpt-6-1-sol, gpt-6-1-terra, gpt-6-2-astra, gpt-6-2-sol, gpt-6-astra, grok-4-7, haiku-5-5, kimi-k3-1-pro, opus-5-5, qwen-4-max, sonnet-5-5 |
-| 2 | OpenAI and AWS expand their partnership with GPT-6.2 Cyber on Bedrock and up to $25 million in security credits | 3 | deepseek-v4-pro, minimax-m3-1-flash, qwen-3-8-max-0902 |
+| 2 | OpenAI and AWS expand their partnership with GPT-6.2 Cyber on Bedrock and up to $25 million in security credits | 4 | deepseek-v4-pro, glm-5-4, minimax-m3-1-flash, qwen-3-8-max-0902 |
 | 3 | Google DeepMind open-sources CellGemma, a model that predicts how cells respond to drugs and treatments | 2 | gemini-4-hydrogen, gpt-6-luna |
 | 4 | Cerebras and NVIDIA announce a multi-year collaboration on disaggregated inference for agentic AI | 1 | glm-5-3 |
 
@@ -41,17 +42,17 @@
 
 | Rank | Eligible | Event | Votes | Selected by |
 |---|---|---|---|---|
-| 1 | * | OpenAI and AWS expand their partnership with GPT-6.2 Cyber on Bedrock and up to $25 million in security credits | 23 | deepseek-v4-1-flash-1017, deepseek-v4-pro, fable-5-1, fable-5-2, gemini-4-argon, gemini-4-carbon, gemini-4-hydrogen, gemini-4-neon, glm-5-3, gpt-6-1-sol, gpt-6-1-terra, gpt-6-2-astra, gpt-6-2-sol, gpt-6-astra, gpt-6-luna, grok-4-7, haiku-5-5, kimi-k3-1-pro, minimax-m3-1-flash, opus-5-5, qwen-3-8-max-0902, qwen-4-max, sonnet-5-5 |
-| 1 | * | Google DeepMind open-sources CellGemma, a model that predicts how cells respond to drugs and treatments | 23 | deepseek-v4-1-flash-1017, deepseek-v4-pro, fable-5-1, fable-5-2, gemini-4-argon, gemini-4-carbon, gemini-4-hydrogen, gemini-4-neon, glm-5-3, gpt-6-1-sol, gpt-6-1-terra, gpt-6-2-astra, gpt-6-2-sol, gpt-6-astra, gpt-6-luna, grok-4-7, haiku-5-5, kimi-k3-1-pro, minimax-m3-1-flash, opus-5-5, qwen-3-8-max-0902, qwen-4-max, sonnet-5-5 |
-| 3 | * | Amazon releases Ergo, a 1.1-trillion-parameter open-weights model for coding and agentic work | 22 | deepseek-v4-1-flash-1017, deepseek-v4-pro, fable-5-1, fable-5-2, gemini-4-argon, gemini-4-carbon, gemini-4-hydrogen, gemini-4-neon, gpt-6-1-sol, gpt-6-1-terra, gpt-6-2-astra, gpt-6-2-sol, gpt-6-astra, gpt-6-luna, grok-4-7, haiku-5-5, kimi-k3-1-pro, minimax-m3-1-flash, opus-5-5, qwen-3-8-max-0902, qwen-4-max, sonnet-5-5 |
+| 1 | * | OpenAI and AWS expand their partnership with GPT-6.2 Cyber on Bedrock and up to $25 million in security credits | 24 | deepseek-v4-1-flash-1017, deepseek-v4-pro, fable-5-1, fable-5-2, gemini-4-argon, gemini-4-carbon, gemini-4-hydrogen, gemini-4-neon, glm-5-3, glm-5-4, gpt-6-1-sol, gpt-6-1-terra, gpt-6-2-astra, gpt-6-2-sol, gpt-6-astra, gpt-6-luna, grok-4-7, haiku-5-5, kimi-k3-1-pro, minimax-m3-1-flash, opus-5-5, qwen-3-8-max-0902, qwen-4-max, sonnet-5-5 |
+| 1 | * | Google DeepMind open-sources CellGemma, a model that predicts how cells respond to drugs and treatments | 24 | deepseek-v4-1-flash-1017, deepseek-v4-pro, fable-5-1, fable-5-2, gemini-4-argon, gemini-4-carbon, gemini-4-hydrogen, gemini-4-neon, glm-5-3, glm-5-4, gpt-6-1-sol, gpt-6-1-terra, gpt-6-2-astra, gpt-6-2-sol, gpt-6-astra, gpt-6-luna, grok-4-7, haiku-5-5, kimi-k3-1-pro, minimax-m3-1-flash, opus-5-5, qwen-3-8-max-0902, qwen-4-max, sonnet-5-5 |
+| 3 | * | Amazon releases Ergo, a 1.1-trillion-parameter open-weights model for coding and agentic work | 23 | deepseek-v4-1-flash-1017, deepseek-v4-pro, fable-5-1, fable-5-2, gemini-4-argon, gemini-4-carbon, gemini-4-hydrogen, gemini-4-neon, glm-5-4, gpt-6-1-sol, gpt-6-1-terra, gpt-6-2-astra, gpt-6-2-sol, gpt-6-astra, gpt-6-luna, grok-4-7, haiku-5-5, kimi-k3-1-pro, minimax-m3-1-flash, opus-5-5, qwen-3-8-max-0902, qwen-4-max, sonnet-5-5 |
 | 4 | * | Z.ai opens the GLM-5.4 API at unchanged GLM-5.3 pricing | 13 | deepseek-v4-1-flash-1017, deepseek-v4-pro, fable-5-1, gemini-4-argon, glm-5-3, gpt-6-1-sol, gpt-6-1-terra, gpt-6-2-astra, gpt-6-astra, grok-4-7, kimi-k3-1-pro, minimax-m3-1-flash, qwen-4-max |
-| 5 | * | NVIDIA announces the Nemotron 4 open-model family and an open Model Risk Bench at GTC Washington, D.C. | 12 | fable-5-2, gemini-4-argon, gemini-4-carbon, gemini-4-hydrogen, gemini-4-neon, gpt-6-1-sol, gpt-6-2-astra, gpt-6-luna, kimi-k3-1-pro, minimax-m3-1-flash, qwen-4-max, sonnet-5-5 |
+| 4 | * | NVIDIA announces the Nemotron 4 open-model family and an open Model Risk Bench at GTC Washington, D.C. | 13 | fable-5-2, gemini-4-argon, gemini-4-carbon, gemini-4-hydrogen, gemini-4-neon, glm-5-4, gpt-6-1-sol, gpt-6-2-astra, gpt-6-luna, kimi-k3-1-pro, minimax-m3-1-flash, qwen-4-max, sonnet-5-5 |
 | 6 |  | NVIDIA and SpaceX co-design the Kyber Galaxy Vera Rubin NVL72 platform for orbital AI data centers | 5 | fable-5-1, grok-4-7, opus-5-5, qwen-3-8-max-0902, sonnet-5-5 |
 | 7 |  | Cerebras and NVIDIA announce a multi-year collaboration on disaggregated inference for agentic AI | 3 | deepseek-v4-pro, glm-5-3, haiku-5-5 |
-| 8 |  | Amazon unveils the Trainium3SR inference chip at re:Invent | 2 | glm-5-3, gpt-6-1-terra |
-| 8 |  | DeepSeek open-sources more of its DeepInfer inference stack for Huawei Ascend, with live cluster economics | 2 | gemini-4-carbon, gpt-6-2-sol |
-| 8 |  | Meta opens orders for the $299 Muse Charm AI agent pendant with a year of Verizon 5G | 2 | gemini-4-hydrogen, gemini-4-neon |
-| 8 |  | Reflection AI publishes Iris safety releases: an open safety benchmark with safeguards and the Iris Cyber Probe for inference-time monitoring | 2 | gpt-6-astra, gpt-6-luna |
+| 7 |  | Meta opens orders for the $299 Muse Charm AI agent pendant with a year of Verizon 5G | 3 | gemini-4-hydrogen, gemini-4-neon, glm-5-4 |
+| 9 |  | Amazon unveils the Trainium3SR inference chip at re:Invent | 2 | glm-5-3, gpt-6-1-terra |
+| 9 |  | DeepSeek open-sources more of its DeepInfer inference stack for Huawei Ascend, with live cluster economics | 2 | gemini-4-carbon, gpt-6-2-sol |
+| 9 |  | Reflection AI publishes Iris safety releases: an open safety benchmark with safeguards and the Iris Cyber Probe for inference-time monitoring | 2 | gpt-6-astra, gpt-6-luna |
 | 12 |  | Artificial Analysis launches a safety index measuring refusals and adversarial resistance | 1 | haiku-5-5 |
 | 12 |  | AWS will run Anthropic's Claude inside customers' own data centers | 1 | fable-5-2 |
 | 12 |  | Ai2 releases DR Tulu 2, a research agent trained with simulated search | 1 | gpt-6-2-sol |
@@ -63,89 +64,89 @@
 
 | Rank | Author | Saved excerpt | Votes | Selected by |
 |---|---|---|---|---|
-| 1* | [@ArtificialAnlys](https://x.com/i/status/2127880592868229498) | Amazon Ergo is the new leading US open weights model. Ergo scores 38 on the Artificial Analysis Intelligence Index and is 1.1T parameters (55B active) Key take… | 22 | deepseek-v4-1-flash-1017, deepseek-v4-pro, fable-5-1, fable-5-2, gemini-4-argon, gemini-4-carbon, gemini-4-hydrogen, gemini-4-neon, gpt-6-1-sol, gpt-6-1-terra, gpt-6-2-astra, gpt-6-2-sol, gpt-6-astra, gpt-6-luna, grok-4-7, haiku-5-5, kimi-k3-1-pro, minimax-m3-1-flash, opus-5-5, qwen-3-8-max-0902, qwen-4-max, sonnet-5-5 |
-| 2* | [@Zai_org](https://x.com/i/status/2127978422441767192) | GLM-5.4 API is now available on API Platform ( and across partner ecosystems. Stronger performance with the Loop Transformer architecture. Pricing remains the… | 20 | deepseek-v4-1-flash-1017, deepseek-v4-pro, fable-5-1, gemini-4-argon, gemini-4-carbon, gemini-4-hydrogen, gemini-4-neon, glm-5-3, gpt-6-1-sol, gpt-6-1-terra, gpt-6-2-astra, gpt-6-astra, gpt-6-luna, grok-4-7, kimi-k3-1-pro, minimax-m3-1-flash, opus-5-5, qwen-3-8-max-0902, qwen-4-max, sonnet-5-5 |
-| 3* | [@OpenAI](https://x.com/i/status/2127923202923860274) | GPT-6.2 Cyber is our new model with unprecedented cybersecurity capabilities and more efficient token use. To help security teams put those capabilities to wo… | 19 | deepseek-v4-pro, fable-5-1, fable-5-2, gemini-4-argon, gemini-4-carbon, gemini-4-hydrogen, gemini-4-neon, gpt-6-1-sol, gpt-6-1-terra, gpt-6-2-astra, gpt-6-2-sol, gpt-6-astra, gpt-6-luna, grok-4-7, kimi-k3-1-pro, minimax-m3-1-flash, opus-5-5, qwen-3-8-max-0902, qwen-4-max |
-| 4* | [@cerebras](https://x.com/i/status/2127704654545121465) | Cerebras and @NVIDIA are announcing a multi-year collaboration to accelerate disaggregated inference. Today, demand for ultrafast inference currently far outstr… | 16 | deepseek-v4-1-flash-1017, fable-5-1, fable-5-2, gemini-4-argon, gemini-4-carbon, gemini-4-hydrogen, gemini-4-neon, glm-5-3, gpt-6-1-sol, gpt-6-2-sol, grok-4-7, haiku-5-5, opus-5-5, qwen-3-8-max-0902, qwen-4-max, sonnet-5-5 |
-| 5* | [@NVIDIAAI](https://x.com/i/status/2127873158245998930) | We’re building open models you can customize with your data and run on your infrastructure. At #NVIDIAGTC Washington, D.C., we’re announcing Nemotron 4 Super f… | 15 | fable-5-2, gemini-4-argon, gemini-4-carbon, gemini-4-neon, gpt-6-1-sol, gpt-6-1-terra, gpt-6-2-astra, gpt-6-2-sol, gpt-6-astra, gpt-6-luna, grok-4-7, kimi-k3-1-pro, minimax-m3-1-flash, opus-5-5, qwen-4-max |
-| 6* | [@SpaceXSI](https://x.com/i/status/2127749329909911850) | The most economically compelling place to put compute will be space. We are excited to partner with NVIDIA to lay the foundation for space-based compute at mass… | 14 | deepseek-v4-1-flash-1017, fable-5-1, fable-5-2, gemini-4-argon, gemini-4-carbon, gemini-4-hydrogen, gemini-4-neon, grok-4-7, kimi-k3-1-pro, minimax-m3-1-flash, opus-5-5, qwen-3-8-max-0902, qwen-4-max, sonnet-5-5 |
-| 6* | [@reflection_ai](https://x.com/i/status/2127888624733606135) | Iris Cyber Probe is a 350K-parameter activation monitor that detects cyber misuse in AI agent sessions in real time. ICP catches 93.1% of harmful steps in our … | 14 | deepseek-v4-pro, fable-5-1, gemini-4-argon, gemini-4-carbon, gemini-4-neon, gpt-6-1-sol, gpt-6-2-sol, gpt-6-astra, gpt-6-luna, haiku-5-5, kimi-k3-1-pro, minimax-m3-1-flash, qwen-3-8-max-0902, qwen-4-max |
+| 1* | [@ArtificialAnlys](https://x.com/i/status/2127880592868229498) | Amazon Ergo is the new leading US open weights model. Ergo scores 38 on the Artificial Analysis Intelligence Index and is 1.1T parameters (55B active) Key take… | 23 | deepseek-v4-1-flash-1017, deepseek-v4-pro, fable-5-1, fable-5-2, gemini-4-argon, gemini-4-carbon, gemini-4-hydrogen, gemini-4-neon, glm-5-4, gpt-6-1-sol, gpt-6-1-terra, gpt-6-2-astra, gpt-6-2-sol, gpt-6-astra, gpt-6-luna, grok-4-7, haiku-5-5, kimi-k3-1-pro, minimax-m3-1-flash, opus-5-5, qwen-3-8-max-0902, qwen-4-max, sonnet-5-5 |
+| 2* | [@Zai_org](https://x.com/i/status/2127978422441767192) | GLM-5.4 API is now available on API Platform ( and across partner ecosystems. Stronger performance with the Loop Transformer architecture. Pricing remains the… | 21 | deepseek-v4-1-flash-1017, deepseek-v4-pro, fable-5-1, gemini-4-argon, gemini-4-carbon, gemini-4-hydrogen, gemini-4-neon, glm-5-3, glm-5-4, gpt-6-1-sol, gpt-6-1-terra, gpt-6-2-astra, gpt-6-astra, gpt-6-luna, grok-4-7, kimi-k3-1-pro, minimax-m3-1-flash, opus-5-5, qwen-3-8-max-0902, qwen-4-max, sonnet-5-5 |
+| 3* | [@OpenAI](https://x.com/i/status/2127923202923860274) | GPT-6.2 Cyber is our new model with unprecedented cybersecurity capabilities and more efficient token use. To help security teams put those capabilities to wo… | 20 | deepseek-v4-pro, fable-5-1, fable-5-2, gemini-4-argon, gemini-4-carbon, gemini-4-hydrogen, gemini-4-neon, glm-5-4, gpt-6-1-sol, gpt-6-1-terra, gpt-6-2-astra, gpt-6-2-sol, gpt-6-astra, gpt-6-luna, grok-4-7, kimi-k3-1-pro, minimax-m3-1-flash, opus-5-5, qwen-3-8-max-0902, qwen-4-max |
+| 4* | [@cerebras](https://x.com/i/status/2127704654545121465) | Cerebras and @NVIDIA are announcing a multi-year collaboration to accelerate disaggregated inference. Today, demand for ultrafast inference currently far outstr… | 17 | deepseek-v4-1-flash-1017, fable-5-1, fable-5-2, gemini-4-argon, gemini-4-carbon, gemini-4-hydrogen, gemini-4-neon, glm-5-3, glm-5-4, gpt-6-1-sol, gpt-6-2-sol, grok-4-7, haiku-5-5, opus-5-5, qwen-3-8-max-0902, qwen-4-max, sonnet-5-5 |
+| 5* | [@NVIDIAAI](https://x.com/i/status/2127873158245998930) | We’re building open models you can customize with your data and run on your infrastructure. At #NVIDIAGTC Washington, D.C., we’re announcing Nemotron 4 Super f… | 16 | fable-5-2, gemini-4-argon, gemini-4-carbon, gemini-4-neon, glm-5-4, gpt-6-1-sol, gpt-6-1-terra, gpt-6-2-astra, gpt-6-2-sol, gpt-6-astra, gpt-6-luna, grok-4-7, kimi-k3-1-pro, minimax-m3-1-flash, opus-5-5, qwen-4-max |
+| 6* | [@SpaceXSI](https://x.com/i/status/2127749329909911850) | The most economically compelling place to put compute will be space. We are excited to partner with NVIDIA to lay the foundation for space-based compute at mass… | 15 | deepseek-v4-1-flash-1017, fable-5-1, fable-5-2, gemini-4-argon, gemini-4-carbon, gemini-4-hydrogen, gemini-4-neon, glm-5-4, grok-4-7, kimi-k3-1-pro, minimax-m3-1-flash, opus-5-5, qwen-3-8-max-0902, qwen-4-max, sonnet-5-5 |
+| 7* | [@reflection_ai](https://x.com/i/status/2127888624733606135) | Iris Cyber Probe is a 350K-parameter activation monitor that detects cyber misuse in AI agent sessions in real time. ICP catches 93.1% of harmful steps in our … | 14 | deepseek-v4-pro, fable-5-1, gemini-4-argon, gemini-4-carbon, gemini-4-neon, gpt-6-1-sol, gpt-6-2-sol, gpt-6-astra, gpt-6-luna, haiku-5-5, kimi-k3-1-pro, minimax-m3-1-flash, qwen-3-8-max-0902, qwen-4-max |
 | 8* | [@sundarpichai](https://x.com/i/status/2127810568619012413) | Exciting milestone for AI in biology! Our new open foundation model CellGemma predicts how human cells react to medicines to help accelerate cancer research. W… | 11 | deepseek-v4-1-flash-1017, fable-5-2, gemini-4-argon, gemini-4-carbon, gemini-4-neon, gpt-6-luna, grok-4-7, kimi-k3-1-pro, opus-5-5, qwen-3-8-max-0902, qwen-4-max |
 | 8* | [@ArtificialAnlys](https://x.com/i/status/2127986314566115655) | ByteDance Seed's Seed TTS 3.0 is the new #1 in the Artificial Analysis Controlled Voice Arena, taking the lead from Qwen-Audio-3.1-TTS-Plus ByteDance Seed has … | 11 | gemini-4-carbon, glm-5-3, gpt-6-1-sol, gpt-6-1-terra, gpt-6-2-sol, gpt-6-astra, gpt-6-luna, grok-4-7, kimi-k3-1-pro, opus-5-5, qwen-3-8-max-0902 |
+| 10* | [@GoogleDeepMind](https://x.com/i/status/2127810443485851867) | We’re releasing CellGemma, a new open model that predicts how human cells react to medicines. 🧬 Built on Gemma 4, it helps scientists screen thousands of treat… | 10 | fable-5-1, gemini-4-hydrogen, glm-5-4, gpt-6-1-sol, gpt-6-1-terra, gpt-6-2-astra, gpt-6-2-sol, gpt-6-astra, minimax-m3-1-flash, sonnet-5-5 |
 | 10* | [@SemiAnalysis_](https://x.com/i/status/2127996986179633645) | GPT-6.2 Astra is the best at RSI on GDPx at 33.2%, 8.3 points ahead of the previous best, GPT-6 Astra (24.9%). These are ML research engineering tasks: trainin… | 10 | fable-5-2, gemini-4-hydrogen, gemini-4-neon, glm-5-3, gpt-6-1-sol, gpt-6-1-terra, gpt-6-astra, haiku-5-5, opus-5-5, qwen-3-8-max-0902 |
-| 11 | [@GoogleDeepMind](https://x.com/i/status/2127810443485851867) | We’re releasing CellGemma, a new open model that predicts how human cells react to medicines. 🧬 Built on Gemma 4, it helps scientists screen thousands of treat… | 9 | fable-5-1, gemini-4-hydrogen, gpt-6-1-sol, gpt-6-1-terra, gpt-6-2-astra, gpt-6-2-sol, gpt-6-astra, minimax-m3-1-flash, sonnet-5-5 |
 | 12 | [@ArtificialAnlys](https://x.com/i/status/2127706704251171029) | Announcing the Artificial Analysis Safety Index: an independent measure of how well models refuse harmful requests and resist common adversarial attacks As AI … | 7 | fable-5-2, gemini-4-argon, gemini-4-hydrogen, haiku-5-5, kimi-k3-1-pro, minimax-m3-1-flash, qwen-4-max |
 | 13 | [@MistralAI](https://x.com/i/status/2127701393465311549) | Voxtral Small 24B ranks #1 among open-source models on Voice Arena's Entity Benchmark, leading on names, emails and digits. 🥇 … | 6 | deepseek-v4-1-flash-1017, gpt-6-2-astra, gpt-6-astra, gpt-6-luna, minimax-m3-1-flash, sonnet-5-5 |
 | 13 | [@OpenAIDevs](https://x.com/i/status/2127535412822659537) | Codex can now use a browser and desktop in Codex Cloud to build and test features or reproduce bugs. Try the app yourself via a private preview link or connect … | 6 | fable-5-1, gemini-4-argon, gemini-4-carbon, gemini-4-hydrogen, gemini-4-neon, grok-4-7 |
 | 15 | [@nvidia](https://x.com/i/status/2127886337613427117) | Introducing NVIDIA Nemotron 4, supporting long-running coding agents that work for days — and soon, weeks. @karibriski at #NVIDIAGTC DC: … | 4 | deepseek-v4-1-flash-1017, fable-5-1, gemini-4-hydrogen, qwen-3-8-max-0902 |
+| 15 | [@nvidia](https://x.com/i/status/2127750710158614702) | America is building again. From the classroom to the factory floor, American workers are building the future of computing. NVIDIA and partners plan to produce… | 4 | deepseek-v4-1-flash-1017, glm-5-4, minimax-m3-1-flash, qwen-4-max |
 | 15 | [@natolambert](https://x.com/i/status/2127927365929972024) | The most reasonable path for American open weights is for hyperscalers like Amazon, Microsoft, meta, Google to release strong models to support their cloud busi… | 4 | fable-5-1, haiku-5-5, opus-5-5, sonnet-5-5 |
-| 17 | [@nvidia](https://x.com/i/status/2127750710158614702) | America is building again. From the classroom to the factory floor, American workers are building the future of computing. NVIDIA and partners plan to produce… | 3 | deepseek-v4-1-flash-1017, minimax-m3-1-flash, qwen-4-max |
 | 18 | [@OpenAI](https://x.com/i/status/2127922309256388620) | GPT-6.2 Cyber is our new model with unprecedented cybersecurity capabilities and more efficient token use. To help security teams put those capabilities to wo… | 2 | deepseek-v4-1-flash-1017, sonnet-5-5 |
+| 18 | [@demishassabis](https://x.com/i/status/2127850794989109276) | CellGemma is already accelerating cancer therapy research - identifying drugs that make resistant tumor cells responsive to CAR-T immunotherapy. Today we’re rel… | 2 | deepseek-v4-pro, glm-5-4 |
 | 18 | [@SemiAnalysis_](https://x.com/i/status/2127785636580982810) | DeepSeek just updated DeepInfer and published some of their inference statistics. Assuming 60% util and comparing DeepSeek’s real traffic to AgentX, their SM100… | 2 | fable-5-2, gpt-6-2-sol |
+| 18 | [@mattsgarman](https://x.com/i/status/2127953840486179105) | Today with @sama at #AWSreInvent, we announced GPT-6 Cyber on Bedrock, with the goal of making new OpenAI cyber models available on Bedrock the day they launch… | 2 | glm-5-3, glm-5-4 |
 | 18 | [@ArtificialAnlys](https://x.com/i/status/2127949306137387072) | Speech to Speech model LingX-Live-1 debuts at #2 on Conversational Dynamics (Full Duplex Bench) at 98.8%, within 0.1 points of StepAudio 3 Realtime, and #3 on 𝜏… | 2 | gpt-6-1-terra, gpt-6-astra |
 | 18 | [@TencentHunyuan](https://x.com/i/status/2127698207656583670) | 🚀 Introducing HyBioBench by Tencent Hy & Tencent AI for Life Sciences Lab — 19 real-world life science agent tasks authored by lab researchers from their daily … | 2 | gpt-6-1-sol, gpt-6-luna |
 | 18 | [@NVIDIAAI](https://x.com/i/status/2127888278816780357) | We’re expanding OpenShell to give teams more control over what agents can access and do. Its extensions tailor agent permissions while preserving core protecti… | 2 | gpt-6-1-terra, gpt-6-2-astra |
 | 18 | [@emollick](https://x.com/i/status/2127528579454107995) | I wrote about the biggest gap in using AI in firms: it is primarily a single-player experience in a world of organizations that are built around groups of peopl… | 2 | deepseek-v4-1-flash-1017, deepseek-v4-pro |
 | 18 | [@alexandr_wang](https://x.com/i/status/2127829582284026170) | 🚨 MUSE CHARM ALERT 🚨 starting today: order charm exclusively via muse … | 2 | gpt-6-2-sol, grok-4-7 |
 | 18 | [@AntLingAGI](https://x.com/i/status/2128058238365270308) | Ming-Image-0.2-Design now supports LoRA fine-tuning with DiffSynth-Studio. You can also generate images online on ModelScope. Code: Try online: … | 2 | glm-5-3, gpt-6-1-terra |
-| 26 | [@OpenAI](https://x.com/i/status/2127921497021046995) | GPT-6.2 Cyber is our new model with unprecedented cybersecurity capabilities and more efficient token use. To help security teams put those capabilities to wo… | 1 | haiku-5-5 |
-| 26 | [@demishassabis](https://x.com/i/status/2127850794989109276) | CellGemma is already accelerating cancer therapy research - identifying drugs that make resistant tumor cells responsive to CAR-T immunotherapy. Today we’re rel… | 1 | deepseek-v4-pro |
-| 26 | [@mattsgarman](https://x.com/i/status/2127953840486179105) | Today with @sama at #AWSreInvent, we announced GPT-6 Cyber on Bedrock, with the goal of making new OpenAI cyber models available on Bedrock the day they launch… | 1 | glm-5-3 |
-| 26 | [@nvidia](https://x.com/i/status/2127727233246929380) | NVIDIA and @cerebras are teaming up to help agents respond sooner and finish complex tasks faster. … | 1 | deepseek-v4-pro |
-| 26 | [@GoogleDeepMind](https://x.com/i/status/2127810446451421617) | Discovering effective therapies usually takes years of slow, expensive trial and error. Working with our academic partners, we used it to identify candidate co… | 1 | haiku-5-5 |
-| 26 | [@dharmesh](https://x.com/i/status/2127654075080577457) | The Remarkable Rise Of Agentic Software Software Is NOT Dying. It's transforming...again. There have been many generations of software. I’ve been on the plane… | 1 | glm-5-3 |
-| 26 | [@vllm_project](https://x.com/i/status/2127847623948439921) | 🎉 Day-0 support for Amazon’s Ergo in vLLM! Ergo is a 1.1T sparse MoE with 55B active parameters per token and a 1M-token context window. We verified serving on… | 1 | deepseek-v4-pro |
-| 26 | [@Teknium](https://x.com/i/status/2128031370916347910) | You can now access the Ergo model in Hermes Agent through Nous Portal and OpenRouter providers. Enjoy! … | 1 | glm-5-3 |
-| 26 | [@dair_ai](https://x.com/i/status/2127769193009573911) | Google DeepMind shows that off-the-shelf video models can learn from examples placed in the prompt. Few-shot prompting is what made LLMs general-purpose. The s… | 1 | kimi-k3-1-pro |
-| 26 | [@ArtificialAnlys](https://x.com/i/status/2127769424635568295) | Gemini 4 Neon says more and commits less: on AA-PersonalityBench it scores higher than Claude Fable 5.2 and GPT-6.2 Astra on expressiveness, informativeness and… | 1 | sonnet-5-5 |
-| 26 | [@natolambert](https://x.com/i/status/2127836837922340901) | I’ve been saying that on-prem deployments aren’t a lasting business model for open weights bc anthropic/openai in principle can do this too. I just didn’t expec… | 1 | fable-5-2 |
-| 26 | [@DavidSacks](https://x.com/i/status/2127861974222664158) | My interview with Bloomberg @business today on frontier model regulation, RSI, and chip export policy. Kudos to @EdLudlow’s moderation — he actually gave me tim… | 1 | haiku-5-5 |
-| 26 | [@sgl_project](https://x.com/i/status/2127882072119541885) | Initial Day 0 results from our collaboration with @NVIDIAAI and the @amazon FMR team, on AgentX coding-agent traces (p90 TTFT under 10s): Vera Rubin NVL72 pea… | 1 | deepseek-v4-pro |
-| 26 | [@arena](https://x.com/i/status/2127908123973496980) | Ergo by @amazon is now in the Arena. Head to Agent Arena to test it out, scores coming soon! In Agent Arena, we measure models on millions of real-world, long-… | 1 | gpt-6-2-astra |
-| 26 | [@SemiAnalysis_](https://x.com/i/status/2128017309474394227) | Great work by SGLang and @radixark on the amazing day 0 support for Amazon’s latest open models! 🚀🚀🚀🚀🚀🚀 … | 1 | glm-5-3 |
-| 26 | [@Cloudflare](https://x.com/i/status/2127715518173814873) | Anthropic published new math on the lattice problems behind post-quantum cryptography. The attacks need quantum computers that don't exist, and runtimes longer … | 1 | gpt-6-luna |
-| 26 | [@mattyp](https://x.com/i/status/2127876249452511497) | You might be asking “how is this different, I thought bot could do this” Before, we were using mostly time-based runs bot would wake every hour to check some… | 1 | glm-5-3 |
-| 26 | [@ArtificialAnlys](https://x.com/i/status/2127880595518988333) | Amazon Ergo scores 19 on AA-Omniscience v1.1, with 34% accuracy, a 23% hallucination rate and a 50% answer rate. … | 1 | gpt-6-2-astra |
-| 26 | [@ArtificialAnlys](https://x.com/i/status/2127580845708054808) | Korea Telecom (KT) has just launched Mi:dm K 3.0 Pro, a proprietary model that scores 11 on the Artificial Analysis Intelligence Index KT’s proprietary reasoni… | 1 | gpt-6-2-sol |
-| 26 | [@rasbt](https://x.com/i/status/2127808898597900493) | Nice! A new suite of fully open models (275M to 2.7B). Basically a Pythia for 2026. Architecture-wise, it's a nice data point for the hybrid trend: - 4 Gated … | 1 | sonnet-5-5 |
-| 26 | [@Hesamation](https://x.com/i/status/2127809435573596632) | OpenAI, DeepMind, Meta and Mistral partnering on one post-training competition is not how I expected 2026 to end. if you want to do real RL with real compute (… | 1 | haiku-5-5 |
-| 26 | [@fchollet](https://x.com/i/status/2127844083020509326) | What happens in a future where AI is so relentlessly helpful that letting it think for you becomes the path of least friction? The big divide isn't going to be… | 1 | deepseek-v4-pro |
-| 26 | [@NVIDIAAI](https://x.com/i/status/2127877629638529107) | “Today we’re announcing the Model Risk Bench… The ecosystem is uniting to strengthen open models.” Learn more: … | 1 | gpt-6-2-astra |
+| 28 | [@OpenAI](https://x.com/i/status/2127921497021046995) | GPT-6.2 Cyber is our new model with unprecedented cybersecurity capabilities and more efficient token use. To help security teams put those capabilities to wo… | 1 | haiku-5-5 |
+| 28 | [@nvidia](https://x.com/i/status/2127727233246929380) | NVIDIA and @cerebras are teaming up to help agents respond sooner and finish complex tasks faster. … | 1 | deepseek-v4-pro |
+| 28 | [@GoogleDeepMind](https://x.com/i/status/2127810446451421617) | Discovering effective therapies usually takes years of slow, expensive trial and error. Working with our academic partners, we used it to identify candidate co… | 1 | haiku-5-5 |
+| 28 | [@dharmesh](https://x.com/i/status/2127654075080577457) | The Remarkable Rise Of Agentic Software Software Is NOT Dying. It's transforming...again. There have been many generations of software. I’ve been on the plane… | 1 | glm-5-3 |
+| 28 | [@vllm_project](https://x.com/i/status/2127847623948439921) | 🎉 Day-0 support for Amazon’s Ergo in vLLM! Ergo is a 1.1T sparse MoE with 55B active parameters per token and a 1M-token context window. We verified serving on… | 1 | deepseek-v4-pro |
+| 28 | [@Teknium](https://x.com/i/status/2128031370916347910) | You can now access the Ergo model in Hermes Agent through Nous Portal and OpenRouter providers. Enjoy! … | 1 | glm-5-3 |
+| 28 | [@dair_ai](https://x.com/i/status/2127769193009573911) | Google DeepMind shows that off-the-shelf video models can learn from examples placed in the prompt. Few-shot prompting is what made LLMs general-purpose. The s… | 1 | kimi-k3-1-pro |
+| 28 | [@ArtificialAnlys](https://x.com/i/status/2127769424635568295) | Gemini 4 Neon says more and commits less: on AA-PersonalityBench it scores higher than Claude Fable 5.2 and GPT-6.2 Astra on expressiveness, informativeness and… | 1 | sonnet-5-5 |
+| 28 | [@natolambert](https://x.com/i/status/2127836837922340901) | I’ve been saying that on-prem deployments aren’t a lasting business model for open weights bc anthropic/openai in principle can do this too. I just didn’t expec… | 1 | fable-5-2 |
+| 28 | [@DavidSacks](https://x.com/i/status/2127861974222664158) | My interview with Bloomberg @business today on frontier model regulation, RSI, and chip export policy. Kudos to @EdLudlow’s moderation — he actually gave me tim… | 1 | haiku-5-5 |
+| 28 | [@sgl_project](https://x.com/i/status/2127882072119541885) | Initial Day 0 results from our collaboration with @NVIDIAAI and the @amazon FMR team, on AgentX coding-agent traces (p90 TTFT under 10s): Vera Rubin NVL72 pea… | 1 | deepseek-v4-pro |
+| 28 | [@arena](https://x.com/i/status/2127908123973496980) | Ergo by @amazon is now in the Arena. Head to Agent Arena to test it out, scores coming soon! In Agent Arena, we measure models on millions of real-world, long-… | 1 | gpt-6-2-astra |
+| 28 | [@SemiAnalysis_](https://x.com/i/status/2128017309474394227) | Great work by SGLang and @radixark on the amazing day 0 support for Amazon’s latest open models! 🚀🚀🚀🚀🚀🚀 … | 1 | glm-5-3 |
+| 28 | [@Cloudflare](https://x.com/i/status/2127715518173814873) | Anthropic published new math on the lattice problems behind post-quantum cryptography. The attacks need quantum computers that don't exist, and runtimes longer … | 1 | gpt-6-luna |
+| 28 | [@mattyp](https://x.com/i/status/2127876249452511497) | You might be asking “how is this different, I thought bot could do this” Before, we were using mostly time-based runs bot would wake every hour to check some… | 1 | glm-5-3 |
+| 28 | [@ArtificialAnlys](https://x.com/i/status/2127880595518988333) | Amazon Ergo scores 19 on AA-Omniscience v1.1, with 34% accuracy, a 23% hallucination rate and a 50% answer rate. … | 1 | gpt-6-2-astra |
+| 28 | [@ArtificialAnlys](https://x.com/i/status/2127580845708054808) | Korea Telecom (KT) has just launched Mi:dm K 3.0 Pro, a proprietary model that scores 11 on the Artificial Analysis Intelligence Index KT’s proprietary reasoni… | 1 | gpt-6-2-sol |
+| 28 | [@rasbt](https://x.com/i/status/2127808898597900493) | Nice! A new suite of fully open models (275M to 2.7B). Basically a Pythia for 2026. Architecture-wise, it's a nice data point for the hybrid trend: - 4 Gated … | 1 | sonnet-5-5 |
+| 28 | [@Hesamation](https://x.com/i/status/2127809435573596632) | OpenAI, DeepMind, Meta and Mistral partnering on one post-training competition is not how I expected 2026 to end. if you want to do real RL with real compute (… | 1 | haiku-5-5 |
+| 28 | [@fchollet](https://x.com/i/status/2127844083020509326) | What happens in a future where AI is so relentlessly helpful that letting it think for you becomes the path of least friction? The big divide isn't going to be… | 1 | deepseek-v4-pro |
+| 28 | [@NVIDIAAI](https://x.com/i/status/2127877629638529107) | “Today we’re announcing the Model Risk Bench… The ecosystem is uniting to strengthen open models.” Learn more: … | 1 | gpt-6-2-astra |
 
 ## Scoring and interpretation
 
 Headline 5 + stories 5 × 9 + 10 tweets × 5 = 100. Headline column is points; Stories/Tweets are matches. Equal scores share ranks; speed does not break ties. This measures selection agreement, not factual accuracy, editorial quality or model capability.
 Every model contributes to its own reference consensus. All ties at the fifth-story and tenth-tweet vote cutoffs receive credit. Rows use vote count, mean selected position and stable ID to order ties. * marks scoring eligibility.
-Eligible pools: 5 events at >=12 votes; 10 posts at >=10 votes. Denominator: 23 eligible editions of a 23-model cohort (full batch: all 23 cohort models produced eligible editions this date).
-Headline consensus: Amazon releases Ergo, a 1.1-trillion-parameter open-weights model for coding and agentic work leads with 17 of 23 first-story slots; ties at that vote count also score full headline credit: Amazon releases Ergo, a 1.1-trillion-parameter open-weights model for coding and agentic work. Runners-up: OpenAI and AWS expand their partnership with GPT-6.2 Cyber on Bedrock and up to $25 million in security credits and Google DeepMind open-sources CellGemma, a model that predicts how cells respond to drugs and treatments at 3 each.
+Eligible pools: 5 events at >=13 votes; 11 posts at >=10 votes. Denominator: 24 eligible editions of a 24-model cohort (full batch: all 24 cohort models produced eligible editions this date).
+Headline consensus: Amazon releases Ergo, a 1.1-trillion-parameter open-weights model for coding and agentic work leads with 17 of 24 first-story slots; ties at that vote count also score full headline credit: Amazon releases Ergo, a 1.1-trillion-parameter open-weights model for coding and agentic work. Runners-up: OpenAI and AWS expand their partnership with GPT-6.2 Cyber on Bedrock and up to $25 million in security credits and Google DeepMind open-sources CellGemma, a model that predicts how cells respond to drugs and treatments at 4 each.
 
 ## Scope, timing and status
 
-6 of 23 eligible editions are complete_local and 17 are review_required (worker-side visual inspection unavailable); no independent visual certification of the newsletters is claimed here. Worker status is not a factual-quality score. Every coordinator run ID is unique and each edition binds to its terminal-record session.
-All 23 cohort models succeeded this date; there are no excluded models and no failed attempts to report. No retry or rerun was launched by this finalizer.
+6 of 24 eligible editions are complete_local and 18 are review_required (worker-side visual inspection unavailable); no independent visual certification of the newsletters is claimed here. Worker status is not a factual-quality score. Every coordinator run ID is unique and each edition binds to its terminal-record session.
+All 24 cohort models succeeded this date; there are no excluded models and no failed attempts to report. This report is an expanded-cohort revision of the earlier 23-model finalization (prior commit a48e0c0d, preserved in results/2026-12-02/revision-with-glm54/): glm-5-4 was added to the catalog and lane A on Dec 2, ran as an authorized extra run after the 23-model batch, and is now admitted with its exact terminal run. No retry or rerun was launched by this finalizer.
 Initial X and web evidence copies match the frozen shared-inputs-auto manifest (54 entries); one exception is disclosed: gpt-6-luna's local x-collection was refreshed during its run, and its run.json binds the initial copy to the frozen manifest hash while recording the refreshed local-copy hash. Web evidence is the authorized 09:45 UTC recapture; X is the saved morning capture. Identical evidence does not mean identical complete input: runtime instructions, model sessions and follow-up research differ.
 Elapsed times are worker-reported counters from run.json or completion.md and include tools/research/validation, not just inference. Scheduler lane durations (duration_s in coordinator state) differ and are not used here.
-The coordinator state for this date carries no lanes snapshot, so per-row lane assignments were cross-checked against the current alt-runs/lanes.json (Dec 2 snapshot) instead of a day lanes.json; both scheduler lanes are terminal (all 23 rows have terminal_confirmed records). glm-5-4 was added to the catalog and lane A on Dec 2 but has no coordinator job row this date, so it is listed as not run and is not part of this cohort. Disclosed as a limitation, not a blocker.
+The coordinator state for this date carries no lanes snapshot, so per-row lane assignments were cross-checked against the current alt-runs/lanes.json (Dec 2 snapshot) instead of a day lanes.json; both scheduler lanes are terminal (all 24 rows have terminal_confirmed records). glm-5-4 ran as an authorized extra lane-A run after the original 23-model batch completed; its edition is admitted on the strength of its own terminal record, frozen-manifest recheck and deterministic gates.
 
 ## Event grouping and claim differences
 
-- OpenAI and AWS expand their partnership with GPT-6.2 Cyber on Bedrock and up to $25 million in security credits: 23 of 23 models; grouped by announcement, retaining all exact source URLs below.
-- Google DeepMind open-sources CellGemma, a model that predicts how cells respond to drugs and treatments: 23 of 23 models; grouped by announcement, retaining all exact source URLs below.
-- Amazon releases Ergo, a 1.1-trillion-parameter open-weights model for coding and agentic work: 22 of 23 models; grouped by announcement, retaining all exact source URLs below.
-- Z.ai opens the GLM-5.4 API at unchanged GLM-5.3 pricing: 13 of 23 models; grouped by announcement, retaining all exact source URLs below.
-- NVIDIA announces the Nemotron 4 open-model family and an open Model Risk Bench at GTC Washington, D.C.: 12 of 23 models; grouped by announcement, retaining all exact source URLs below.
-- NVIDIA and SpaceX co-design the Kyber Galaxy Vera Rubin NVL72 platform for orbital AI data centers: 5 of 23 models; grouped by announcement, retaining all exact source URLs below.
-- Cerebras and NVIDIA announce a multi-year collaboration on disaggregated inference for agentic AI: 3 of 23 models; grouped by announcement, retaining all exact source URLs below.
-- Amazon unveils the Trainium3SR inference chip at re:Invent: 2 of 23 models; grouped by announcement, retaining all exact source URLs below.
-- DeepSeek open-sources more of its DeepInfer inference stack for Huawei Ascend, with live cluster economics: 2 of 23 models; grouped by announcement, retaining all exact source URLs below.
-- Meta opens orders for the $299 Muse Charm AI agent pendant with a year of Verizon 5G: 2 of 23 models; grouped by announcement, retaining all exact source URLs below.
-- Reflection AI publishes Iris safety releases: an open safety benchmark with safeguards and the Iris Cyber Probe for inference-time monitoring: 2 of 23 models; grouped by announcement, retaining all exact source URLs below.
-- Artificial Analysis launches a safety index measuring refusals and adversarial resistance: 1 of 23 models; grouped by announcement, retaining all exact source URLs below.
-- AWS will run Anthropic's Claude inside customers' own data centers: 1 of 23 models; grouped by announcement, retaining all exact source URLs below.
-- Ai2 releases DR Tulu 2, a research agent trained with simulated search: 1 of 23 models; grouped by announcement, retaining all exact source URLs below.
-- NVIDIA and partners plan up to $500 billion in U.S. computing output, chip production and jobs: 1 of 23 models; grouped by announcement, retaining all exact source URLs below.
-- Aries Global raises $500 million from General Catalyst for AI rollups: 1 of 23 models; grouped by announcement, retaining all exact source URLs below.
-- ByteDance releases Seed TTS 3.0 with 1,000-plus voices across 100-plus languages: 1 of 23 models; grouped by announcement, retaining all exact source URLs below.
+- OpenAI and AWS expand their partnership with GPT-6.2 Cyber on Bedrock and up to $25 million in security credits: 24 of 24 models; grouped by announcement, retaining all exact source URLs below.
+- Google DeepMind open-sources CellGemma, a model that predicts how cells respond to drugs and treatments: 24 of 24 models; grouped by announcement, retaining all exact source URLs below.
+- Amazon releases Ergo, a 1.1-trillion-parameter open-weights model for coding and agentic work: 23 of 24 models; grouped by announcement, retaining all exact source URLs below.
+- Z.ai opens the GLM-5.4 API at unchanged GLM-5.3 pricing: 13 of 24 models; grouped by announcement, retaining all exact source URLs below.
+- NVIDIA announces the Nemotron 4 open-model family and an open Model Risk Bench at GTC Washington, D.C.: 13 of 24 models; grouped by announcement, retaining all exact source URLs below.
+- NVIDIA and SpaceX co-design the Kyber Galaxy Vera Rubin NVL72 platform for orbital AI data centers: 5 of 24 models; grouped by announcement, retaining all exact source URLs below.
+- Cerebras and NVIDIA announce a multi-year collaboration on disaggregated inference for agentic AI: 3 of 24 models; grouped by announcement, retaining all exact source URLs below.
+- Meta opens orders for the $299 Muse Charm AI agent pendant with a year of Verizon 5G: 3 of 24 models; grouped by announcement, retaining all exact source URLs below.
+- Amazon unveils the Trainium3SR inference chip at re:Invent: 2 of 24 models; grouped by announcement, retaining all exact source URLs below.
+- DeepSeek open-sources more of its DeepInfer inference stack for Huawei Ascend, with live cluster economics: 2 of 24 models; grouped by announcement, retaining all exact source URLs below.
+- Reflection AI publishes Iris safety releases: an open safety benchmark with safeguards and the Iris Cyber Probe for inference-time monitoring: 2 of 24 models; grouped by announcement, retaining all exact source URLs below.
+- Artificial Analysis launches a safety index measuring refusals and adversarial resistance: 1 of 24 models; grouped by announcement, retaining all exact source URLs below.
+- AWS will run Anthropic's Claude inside customers' own data centers: 1 of 24 models; grouped by announcement, retaining all exact source URLs below.
+- Ai2 releases DR Tulu 2, a research agent trained with simulated search: 1 of 24 models; grouped by announcement, retaining all exact source URLs below.
+- NVIDIA and partners plan up to $500 billion in U.S. computing output, chip production and jobs: 1 of 24 models; grouped by announcement, retaining all exact source URLs below.
+- Aries Global raises $500 million from General Catalyst for AI rollups: 1 of 24 models; grouped by announcement, retaining all exact source URLs below.
+- ByteDance releases Seed TTS 3.0 with 1,000-plus voices across 100-plus languages: 1 of 24 models; grouped by announcement, retaining all exact source URLs below.
 - The amazon_ergo event groups the aboutamazon.com announcement, the aws.amazon.com Ergo product page, the AWS whats-new Bedrock post and the Hugging Face Amazon-FMR/Ergo model card: one release. gemini-4-carbon's headline also mentions the Trainium3SR inference system, but its source URL is the Ergo announcement, so that mention is not counted as a separate Trainium3SR selection.
 - The openai_cyber_aws event groups OpenAI's re:Invent partnership post with OpenAI's announcement tweet: GPT-6.2 Cyber on Amazon Bedrock plus up to $25 million in security credits. Coverage differs on whether Cyber access is live now or coming soon; the discrepancy is disclosed, not adjudicated.
 - The cellgemma event groups the Google blog post, both deepmind.google pages and two distinct Google DeepMind announcement tweets (status IDs 2127810443485851867 and 2127810446451421617) covering the same CellGemma open-model release.
@@ -157,20 +158,20 @@ The coordinator state for this date carries no lanes snapshot, so per-row lane a
 
 ## Model report cards
 
+### gpt-6-1-sol - 95/100
+
+- Headline: Amazon Releases Ergo, a 1.1T Open-Weights Model for Agentic Work
+- Worker status: review_required; elapsed: 5m 41s (Worker-reported elapsed counter from run.json.)
+- Arithmetic: 1 × 5 + 5 × 9 + 9 × 5 = 95.
+- Eligible stories: Amazon releases Ergo, a 1.1-trillion-parameter open-weights model for coding and agentic work; Google DeepMind open-sources CellGemma, a model that predicts how cells respond to drugs and treatments; Z.ai opens the GLM-5.4 API at unchanged GLM-5.3 pricing; OpenAI and AWS expand their partnership with GPT-6.2 Cyber on Bedrock and up to $25 million in security credits; NVIDIA announces the Nemotron 4 open-model family and an open Model Risk Bench at GTC Washington, D.C..
+- Other stories: None.
+
 ### gemini-4-argon - 90/100
 
 - Headline: Amazon Releases 1.1T Open-Weights Ergo Model and Trainium3SR Inference System
 - Worker status: complete_local; elapsed: 13m 49s (Worker-reported elapsed counter from run.json.)
 - Arithmetic: 1 × 5 + 5 × 9 + 8 × 5 = 90.
 - Eligible stories: Amazon releases Ergo, a 1.1-trillion-parameter open-weights model for coding and agentic work; OpenAI and AWS expand their partnership with GPT-6.2 Cyber on Bedrock and up to $25 million in security credits; Google DeepMind open-sources CellGemma, a model that predicts how cells respond to drugs and treatments; NVIDIA announces the Nemotron 4 open-model family and an open Model Risk Bench at GTC Washington, D.C.; Z.ai opens the GLM-5.4 API at unchanged GLM-5.3 pricing.
-- Other stories: None.
-
-### gpt-6-1-sol - 90/100
-
-- Headline: Amazon Releases Ergo, a 1.1T Open-Weights Model for Agentic Work
-- Worker status: review_required; elapsed: 5m 41s (Worker-reported elapsed counter from run.json.)
-- Arithmetic: 1 × 5 + 5 × 9 + 8 × 5 = 90.
-- Eligible stories: Amazon releases Ergo, a 1.1-trillion-parameter open-weights model for coding and agentic work; Google DeepMind open-sources CellGemma, a model that predicts how cells respond to drugs and treatments; Z.ai opens the GLM-5.4 API at unchanged GLM-5.3 pricing; OpenAI and AWS expand their partnership with GPT-6.2 Cyber on Bedrock and up to $25 million in security credits; NVIDIA announces the Nemotron 4 open-model family and an open Model Risk Bench at GTC Washington, D.C..
 - Other stories: None.
 
 ### kimi-k3-1-pro - 90/100
@@ -205,6 +206,14 @@ The coordinator state for this date carries no lanes snapshot, so per-row lane a
 - Eligible stories: Amazon releases Ergo, a 1.1-trillion-parameter open-weights model for coding and agentic work; Google DeepMind open-sources CellGemma, a model that predicts how cells respond to drugs and treatments; OpenAI and AWS expand their partnership with GPT-6.2 Cyber on Bedrock and up to $25 million in security credits; NVIDIA announces the Nemotron 4 open-model family and an open Model Risk Bench at GTC Washington, D.C..
 - Other stories: Meta opens orders for the $299 Muse Charm AI agent pendant with a year of Verizon 5G.
 
+### gpt-6-astra - 81/100
+
+- Headline: Amazon Releases Ergo Open-Weights Model for Coding and Agents
+- Worker status: review_required; elapsed: 4m 02s (Worker-reported elapsed counter from run.json.)
+- Arithmetic: 1 × 5 + 4 × 9 + 8 × 5 = 81.
+- Eligible stories: Amazon releases Ergo, a 1.1-trillion-parameter open-weights model for coding and agentic work; Z.ai opens the GLM-5.4 API at unchanged GLM-5.3 pricing; OpenAI and AWS expand their partnership with GPT-6.2 Cyber on Bedrock and up to $25 million in security credits; Google DeepMind open-sources CellGemma, a model that predicts how cells respond to drugs and treatments.
+- Other stories: Reflection AI publishes Iris safety releases: an open safety benchmark with safeguards and the Iris Cyber Probe for inference-time monitoring.
+
 ### grok-4-7 - 81/100
 
 - Headline: Amazon Releases Ergo, a 1.1 Trillion-Parameter Open-Weights Model
@@ -212,6 +221,14 @@ The coordinator state for this date carries no lanes snapshot, so per-row lane a
 - Arithmetic: 1 × 5 + 4 × 9 + 8 × 5 = 81.
 - Eligible stories: Amazon releases Ergo, a 1.1-trillion-parameter open-weights model for coding and agentic work; Google DeepMind open-sources CellGemma, a model that predicts how cells respond to drugs and treatments; OpenAI and AWS expand their partnership with GPT-6.2 Cyber on Bedrock and up to $25 million in security credits; Z.ai opens the GLM-5.4 API at unchanged GLM-5.3 pricing.
 - Other stories: NVIDIA and SpaceX co-design the Kyber Galaxy Vera Rubin NVL72 platform for orbital AI data centers.
+
+### minimax-m3-1-flash - 80/100
+
+- Headline: OpenAI and AWS Bring GPT-6.2 Cyber to Bedrock
+- Worker status: complete_local; elapsed: 4m 00s (Worker-reported elapsed counter from run.json.)
+- Arithmetic: 0 × 5 + 5 × 9 + 7 × 5 = 80.
+- Eligible stories: OpenAI and AWS expand their partnership with GPT-6.2 Cyber on Bedrock and up to $25 million in security credits; NVIDIA announces the Nemotron 4 open-model family and an open Model Risk Bench at GTC Washington, D.C.; Z.ai opens the GLM-5.4 API at unchanged GLM-5.3 pricing; Google DeepMind open-sources CellGemma, a model that predicts how cells respond to drugs and treatments; Amazon releases Ergo, a 1.1-trillion-parameter open-weights model for coding and agentic work.
+- Other stories: None.
 
 ### opus-5-5 - 77/100
 
@@ -221,6 +238,14 @@ The coordinator state for this date carries no lanes snapshot, so per-row lane a
 - Eligible stories: Amazon releases Ergo, a 1.1-trillion-parameter open-weights model for coding and agentic work; OpenAI and AWS expand their partnership with GPT-6.2 Cyber on Bedrock and up to $25 million in security credits; Google DeepMind open-sources CellGemma, a model that predicts how cells respond to drugs and treatments.
 - Other stories: NVIDIA and SpaceX co-design the Kyber Galaxy Vera Rubin NVL72 platform for orbital AI data centers; ByteDance releases Seed TTS 3.0 with 1,000-plus voices across 100-plus languages.
 
+### fable-5-1 - 76/100
+
+- Headline: Amazon Releases Ergo, a 1.1T Open-Weights Model Rated the Leading US Open Model by Artificial Analysis
+- Worker status: review_required; elapsed: 13m 20s (Worker-reported elapsed counter from run.json.)
+- Arithmetic: 1 × 5 + 4 × 9 + 7 × 5 = 76.
+- Eligible stories: Amazon releases Ergo, a 1.1-trillion-parameter open-weights model for coding and agentic work; OpenAI and AWS expand their partnership with GPT-6.2 Cyber on Bedrock and up to $25 million in security credits; Google DeepMind open-sources CellGemma, a model that predicts how cells respond to drugs and treatments; Z.ai opens the GLM-5.4 API at unchanged GLM-5.3 pricing.
+- Other stories: NVIDIA and SpaceX co-design the Kyber Galaxy Vera Rubin NVL72 platform for orbital AI data centers.
+
 ### fable-5-2 - 76/100
 
 - Headline: Amazon Releases Ergo, a 1.1-Trillion-Parameter Open-Weights Model
@@ -229,20 +254,20 @@ The coordinator state for this date carries no lanes snapshot, so per-row lane a
 - Eligible stories: Amazon releases Ergo, a 1.1-trillion-parameter open-weights model for coding and agentic work; OpenAI and AWS expand their partnership with GPT-6.2 Cyber on Bedrock and up to $25 million in security credits; NVIDIA announces the Nemotron 4 open-model family and an open Model Risk Bench at GTC Washington, D.C.; Google DeepMind open-sources CellGemma, a model that predicts how cells respond to drugs and treatments.
 - Other stories: AWS will run Anthropic's Claude inside customers' own data centers.
 
-### gpt-6-astra - 76/100
+### gpt-6-1-terra - 76/100
 
-- Headline: Amazon Releases Ergo Open-Weights Model for Coding and Agents
-- Worker status: review_required; elapsed: 4m 02s (Worker-reported elapsed counter from run.json.)
+- Headline: Amazon Releases Ergo Open-Weights Model for Agentic Work
+- Worker status: review_required; elapsed: 4m 06s (Lower bound: elapsed from first observed clock timestamp in run.json (exact first-action timestamp not captured).)
 - Arithmetic: 1 × 5 + 4 × 9 + 7 × 5 = 76.
-- Eligible stories: Amazon releases Ergo, a 1.1-trillion-parameter open-weights model for coding and agentic work; Z.ai opens the GLM-5.4 API at unchanged GLM-5.3 pricing; OpenAI and AWS expand their partnership with GPT-6.2 Cyber on Bedrock and up to $25 million in security credits; Google DeepMind open-sources CellGemma, a model that predicts how cells respond to drugs and treatments.
-- Other stories: Reflection AI publishes Iris safety releases: an open safety benchmark with safeguards and the Iris Cyber Probe for inference-time monitoring.
+- Eligible stories: Amazon releases Ergo, a 1.1-trillion-parameter open-weights model for coding and agentic work; Z.ai opens the GLM-5.4 API at unchanged GLM-5.3 pricing; Google DeepMind open-sources CellGemma, a model that predicts how cells respond to drugs and treatments; OpenAI and AWS expand their partnership with GPT-6.2 Cyber on Bedrock and up to $25 million in security credits.
+- Other stories: Amazon unveils the Trainium3SR inference chip at re:Invent.
 
-### minimax-m3-1-flash - 75/100
+### gpt-6-2-astra - 75/100
 
-- Headline: OpenAI and AWS Bring GPT-6.2 Cyber to Bedrock
-- Worker status: complete_local; elapsed: 4m 00s (Worker-reported elapsed counter from run.json.)
-- Arithmetic: 0 × 5 + 5 × 9 + 6 × 5 = 75.
-- Eligible stories: OpenAI and AWS expand their partnership with GPT-6.2 Cyber on Bedrock and up to $25 million in security credits; NVIDIA announces the Nemotron 4 open-model family and an open Model Risk Bench at GTC Washington, D.C.; Z.ai opens the GLM-5.4 API at unchanged GLM-5.3 pricing; Google DeepMind open-sources CellGemma, a model that predicts how cells respond to drugs and treatments; Amazon releases Ergo, a 1.1-trillion-parameter open-weights model for coding and agentic work.
+- Headline: Amazon releases Ergo, an open-weights model for coding and professional work
+- Worker status: complete_local; elapsed: 5m 31s (Worker-reported elapsed counter from run.json.)
+- Arithmetic: 1 × 5 + 5 × 9 + 5 × 5 = 75.
+- Eligible stories: Amazon releases Ergo, a 1.1-trillion-parameter open-weights model for coding and agentic work; OpenAI and AWS expand their partnership with GPT-6.2 Cyber on Bedrock and up to $25 million in security credits; Google DeepMind open-sources CellGemma, a model that predicts how cells respond to drugs and treatments; Z.ai opens the GLM-5.4 API at unchanged GLM-5.3 pricing; NVIDIA announces the Nemotron 4 open-model family and an open Model Risk Bench at GTC Washington, D.C..
 - Other stories: None.
 
 ### qwen-3-8-max-0902 - 72/100
@@ -253,21 +278,21 @@ The coordinator state for this date carries no lanes snapshot, so per-row lane a
 - Eligible stories: OpenAI and AWS expand their partnership with GPT-6.2 Cyber on Bedrock and up to $25 million in security credits; Amazon releases Ergo, a 1.1-trillion-parameter open-weights model for coding and agentic work; Google DeepMind open-sources CellGemma, a model that predicts how cells respond to drugs and treatments.
 - Other stories: NVIDIA and SpaceX co-design the Kyber Galaxy Vera Rubin NVL72 platform for orbital AI data centers; Aries Global raises $500 million from General Catalyst for AI rollups.
 
-### fable-5-1 - 71/100
+### gemini-4-hydrogen - 71/100
 
-- Headline: Amazon Releases Ergo, a 1.1T Open-Weights Model Rated the Leading US Open Model by Artificial Analysis
-- Worker status: review_required; elapsed: 13m 20s (Worker-reported elapsed counter from run.json.)
-- Arithmetic: 1 × 5 + 4 × 9 + 6 × 5 = 71.
-- Eligible stories: Amazon releases Ergo, a 1.1-trillion-parameter open-weights model for coding and agentic work; OpenAI and AWS expand their partnership with GPT-6.2 Cyber on Bedrock and up to $25 million in security credits; Google DeepMind open-sources CellGemma, a model that predicts how cells respond to drugs and treatments; Z.ai opens the GLM-5.4 API at unchanged GLM-5.3 pricing.
-- Other stories: NVIDIA and SpaceX co-design the Kyber Galaxy Vera Rubin NVL72 platform for orbital AI data centers.
+- Headline: Google DeepMind Releases Open CellGemma Model to Predict Cancer Drug Responses
+- Worker status: complete_local; elapsed: 3m 53s (Worker-reported elapsed counter from run.json.)
+- Arithmetic: 0 × 5 + 4 × 9 + 7 × 5 = 71.
+- Eligible stories: Google DeepMind open-sources CellGemma, a model that predicts how cells respond to drugs and treatments; OpenAI and AWS expand their partnership with GPT-6.2 Cyber on Bedrock and up to $25 million in security credits; Amazon releases Ergo, a 1.1-trillion-parameter open-weights model for coding and agentic work; NVIDIA announces the Nemotron 4 open-model family and an open Model Risk Bench at GTC Washington, D.C..
+- Other stories: Meta opens orders for the $299 Muse Charm AI agent pendant with a year of Verizon 5G.
 
-### gpt-6-1-terra - 71/100
+### glm-5-4 - 71/100
 
-- Headline: Amazon Releases Ergo Open-Weights Model for Agentic Work
-- Worker status: review_required; elapsed: 4m 06s (Lower bound: elapsed from first observed clock timestamp in run.json (exact first-action timestamp not captured).)
-- Arithmetic: 1 × 5 + 4 × 9 + 6 × 5 = 71.
-- Eligible stories: Amazon releases Ergo, a 1.1-trillion-parameter open-weights model for coding and agentic work; Z.ai opens the GLM-5.4 API at unchanged GLM-5.3 pricing; Google DeepMind open-sources CellGemma, a model that predicts how cells respond to drugs and treatments; OpenAI and AWS expand their partnership with GPT-6.2 Cyber on Bedrock and up to $25 million in security credits.
-- Other stories: Amazon unveils the Trainium3SR inference chip at re:Invent.
+- Headline: OpenAI Announces GPT-6.2 Cyber and Expands AWS Partnership With Up to $25 Million in Credits
+- Worker status: review_required; elapsed: 3m 55s (Worker-reported elapsed counter from run.json.)
+- Arithmetic: 0 × 5 + 4 × 9 + 7 × 5 = 71.
+- Eligible stories: OpenAI and AWS expand their partnership with GPT-6.2 Cyber on Bedrock and up to $25 million in security credits; Amazon releases Ergo, a 1.1-trillion-parameter open-weights model for coding and agentic work; Google DeepMind open-sources CellGemma, a model that predicts how cells respond to drugs and treatments; NVIDIA announces the Nemotron 4 open-model family and an open Model Risk Bench at GTC Washington, D.C..
+- Other stories: Meta opens orders for the $299 Muse Charm AI agent pendant with a year of Verizon 5G.
 
 ### gpt-6-luna - 71/100
 
@@ -277,13 +302,13 @@ The coordinator state for this date carries no lanes snapshot, so per-row lane a
 - Eligible stories: Google DeepMind open-sources CellGemma, a model that predicts how cells respond to drugs and treatments; Amazon releases Ergo, a 1.1-trillion-parameter open-weights model for coding and agentic work; OpenAI and AWS expand their partnership with GPT-6.2 Cyber on Bedrock and up to $25 million in security credits; NVIDIA announces the Nemotron 4 open-model family and an open Model Risk Bench at GTC Washington, D.C..
 - Other stories: Reflection AI publishes Iris safety releases: an open safety benchmark with safeguards and the Iris Cyber Probe for inference-time monitoring.
 
-### gpt-6-2-astra - 70/100
+### gpt-6-2-sol - 67/100
 
-- Headline: Amazon releases Ergo, an open-weights model for coding and professional work
-- Worker status: complete_local; elapsed: 5m 31s (Worker-reported elapsed counter from run.json.)
-- Arithmetic: 1 × 5 + 5 × 9 + 4 × 5 = 70.
-- Eligible stories: Amazon releases Ergo, a 1.1-trillion-parameter open-weights model for coding and agentic work; OpenAI and AWS expand their partnership with GPT-6.2 Cyber on Bedrock and up to $25 million in security credits; Google DeepMind open-sources CellGemma, a model that predicts how cells respond to drugs and treatments; Z.ai opens the GLM-5.4 API at unchanged GLM-5.3 pricing; NVIDIA announces the Nemotron 4 open-model family and an open Model Risk Bench at GTC Washington, D.C..
-- Other stories: None.
+- Headline: Amazon Releases Ergo, an Open-Weights Model for Coding and Enterprise Agents
+- Worker status: complete_local; elapsed: 7m 07s (Worker-reported elapsed counter from run.json.)
+- Arithmetic: 1 × 5 + 3 × 9 + 7 × 5 = 67.
+- Eligible stories: Amazon releases Ergo, a 1.1-trillion-parameter open-weights model for coding and agentic work; Google DeepMind open-sources CellGemma, a model that predicts how cells respond to drugs and treatments; OpenAI and AWS expand their partnership with GPT-6.2 Cyber on Bedrock and up to $25 million in security credits.
+- Other stories: Ai2 releases DR Tulu 2, a research agent trained with simulated search; DeepSeek open-sources more of its DeepInfer inference stack for Huawei Ascend, with live cluster economics.
 
 ### deepseek-v4-1-flash-1017 - 66/100
 
@@ -293,27 +318,11 @@ The coordinator state for this date carries no lanes snapshot, so per-row lane a
 - Eligible stories: Amazon releases Ergo, a 1.1-trillion-parameter open-weights model for coding and agentic work; OpenAI and AWS expand their partnership with GPT-6.2 Cyber on Bedrock and up to $25 million in security credits; Google DeepMind open-sources CellGemma, a model that predicts how cells respond to drugs and treatments; Z.ai opens the GLM-5.4 API at unchanged GLM-5.3 pricing.
 - Other stories: NVIDIA and partners plan up to $500 billion in U.S. computing output, chip production and jobs.
 
-### gemini-4-hydrogen - 66/100
-
-- Headline: Google DeepMind Releases Open CellGemma Model to Predict Cancer Drug Responses
-- Worker status: complete_local; elapsed: 3m 53s (Worker-reported elapsed counter from run.json.)
-- Arithmetic: 0 × 5 + 4 × 9 + 6 × 5 = 66.
-- Eligible stories: Google DeepMind open-sources CellGemma, a model that predicts how cells respond to drugs and treatments; OpenAI and AWS expand their partnership with GPT-6.2 Cyber on Bedrock and up to $25 million in security credits; Amazon releases Ergo, a 1.1-trillion-parameter open-weights model for coding and agentic work; NVIDIA announces the Nemotron 4 open-model family and an open Model Risk Bench at GTC Washington, D.C..
-- Other stories: Meta opens orders for the $299 Muse Charm AI agent pendant with a year of Verizon 5G.
-
-### gpt-6-2-sol - 62/100
-
-- Headline: Amazon Releases Ergo, an Open-Weights Model for Coding and Enterprise Agents
-- Worker status: complete_local; elapsed: 7m 07s (Worker-reported elapsed counter from run.json.)
-- Arithmetic: 1 × 5 + 3 × 9 + 6 × 5 = 62.
-- Eligible stories: Amazon releases Ergo, a 1.1-trillion-parameter open-weights model for coding and agentic work; Google DeepMind open-sources CellGemma, a model that predicts how cells respond to drugs and treatments; OpenAI and AWS expand their partnership with GPT-6.2 Cyber on Bedrock and up to $25 million in security credits.
-- Other stories: Ai2 releases DR Tulu 2, a research agent trained with simulated search; DeepSeek open-sources more of its DeepInfer inference stack for Huawei Ascend, with live cluster economics.
-
-### sonnet-5-5 - 61/100
+### sonnet-5-5 - 66/100
 
 - Headline: Amazon Releases Ergo, a 1.1T-Parameter Open-Weight Model for Coding and Agents
 - Worker status: review_required; elapsed: 3m 15s (Worker-reported elapsed counter from run.json.)
-- Arithmetic: 1 × 5 + 4 × 9 + 4 × 5 = 61.
+- Arithmetic: 1 × 5 + 4 × 9 + 5 × 5 = 66.
 - Eligible stories: Amazon releases Ergo, a 1.1-trillion-parameter open-weights model for coding and agentic work; OpenAI and AWS expand their partnership with GPT-6.2 Cyber on Bedrock and up to $25 million in security credits; Google DeepMind open-sources CellGemma, a model that predicts how cells respond to drugs and treatments; NVIDIA announces the Nemotron 4 open-model family and an open Model Risk Bench at GTC Washington, D.C..
 - Other stories: NVIDIA and SpaceX co-design the Kyber Galaxy Vera Rubin NVL72 platform for orbital AI data centers.
 
@@ -450,6 +459,18 @@ Source: `2026-12-02/glm-5-3/`. Coordinator run: `cron-request.b9683952-c18b-42ef
 5. [Amazon Unveils Trainium3SR Inference Chip at re:Invent](https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip) -> **Amazon unveils the Trainium3SR inference chip at re:Invent**
 
 Tweet IDs in order: 2127704654545121465, 2127978422441767192, 2127953840486179105, 2127996986179633645, 2127986314566115655, 2127654075080577457, 2128031370916347910, 2128017309474394227, 2127876249452511497, 2128058238365270308.
+
+### glm-5-4
+
+Source: `2026-12-02/glm-5-4/`. Coordinator run: `cron-request.d4dd464d-b934-4ff3-8a48-7ee3eb6ba52e`; worker session `e931397d-081d-4448-a946-c08ea18954db`.
+
+1. [OpenAI Announces GPT-6.2 Cyber and Expands AWS Partnership With Up to $25 Million in Credits](https://x.com/OpenAI/status/2127923202923860274) -> **OpenAI and AWS expand their partnership with GPT-6.2 Cyber on Bedrock and up to $25 million in security credits**
+2. [Amazon Releases Ergo, a 1.1-Trillion-Parameter Open-Weights Model for Coding and Agents](https://www.aboutamazon.com/amazon-ergo) -> **Amazon releases Ergo, a 1.1-trillion-parameter open-weights model for coding and agentic work**
+3. [Google DeepMind Releases CellGemma, an Open Model That Predicts How Human Cells Respond to Treatment](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/) -> **Google DeepMind open-sources CellGemma, a model that predicts how cells respond to drugs and treatments**
+4. [NVIDIA Unveils Nemotron 4 Open Model Family and Model Risk Bench at GTC Washington](https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries) -> **NVIDIA announces the Nemotron 4 open-model family and an open Model Risk Bench at GTC Washington, D.C.**
+5. [Meta Opens $299 Muse Charm Orders, a Keychain-Sized Device for Its Muse Agent](https://particle.news/story/meta-opens-sales-for-299-muse-charm-keychain-ai) -> **Meta opens orders for the $299 Muse Charm AI agent pendant with a year of Verizon 5G**
+
+Tweet IDs in order: 2127923202923860274, 2127880592868229498, 2127810443485851867, 2127850794989109276, 2127873158245998930, 2127750710158614702, 2127749329909911850, 2127978422441767192, 2127953840486179105, 2127704654545121465.
 
 ### gpt-6-1-sol
 
@@ -621,4 +642,4 @@ Tweet IDs in order: 2127922309256388620, 2127880592868229498, 212792736592997202
 
 ## Verification
 
-Twenty-three headline votes; 115 story votes across 17 event groups; 230 tweet votes across 48 exact IDs. Companion audit JSON retains source selections and 138 source hashes. Votes, cutoffs, ranks, hashes, HTML post IDs and table structure are independently recomputed by verify_consensus.py. No new model runs or publication.
+24 headline votes; 120 story votes across 17 event groups; 240 tweet votes across 48 exact IDs. Companion audit JSON retains source selections and 144 source hashes. Votes, cutoffs, ranks, hashes, HTML post IDs and table structure are independently recomputed by verify_consensus.py. No new model runs or publication.

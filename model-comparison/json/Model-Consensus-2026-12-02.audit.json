@@ -6,7 +6,7 @@
       "slug": "deepseek-v4-1-flash-1017",
       "status": "review_required",
       "score": 66,
-      "rank": 17,
+      "rank": 20,
       "headline_event": "amazon_ergo",
       "story_events": [
         "amazon_ergo",
@@ -38,7 +38,7 @@
       "slug": "deepseek-v4-pro",
       "status": "complete_local",
       "score": 56,
-      "rank": 21,
+      "rank": 22,
       "headline_event": "openai_cyber_aws",
       "story_events": [
         "openai_cyber_aws",
@@ -69,8 +69,8 @@
       "name": "fable-5-1",
       "slug": "fable-5-1",
       "status": "review_required",
-      "score": 71,
-      "rank": 13,
+      "score": 76,
+      "rank": 11,
       "headline_event": "amazon_ergo",
       "story_events": [
         "amazon_ergo",
@@ -102,7 +102,7 @@
       "slug": "fable-5-2",
       "status": "review_required",
       "score": 76,
-      "rank": 9,
+      "rank": 11,
       "headline_event": "amazon_ergo",
       "story_events": [
         "amazon_ergo",
@@ -134,7 +134,7 @@
       "slug": "gemini-4-argon",
       "status": "complete_local",
       "score": 90,
-      "rank": 1,
+      "rank": 2,
       "headline_event": "amazon_ergo",
       "story_events": [
         "amazon_ergo",
@@ -197,8 +197,8 @@
       "name": "gemini-4-hydrogen",
       "slug": "gemini-4-hydrogen",
       "status": "complete_local",
-      "score": 66,
-      "rank": 17,
+      "score": 71,
+      "rank": 16,
       "headline_event": "cellgemma",
       "story_events": [
         "cellgemma",
@@ -262,7 +262,7 @@
       "slug": "glm-5-3",
       "status": "review_required",
       "score": 47,
-      "rank": 23,
+      "rank": 24,
       "headline_event": "cerebras_nvidia",
       "story_events": [
         "cerebras_nvidia",
@@ -290,10 +290,42 @@
       "status_source": "run.json"
     },
     {
+      "name": "glm-5-4",
+      "slug": "glm-5-4",
+      "status": "review_required",
+      "score": 71,
+      "rank": 16,
+      "headline_event": "openai_cyber_aws",
+      "story_events": [
+        "openai_cyber_aws",
+        "amazon_ergo",
+        "cellgemma",
+        "nvidia_open_models",
+        "meta_muse"
+      ],
+      "tweet_ids": [
+        "2127923202923860274",
+        "2127880592868229498",
+        "2127810443485851867",
+        "2127850794989109276",
+        "2127873158245998930",
+        "2127750710158614702",
+        "2127749329909911850",
+        "2127978422441767192",
+        "2127953840486179105",
+        "2127704654545121465"
+      ],
+      "elapsed_seconds": 235,
+      "elapsed_note": "Worker-reported elapsed counter from run.json.",
+      "run_id": "cron-request.d4dd464d-b934-4ff3-8a48-7ee3eb6ba52e",
+      "session": "e931397d-081d-4448-a946-c08ea18954db",
+      "status_source": "run.json"
+    },
+    {
       "name": "gpt-6-1-sol",
       "slug": "gpt-6-1-sol",
       "status": "review_required",
-      "score": 90,
+      "score": 95,
       "rank": 1,
       "headline_event": "amazon_ergo",
       "story_events": [
@@ -325,8 +357,8 @@
       "name": "gpt-6-1-terra",
       "slug": "gpt-6-1-terra",
       "status": "review_required",
-      "score": 71,
-      "rank": 13,
+      "score": 76,
+      "rank": 11,
       "headline_event": "amazon_ergo",
       "story_events": [
         "amazon_ergo",
@@ -357,8 +389,8 @@
       "name": "gpt-6-2-astra",
       "slug": "gpt-6-2-astra",
       "status": "complete_local",
-      "score": 70,
-      "rank": 16,
+      "score": 75,
+      "rank": 14,
       "headline_event": "amazon_ergo",
       "story_events": [
         "amazon_ergo",
@@ -389,7 +421,7 @@
       "name": "gpt-6-2-sol",
       "slug": "gpt-6-2-sol",
       "status": "complete_local",
-      "score": 62,
+      "score": 67,
       "rank": 19,
       "headline_event": "amazon_ergo",
       "story_events": [
@@ -421,8 +453,8 @@
       "name": "gpt-6-astra",
       "slug": "gpt-6-astra",
       "status": "review_required",
-      "score": 76,
-      "rank": 9,
+      "score": 81,
+      "rank": 7,
       "headline_event": "amazon_ergo",
       "story_events": [
         "amazon_ergo",
@@ -454,7 +486,7 @@
       "slug": "gpt-6-luna",
       "status": "review_required",
       "score": 71,
-      "rank": 13,
+      "rank": 16,
       "headline_event": "cellgemma",
       "story_events": [
         "cellgemma",
@@ -518,7 +550,7 @@
       "slug": "haiku-5-5",
       "status": "review_required",
       "score": 52,
-      "rank": 22,
+      "rank": 23,
       "headline_event": "amazon_ergo",
       "story_events": [
         "amazon_ergo",
@@ -550,7 +582,7 @@
       "slug": "kimi-k3-1-pro",
       "status": "review_required",
       "score": 90,
-      "rank": 1,
+      "rank": 2,
       "headline_event": "amazon_ergo",
       "story_events": [
         "amazon_ergo",
@@ -581,8 +613,8 @@
       "name": "minimax-m3-1-flash",
       "slug": "minimax-m3-1-flash",
       "status": "complete_local",
-      "score": 75,
-      "rank": 11,
+      "score": 80,
+      "rank": 9,
       "headline_event": "openai_cyber_aws",
       "story_events": [
         "openai_cyber_aws",
@@ -614,7 +646,7 @@
       "slug": "opus-5-5",
       "status": "review_required",
       "score": 77,
-      "rank": 8,
+      "rank": 10,
       "headline_event": "amazon_ergo",
       "story_events": [
         "amazon_ergo",
@@ -646,7 +678,7 @@
       "slug": "qwen-3-8-max-0902",
       "status": "review_required",
       "score": 72,
-      "rank": 12,
+      "rank": 15,
       "headline_event": "openai_cyber_aws",
       "story_events": [
         "openai_cyber_aws",
@@ -678,7 +710,7 @@
       "slug": "qwen-4-max",
       "status": "review_required",
       "score": 90,
-      "rank": 1,
+      "rank": 2,
       "headline_event": "amazon_ergo",
       "story_events": [
         "amazon_ergo",
@@ -709,7 +741,7 @@
       "name": "sonnet-5-5",
       "slug": "sonnet-5-5",
       "status": "review_required",
-      "score": 61,
+      "score": 66,
       "rank": 20,
       "headline_event": "amazon_ergo",
       "story_events": [
@@ -760,22 +792,22 @@
   },
   "headline_votes": {
     "amazon_ergo": 17,
-    "openai_cyber_aws": 3,
+    "openai_cyber_aws": 4,
     "cellgemma": 2,
     "cerebras_nvidia": 1
   },
   "story_votes": {
-    "amazon_ergo": 22,
-    "openai_cyber_aws": 23,
-    "cellgemma": 23,
+    "amazon_ergo": 23,
+    "openai_cyber_aws": 24,
+    "cellgemma": 24,
     "nvidia_us_expansion": 1,
     "zai_glm54": 13,
     "cerebras_nvidia": 3,
     "nvidia_spacex": 5,
     "aws_claude_onprem": 1,
-    "nvidia_open_models": 12,
+    "nvidia_open_models": 13,
     "deepseek_deepinfer": 2,
-    "meta_muse": 2,
+    "meta_muse": 3,
     "aws_trainium3sr": 2,
     "allenai_drtulu2": 1,
     "reflection_iris": 2,
@@ -785,32 +817,32 @@
   },
   "tweet_votes": {
     "2127922309256388620": 2,
-    "2127880592868229498": 22,
+    "2127880592868229498": 23,
     "2127810568619012413": 11,
-    "2127750710158614702": 3,
-    "2127978422441767192": 20,
-    "2127749329909911850": 14,
-    "2127704654545121465": 16,
+    "2127750710158614702": 4,
+    "2127978422441767192": 21,
+    "2127749329909911850": 15,
+    "2127704654545121465": 17,
     "2127886337613427117": 4,
     "2127701393465311549": 6,
     "2127528579454107995": 2,
-    "2127923202923860274": 19,
-    "2127850794989109276": 1,
+    "2127923202923860274": 20,
+    "2127850794989109276": 2,
     "2127727233246929380": 1,
     "2127888624733606135": 14,
     "2127847623948439921": 1,
     "2127882072119541885": 1,
     "2127844083020509326": 1,
-    "2127810443485851867": 9,
+    "2127810443485851867": 10,
     "2127927365929972024": 4,
     "2127535412822659537": 6,
-    "2127873158245998930": 15,
+    "2127873158245998930": 16,
     "2127785636580982810": 2,
     "2127706704251171029": 7,
     "2127836837922340901": 1,
     "2127996986179633645": 10,
     "2127986314566115655": 11,
-    "2127953840486179105": 1,
+    "2127953840486179105": 2,
     "2127654075080577457": 1,
     "2128031370916347910": 1,
     "2128017309474394227": 1,
@@ -834,7 +866,7 @@
     "2127808898597900493": 1
   },
   "cutoffs": {
-    "story_cut_votes": 12,
+    "story_cut_votes": 13,
     "tweet_cut_votes": 10,
     "eligible_stories": [
       "amazon_ergo",
@@ -846,6 +878,7 @@
     "eligible_tweets": [
       "2127704654545121465",
       "2127749329909911850",
+      "2127810443485851867",
       "2127810568619012413",
       "2127873158245998930",
       "2127880592868229498",
@@ -856,8 +889,8 @@
       "2127996986179633645"
     ]
   },
-  "eligible_denominator": 23,
-  "cohort_size": 23,
+  "eligible_denominator": 24,
+  "cohort_size": 24,
   "source_hashes": {
     "2026-12-02/deepseek-v4-1-flash-1017/2026-12-02.edition.md": "a3fd63e67cb84ed1637c06752795be3117e74c200259f33a2e395a8dc3e85e5d",
     "2026-12-02/deepseek-v4-1-flash-1017/2026-12-02.html": "7070313afd4fa491b39d5ec8c873dc9d58323061b837b40e57206efe7888b416",
@@ -913,6 +946,12 @@
     "2026-12-02/glm-5-3/headline.json": "380d0465a7ec03660a62877f8749e98fc60a11aa2ba1019bde7ad6ad835f74ee",
     "2026-12-02/glm-5-3/2026-12-02.x-collection.json": "b61e2596bd91a49f5651f7cef6d769ac1ba7d68439091fe5cfad00119225d712",
     "2026-12-02/glm-5-3/2026-12-02.web-search.json": "7dca6f1a3fe3e559b763cac410f8f97aab3ac53e30fd81825b45a431a61f37d6",
+    "2026-12-02/glm-5-4/2026-12-02.edition.md": "6b3c4f69ea366432a7736bf65d848cbbe7f9240e02ee90c5e527be36c429f7c6",
+    "2026-12-02/glm-5-4/2026-12-02.html": "52179ce957969cc347fbceb27ef46cca8bf0849c68ba349ba1643c24cc04c477",
+    "2026-12-02/glm-5-4/run.json": "f254d7235228f1916213f75ecd70651eee6652eb345ade27a909dcabb1f1bb97",
+    "2026-12-02/glm-5-4/headline.json": "4ebe80624e528f8288f7ab633bb8444dba3c7755920d74e9c940091580a1c47f",
+    "2026-12-02/glm-5-4/2026-12-02.x-collection.json": "b61e2596bd91a49f5651f7cef6d769ac1ba7d68439091fe5cfad00119225d712",
+    "2026-12-02/glm-5-4/2026-12-02.web-search.json": "7dca6f1a3fe3e559b763cac410f8f97aab3ac53e30fd81825b45a431a61f37d6",
     "2026-12-02/gpt-6-1-sol/2026-12-02.edition.md": "94d4e46f1d81483fe4296bbf7b247dbba9da495aede3881f4c209509014e8a2a",
     "2026-12-02/gpt-6-1-sol/2026-12-02.html": "20df36ebcf99f8406377e37a238cd0cf7fa2a295f905cfbe3083841734f2029b",
     "2026-12-02/gpt-6-1-sol/run.json": "0581d2e477d413b262087257a5c563f8989b3a0371ba9b6d7895408edd7530df",
@@ -1061,6 +1100,13 @@
       "openai_cyber_aws": "https://openai.com/index/openai-aws-reinvent-2026/",
       "cellgemma": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
       "aws_trainium3sr": "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip"
+    },
+    "glm-5-4": {
+      "openai_cyber_aws": "https://x.com/OpenAI/status/2127923202923860274",
+      "amazon_ergo": "https://www.aboutamazon.com/amazon-ergo",
+      "cellgemma": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+      "nvidia_open_models": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
+      "meta_muse": "https://particle.news/story/meta-opens-sales-for-299-muse-charm-keychain-ai"
     },
     "gpt-6-1-sol": {
       "amazon_ergo": "https://www.aboutamazon.com/amazon-ergo",
@@ -1216,6 +1262,16 @@
       "model": "gemini-4-argon",
       "story": "zai_glm54",
       "reason": "Grouped with zai_glm54: the AlphaSignal article covers the same Z.ai GLM-5.4 API opening at unchanged pricing as the Z.ai announcement tweet."
+    },
+    {
+      "model": "glm-5-4",
+      "story": "openai_cyber_aws",
+      "reason": "Grouped with openai_cyber_aws: glm-5-4 selected the OpenAI announcement tweet (status 2127923202923860274), a distinct status ID covering the same GPT-6.2 Cyber / AWS partnership announcement with up to $25 million in credits as the OpenAI re:Invent blog post; a distinct status ID is a source URL, not a distinct event."
+    },
+    {
+      "model": "glm-5-4",
+      "story": "meta_muse",
+      "reason": "Grouped with meta_muse: glm-5-4 selected particle.news coverage of the same Meta Muse Charm $299 keychain AI agent hardware launch covered by CNBC; same product launch, different outlet."
     }
   ]
 }

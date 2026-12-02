@@ -4,7 +4,7 @@
 
 # Model Summary: monthly
 
-Window: 2026-12-01 through 2026-12-02. As of 2026-12-02. Judging: complete.
+Window: 2026-12-01 through 2026-12-02. As of 2026-12-02. Judging: pending.
 
 Avg uses available readings only; SD is sample SD (n-1), unavailable below two readings. Elapsed Time is seconds. Cost is USD API-equivalent. Tokens include cache. ECPTS Avg pools costs/tokens on paired days and scales by 100,000,000. Missing days are not zeros. Historical backfill uses the preserved available evidence, not a claim of what was known then.
 
@@ -18,23 +18,24 @@ Avg uses available readings only; SD is sample SD (n-1), unavailable below two r
 | kimi-k3-1-pro | 85.500 | 6.364 | 90.000 | 81.000 |
 | qwen-4-max | 83.500 | 9.192 | 90.000 | 77.000 |
 | opus-5-5 | 81.500 | 6.364 | 77.000 | 86.000 |
+| gpt-6-1-sol | 81.000 | 19.799 | 95.000 | 67.000 |
+| fable-5-1 | 78.500 | 3.536 | 76.000 | 81.000 |
 | fable-5-2 | 78.500 | 3.536 | 76.000 | 81.000 |
-| gpt-6-1-sol | 78.500 | 16.263 | 90.000 | 67.000 |
 | qwen-3-8-max-0902 | 76.500 | 6.364 | 72.000 | 81.000 |
-| fable-5-1 | 76.000 | 7.071 | 71.000 | 81.000 |
+| gemini-4-hydrogen | 76.000 | 7.071 | 71.000 | 81.000 |
 | grok-4-7 | 76.000 | 7.071 | 81.000 | 71.000 |
-| gemini-4-hydrogen | 73.500 | 10.607 | 66.000 | 81.000 |
+| gpt-6-astra | 73.500 | 10.607 | 81.000 | 66.000 |
+| sonnet-5-5 | 73.500 | 10.607 | 66.000 | 81.000 |
 | deepseek-v4-1-flash-1017 | 71.000 | 7.071 | 66.000 | 76.000 |
-| gpt-6-astra | 71.000 | 7.071 | 76.000 | 66.000 |
-| sonnet-5-5 | 71.000 | 14.142 | 61.000 | 81.000 |
-| minimax-m3-1-flash | 66.000 | 12.728 | 75.000 | 57.000 |
+| glm-5-4 | 71.000 | unavailable | 71.000 |  |
+| minimax-m3-1-flash | 68.500 | 16.263 | 80.000 | 57.000 |
+| gpt-6-2-sol | 64.500 | 3.536 | 67.000 | 62.000 |
 | haiku-5-5 | 64.000 | 16.971 | 52.000 | 76.000 |
 | deepseek-v4-pro | 63.500 | 10.607 | 56.000 | 71.000 |
-| gpt-6-2-sol | 62.000 | 0.000 | 62.000 | 62.000 |
 | glm-5-3 | 61.500 | 20.506 | 47.000 | 76.000 |
 | gpt-6-luna | 59.000 | 16.971 | 71.000 | 47.000 |
-| gpt-6-1-terra | 54.500 | 23.335 | 71.000 | 38.000 |
-| gpt-6-2-astra | 54.000 | 22.627 | 70.000 | 38.000 |
+| gpt-6-1-terra | 57.000 | 26.870 | 76.000 | 38.000 |
+| gpt-6-2-astra | 56.500 | 26.163 | 75.000 | 38.000 |
 
 ## API Cost
 
@@ -48,6 +49,7 @@ Avg uses available readings only; SD is sample SD (n-1), unavailable below two r
 | haiku-5-5 | $0.4428 | $0.5005 | $0.3850 |
 | gemini-4-hydrogen | $0.5964 | $0.5878 | $0.6051 |
 | gpt-6-1-sol | $0.6788 | $0.6196 | $0.7381 |
+| glm-5-4 | $0.7929 | $0.7929 |  |
 | sonnet-5-5 | $1.0372 | $1.1320 | $0.9423 |
 | glm-5-3 | $1.0737 | $1.0221 | $1.1253 |
 | qwen-4-max | $1.1530 | $1.2367 | $1.0692 |
@@ -71,6 +73,7 @@ Avg uses available readings only; SD is sample SD (n-1), unavailable below two r
 | sonnet-5-5 | 177.0 | 25.5 | 195.0 | 159.0 |
 | gpt-6-astra | 220.5 | 30.4 | 242.0 | 199.0 |
 | gemini-4-hydrogen | 230.0 | 4.2 | 233.0 | 227.0 |
+| glm-5-4 | 235.0 | unavailable | 235.0 |  |
 | gpt-6-1-terra | 237.5 | 12.0 | 246.0 | 229.0 |
 | minimax-m3-1-flash | 237.5 | 3.5 | 240.0 | 235.0 |
 | gpt-6-2-astra | 259.0 | 101.8 | 331.0 | 187.0 |
@@ -101,6 +104,7 @@ Avg uses available readings only; SD is sample SD (n-1), unavailable below two r
 | gpt-6-1-terra | 1,749,312 | 1,873,249 | 1,625,375 |
 | gemini-4-hydrogen | 2,020,519 | 1,904,053 | 2,136,985 |
 | gemini-4-neon | 2,106,658.5 | 2,085,348 | 2,127,969 |
+| glm-5-4 | 2,244,634 | 2,244,634 |  |
 | sonnet-5-5 | 2,628,621.5 | 2,984,521 | 2,272,722 |
 | gpt-6-1-sol | 2,743,024 | 2,286,911 | 3,199,137 |
 | glm-5-3 | 3,089,265.5 | 3,014,170 | 3,164,361 |
@@ -135,6 +139,7 @@ Avg uses available readings only; SD is sample SD (n-1), unavailable below two r
 | gemini-4-hydrogen | 29.520 | 30.871 | 28.316 |
 | kimi-k3-1-pro | 33.177 | 35.300 | 31.821 |
 | glm-5-3 | 34.756 | 33.910 | 35.562 |
+| glm-5-4 | 35.324 | 35.324 |  |
 | gpt-6-2-sol | 35.545 | 33.574 | 37.427 |
 | qwen-3-8-max-0902 | 36.252 | 35.150 | 37.451 |
 | sonnet-5-5 | 39.456 | 37.929 | 41.461 |
@@ -152,6 +157,7 @@ Avg uses available readings only; SD is sample SD (n-1), unavailable below two r
 
 | Model | Avg | SD | 12/2 | 12/1 |
 |---|---:|---:|---:|---:|
+| glm-5-4 | 150 | unavailable | 150 |  |
 | gemini-4-neon | 140.5 | 34.6 | 165 | 116 |
 | gemini-4-argon | 140 | 24.0 | 157 | 123 |
 | fable-5-1 | 139.5 | 33.2 | 116 | 163 |
@@ -180,6 +186,7 @@ Avg uses available readings only; SD is sample SD (n-1), unavailable below two r
 
 | Model | Avg | SD | 12/2 | 12/1 |
 |---|---:|---:|---:|---:|
+| glm-5-4 | 489 | unavailable | 489 |  |
 | gemini-4-argon | 365.5 | 4.9 | 362 | 369 |
 | fable-5-1 | 362 | 8.5 | 368 | 356 |
 | gemini-4-neon | 347.5 | 9.2 | 341 | 354 |
@@ -208,29 +215,30 @@ Avg uses available readings only; SD is sample SD (n-1), unavailable below two r
 
 | Model | Avg | SD | 12/2 | 12/1 |
 |---|---:|---:|---:|---:|
-| deepseek-v4-1-flash-1017 | 4.050 | 0.354 | 4.300 | 3.800 |
-| gpt-6-2-astra | 3.700 | 0.424 | 4.000 | 3.400 |
-| deepseek-v4-pro | 3.400 | 0.283 | 3.200 | 3.600 |
-| fable-5-2 | 3.350 | 0.212 | 3.200 | 3.500 |
-| gemini-4-hydrogen | 3.350 | 0.212 | 3.200 | 3.500 |
-| gpt-6-2-sol | 3.350 | 0.354 | 3.100 | 3.600 |
-| glm-5-3 | 3.300 | 0.283 | 3.100 | 3.500 |
-| qwen-3-8-max-0902 | 3.250 | 0.212 | 3.100 | 3.400 |
-| gpt-6-luna | 3.200 | 0.000 | 3.200 | 3.200 |
-| haiku-5-5 | 3.200 | 0.000 | 3.200 | 3.200 |
-| sonnet-5-5 | 3.200 | 0.424 | 2.900 | 3.500 |
-| grok-4-7 | 3.150 | 0.212 | 3.000 | 3.300 |
-| minimax-m3-1-flash | 3.150 | 0.354 | 2.900 | 3.400 |
-| qwen-4-max | 3.100 | 0.141 | 3.000 | 3.200 |
-| opus-5-5 | 3.050 | 0.212 | 2.900 | 3.200 |
-| gpt-6-astra | 3.000 | 0.141 | 3.100 | 2.900 |
-| fable-5-1 | 2.950 | 0.071 | 3.000 | 2.900 |
-| gpt-6-1-sol | 2.900 | 0.424 | 2.600 | 3.200 |
-| gemini-4-carbon | 2.700 | 0.283 | 2.500 | 2.900 |
-| gemini-4-neon | 2.700 | 0.141 | 2.600 | 2.800 |
-| gpt-6-1-terra | 2.700 | 0.283 | 2.900 | 2.500 |
-| kimi-k3-1-pro | 2.650 | 0.354 | 2.900 | 2.400 |
-| gemini-4-argon | 2.550 | 0.071 | 2.500 | 2.600 |
+| deepseek-v4-1-flash-1017 | 3.800 | unavailable |  | 3.800 |
+| deepseek-v4-pro | 3.600 | unavailable |  | 3.600 |
+| gpt-6-2-sol | 3.600 | unavailable |  | 3.600 |
+| fable-5-2 | 3.500 | unavailable |  | 3.500 |
+| gemini-4-hydrogen | 3.500 | unavailable |  | 3.500 |
+| glm-5-3 | 3.500 | unavailable |  | 3.500 |
+| sonnet-5-5 | 3.500 | unavailable |  | 3.500 |
+| gpt-6-2-astra | 3.400 | unavailable |  | 3.400 |
+| minimax-m3-1-flash | 3.400 | unavailable |  | 3.400 |
+| qwen-3-8-max-0902 | 3.400 | unavailable |  | 3.400 |
+| grok-4-7 | 3.300 | unavailable |  | 3.300 |
+| gpt-6-1-sol | 3.200 | unavailable |  | 3.200 |
+| gpt-6-luna | 3.200 | unavailable |  | 3.200 |
+| haiku-5-5 | 3.200 | unavailable |  | 3.200 |
+| opus-5-5 | 3.200 | unavailable |  | 3.200 |
+| qwen-4-max | 3.200 | unavailable |  | 3.200 |
+| fable-5-1 | 2.900 | unavailable |  | 2.900 |
+| gemini-4-carbon | 2.900 | unavailable |  | 2.900 |
+| gpt-6-astra | 2.900 | unavailable |  | 2.900 |
+| gemini-4-neon | 2.800 | unavailable |  | 2.800 |
+| gemini-4-argon | 2.600 | unavailable |  | 2.600 |
+| gpt-6-1-terra | 2.500 | unavailable |  | 2.500 |
+| kimi-k3-1-pro | 2.400 | unavailable |  | 2.400 |
+| glm-5-4 | unavailable | unavailable |  |  |
 
 ## Archive
 
