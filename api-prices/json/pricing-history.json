@@ -3,16 +3,13 @@
  "status": "published",
  "updated_semantics": "First recorded or most recent observed numeric rate change per model/tier; not provider effective date.",
  "last_daily_verification": {
-  "checked_at": "2026-12-01T08:02:38.073497+00:00",
-  "status": "changed",
-  "changed_models": [
-   "gemini-4-argon",
-   "gemini-4-carbon"
-  ],
-  "base": "/home/openclaw/.openclaw/workspace/briefs/model-tests/pricing/2026-11-28T080209145863Z",
+  "checked_at": "2026-12-02T08:04:46.689686+00:00",
+  "status": "unchanged",
+  "changed_models": [],
+  "base": "/home/openclaw/.openclaw/workspace/briefs/model-tests/pricing/2026-12-01T080238073594Z",
   "models_checked": 24,
   "sources_checked": 15,
-  "note": "Tuesday, December 1, 2026 daily check: 23 models verified at their official sources plus the preserved GLM-5.4 override. Gemini 4 Argon and Gemini 4 Carbon introductory $2/$10/$0.10 rates ended November 30, 2026; the now-current Standard $4/$20/$0.20 rates (implicit caching only, effective December 1, 2026) were observed at the official Google pricing page and published in bundle 2026-12-01T080238073594Z. All other numeric rates and conditions unchanged."
+  "note": "Wednesday, December 2, 2026 daily check: 23 models verified at their official sources plus the preserved GLM-5.4 override; all numeric rates and applicability conditions unchanged, so no new bundle was published and the 2026-12-01 snapshot remains current. Notable: the official Z.AI rate card now lists GLM-5.4 at $1.4 input / $0.26 cached input / $4.4 output per million tokens, identical to the Ted-authorized GLM-5.3 proxy rates; reported for Ted's explicit replacement of the override, which remains preserved unchanged pending that approval."
  },
  "rows": [
   {
