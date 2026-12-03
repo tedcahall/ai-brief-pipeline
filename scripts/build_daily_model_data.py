@@ -113,7 +113,7 @@ def build(root, day, legacy_path=None):
 def render(obj):
     names=['Model','Consensus Score','API Cost','Elapsed Time','Total Tokens','ECPTS','Pulse Words','Story Words','Pulse Judge Score']
     out=[f"# Model Data: {obj['date']}",'', 'USD API-equivalent estimates; elapsed seconds; tokens include cache. ECPTS = cost / tokens × 100,000,000. Successful accepted runs only.', '',f"Judging: {obj['judging']['status']}.",'','| '+' | '.join(names)+' |','|---|'+'---:|'*8]
-    for model,row in obj['models'].items():out.append('| '+model+' | '+' | '.join(display(k,row['metrics'][k]) for k in METRICS)+' |')
+    for model,row in obj['models'].items():out.append('| '+model+' | '+' | '.join(display(k,row['metrics'][k],daily=True) for k in METRICS)+' |')
     return '\n'.join(out)+'\n'
 
 def write_daily(root,obj):

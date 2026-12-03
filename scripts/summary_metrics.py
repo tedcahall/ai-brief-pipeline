@@ -166,12 +166,16 @@ def extract_words(html):
     return {'pulse_words':word_count(' '.join(pulse)), 'story_words':sum(map(word_count,stories)),
             'per_story_words':list(map(word_count,stories)), 'adapter':'archived-id-paragraphs-v1'}
 
-def display(metric, value, *, aggregate=False):
+def display(metric, value, *, aggregate=False, daily=False):
     if value is None:return 'unavailable'
     v=number(value)
     if metric=='consensus_score' and not aggregate:
         if v % 1:raise ValueError('Daily consensus score must be an integer')
         return f'{v:.0f}'
+    if daily:
+        if metric=='api_cost':return f'${v:.2f}'
+        if metric=='elapsed_seconds':return f'{v:.0f}'
+        if metric in ('ecpts','pulse_judge_score'):return f'{v:.1f}'
     if metric=='api_cost':return f'${v:.4f}'
     if metric=='elapsed_seconds':return f'{v:.1f}'
     if metric in ('total_tokens','pulse_words','story_words'):return f'{v:,.1f}' if v%1 else f'{v:,.0f}'
