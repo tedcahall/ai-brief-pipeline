@@ -40,7 +40,7 @@ def render(obj):
         def key(item):
             model,s=item;v=number(s['avg']);return (v is None,(-v if higher else v) if v is not None else 0,model)
         for model,s in sorted(obj['metrics'][metric].items(),key=key):
-            cells=[model,display(metric,s['avg'])]+([display(metric,s['sd'])] if has_sd else [])+[display(metric,s['days'].get(d)) if s['days'].get(d) is not None else '' for d in obj['dates']]
+            cells=[model,display(metric,s['avg'],aggregate=True)]+([display(metric,s['sd'],aggregate=True)] if has_sd else [])+[display(metric,s['days'].get(d)) if s['days'].get(d) is not None else '' for d in obj['dates']]
             out.append('| '+' | '.join(cells)+' |')
         out.append('')
     return '\n'.join(out).rstrip()+'\n'
