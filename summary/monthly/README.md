@@ -50,6 +50,7 @@ Avg uses available readings only; SD is sample SD (n-1), unavailable below two r
 | haiku-5-5 | $0.4626 | $0.5023 | $0.5005 | $0.3850 |
 | gemini-4-hydrogen | $0.6160 | $0.6550 | $0.5878 | $0.6051 |
 | gpt-6-1-sol | $0.6868 | $0.7026 | $0.6196 | $0.7381 |
+| ergo-1-0 | $0.9599 | $0.9599 |  |  |
 | glm-5-4 | $1.0012 | $1.2094 | $0.7929 |  |
 | glm-5-3 | $1.0221 | $0.9188 | $1.0221 | $1.1253 |
 | qwen-4-max | $1.2121 | $1.3304 | $1.2367 | $1.0692 |
@@ -66,7 +67,6 @@ Avg uses available readings only; SD is sample SD (n-1), unavailable below two r
 | gemini-4-carbon | $5.0586 | $5.4485 | $5.5353 | $4.1921 |
 | fable-5-2 | $6.1629 | $5.7439 | $5.9572 | $6.7876 |
 | fable-5-1 | $8.8192 | $9.9075 | $9.7011 | $6.8491 |
-| ergo-1-0 | unavailable |  |  |  |
 
 ## Elapsed Time
 
@@ -137,6 +137,7 @@ Avg uses available readings only; SD is sample SD (n-1), unavailable below two r
 | minimax-m3-1-flash | 2.259 | 2.125 | 2.772 | 1.977 |
 | deepseek-v4-pro | 6.312 | 5.363 | 7.965 | 5.398 |
 | haiku-5-5 | 8.866 | 8.618 | 8.862 | 9.217 |
+| ergo-1-0 | 10.835 | 10.835 |  |  |
 | gpt-6-1-terra | 12.219 | 11.966 | 12.262 | 12.453 |
 | qwen-4-max | 13.501 | 13.565 | 13.215 | 13.763 |
 | gpt-6-1-sol | 24.793 | 24.880 | 27.093 | 23.072 |
@@ -156,7 +157,6 @@ Avg uses available readings only; SD is sample SD (n-1), unavailable below two r
 | fable-5-1 | 171.440 | 187.305 | 148.777 | 189.068 |
 | gpt-6-astra | 180.951 | 169.113 | 178.337 | 208.657 |
 | gpt-6-2-astra | 209.423 | 216.127 | 205.337 | 207.707 |
-| ergo-1-0 | unavailable |  |  |  |
 
 ## Pulse Words
 

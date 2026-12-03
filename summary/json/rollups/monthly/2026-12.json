@@ -1,6 +1,6 @@
 {
   "as_of": "2026-12-03",
-  "base_measurement_hash": "54e0646b308c2188b72c98845aa12cc23834a3e356f099be0b4f601362b83f77",
+  "base_measurement_hash": "7b8ee9afdf87029889440d614388bf793318e5d549cd5244dccccac495198c91",
   "calculation_version": 1,
   "dates": [
     "2026-12-03",
@@ -12,7 +12,7 @@
   "inputs": {
     "2026-12-01": "7f2b1b2f1b1a4d527a3aed87bbe60cb47ca53d846466cc3cbf7bb3c8a70377e5",
     "2026-12-02": "85fc67161802a9eff3d3376d68cb3cce4fd76c31da6cf5f60825300b54f62cfc",
-    "2026-12-03": "7df4fd64a22b2280b73445e7eb59c4774c3dfca536ce733c4a7eed5b314d3926"
+    "2026-12-03": "7f64b5915ad1e14d9551ab6d008e80097b7f4c8742da4bbacdaebdec81a0bb63"
   },
   "judging_status": "complete",
   "metrics": {
@@ -42,13 +42,13 @@
         "sd": null
       },
       "ergo-1-0": {
-        "avg": null,
+        "avg": "0.9599",
         "days": {
-          "2026-12-03": null
+          "2026-12-03": "0.9599"
         },
-        "high": null,
-        "low": null,
-        "n": 0,
+        "high": "0.9599",
+        "low": "0.9599",
+        "n": 1,
         "sd": null
       },
       "fable-5-1": {
@@ -640,13 +640,13 @@
         "sd": null
       },
       "ergo-1-0": {
-        "avg": null,
+        "avg": "10.83522555645808340109817421",
         "days": {
-          "2026-12-03": null
+          "2026-12-03": "10.83522555645808340109817421"
         },
-        "high": null,
-        "low": null,
-        "n": 0,
+        "high": "10.83522555645808340109817421",
+        "low": "10.83522555645808340109817421",
+        "n": 1,
         "sd": null
       },
       "fable-5-1": {
@@ -2450,6 +2450,16 @@
       "input_hash": "3db89167f0fc8aa498b54eb1ea608f5901d37bff6652a9c19ac4dc94c4999398",
       "previous_sha256": "f02c1bf597d25e1b199ffd2186123c79233bffed44f8954b5acd882cc450ca26",
       "reason": "source-completion"
+    },
+    {
+      "input_hash": "ad52ef09ce28039b66f2184fd59072a39b103ebc82032a947be9b88446997147",
+      "previous_sha256": "20c6e918903dd48b6b535cad6d600a9e42db9c61377d3b979405f78515a2cc96",
+      "reason": "User-authorized Ergo AWS cache-write pricing correction, Telegram 17346"
+    },
+    {
+      "input_hash": "a7641005e0939f14e4d1d145c7dc3853b2b49ae7d475826752c9628830c7eb60",
+      "previous_sha256": "1ee82d1394f8127df47161e00eff542bb9fac1c379f7d83163ae6ab86950d20f",
+      "reason": "User-authorized Ergo AWS cache-write pricing correction, Telegram 17346"
     }
   ],
   "schema_version": 1,

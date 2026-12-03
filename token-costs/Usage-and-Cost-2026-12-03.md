@@ -26,7 +26,7 @@
 | opus-5-5 | 6,098,145 | $3.38 | 82 | 36,489 | 5,877,228 | 184,346 | 05:52:52 | 41 |
 | qwen-3-8-max-0902 | 6,494,817 | $2.36 | 202,221 | 65,908 | 6,226,688 | 0 | 07:09:56 | 59 |
 | gpt-6-luna | 8,646,886 | $0.14 | 256,227 | 58,115 | 8,332,544 | 0 | 05:47:25 | 57 |
-| ergo-1-0 | 8,859,068 | Unavailable | 180 | 91,255 | 8,492,475 | 275,158 | 07:55:24 | 45 |
+| ergo-1-0 | 8,859,068 | $0.96 (upper estimate) | 180 | 91,255 | 8,492,475 | 275,158 | 07:55:24 | 45 |
 | qwen-4-max | 9,807,464 | $1.33 | 251,664 | 69,208 | 9,486,592 | 0 | 07:10:24 | 63 |
 | gemini-4-carbon | 11,921,328 | $5.45 (upper estimate) | 381,352 | 81,571 | 11,458,405 | 0 | 06:46:04 | 50 |
 
@@ -71,9 +71,9 @@ Each of the 25 final HTML editions binds one-to-one to its coordinator terminal-
 | Cache Read | 116,520,459 |
 | Cache Write | 1,369,300 |
 | Calls with available telemetry | 971 |
-| API estimate subtotal (available telemetry) | $42.04 |
+| API estimate total | $52.89 |
 | Recorded OpenRouter charges | $9.07 |
-| Models with unavailable estimates | gemini-4-argon, glm-5-4, gemini-4-carbon, ergo-1-0 |
+| Models with unavailable estimates | None |
 
 ## Definitions and limits
 
@@ -81,7 +81,7 @@ Each of the 25 final HTML editions binds one-to-one to its coordinator terminal-
 Claude-code models (fable-5-1, fable-5-2, opus-5-5, sonnet-5-5, haiku-5-5) are collected from Claude Code native session logs, deduplicated by message ID. Totals cover the 25 final editions of the 2026-12-03 cohort (full batch: 25 of 25 cohort models).
 Total tokens = uncached input + output + cache read + cache write, summed across calls (including repeated cached context). Input means uncached input only. Cache-read/write tokens are separate. Output is the collector output counter, not a fabricated visible-text word count. Zero is retained only where the collector records it; unavailable counters are not replaced with estimates.
 Qwen 3.8 Max 0902 uses the higher regional estimate for its displayed cost (its deployment tier is not determinable from usage this date). This is a conservative estimate, not a claim about deployment region. xAI per-call billed charges are not recorded. Cache-write pricing/TTL gaps and unverifiable tier selections remain in the collector audit.
-Amazon Ergo 1.0 (ergo-1-0) is priced from the Ted-approved OpenRouter Amazon Bedrock handoff card (pricing/2026-12-03T002840343558Z, SHA-256 pinned and verified at collection): Bedrock Global $1 input / $3 output / $0.03 implicit cache read; US $1.10 / $3.30 / $0.033 per million tokens. The serving tier is not determinable from usage, and the run recorded 275,158 cache-write tokens for which no cache-write price is published on the card (empty map is unavailable, not zero), so the API-equivalent estimate is unavailable rather than understated; both tier bounds remain in the collector audit and the recorded OpenRouter charge is $0.87. The separate web-search charge ($0.01/request when billed) is not applied without billed usage.
+Amazon Ergo 1.0 uses [Amazon published list rates](https://aws.amazon.com/bedrock/pricing/), including cache writes at $1.25/M Global or $1.375/M US (30m rate). API-equivalent bounds: $0.8727 Global to $0.9599 US. Region is unknown; tables and totals use the conservative upper estimate, not an observed region. Recorded OpenRouter charge remains $0.87, separate from this estimate. No web-search fee is inferred. Pricing correction snapshot SHA-256: 194421c0e298a072dc77078e3cd2db440aa5bba52cb85f7276baf98209830d77.
 qwen-4-max is priced from the collector-selected snapshot pricing/2026-12-01T080238073594Z/api-pricing.json (canonical key qwen4-max) per million tokens. Cache-write TTL is unspecified by the source and is not claimed as a verified 5m/1h schedule. Qwen 3.8 regional upper-estimate rules are not applied to Qwen4-Max.
 GPT-6.2 Astra and GPT-6.2 Sol are priced from the same verified snapshot (canonical keys gpt-6.2-astra and gpt-6.2-sol), with Standard short tiers at or below 272,000 prompt tokens per request and Standard long above; 30m/12h cache-write distinctions are preserved and neither predecessor pricing is substituted.
 Gemini 4 Neon is priced from the same verified snapshot (canonical key gemini-4-neon): Standard $3 input / $15 output including thinking / $0.15 implicit cache read per million tokens. Explicit caching is unsupported; the empty cache-write map is not a zero price. No Batch/Flex/Priority rates are substituted for Standard usage.
@@ -96,11 +96,10 @@ Gemini 4 Argon and Gemini 4 Carbon introductory rates ended November 30, 2026; t
 Primary tables contain the exact coordinator-attempted run for each of the 25 final HTML editions, bound by terminal-record session ID, not latest-by-name. The final-edition token usage table is sorted by total tokens, fewest to most, with alphabetical ties and unavailable totals last.
 The 25 collected final runs bind one-to-one to the coordinator-selected final editions. Pricing matches the unique model identity independently of routing prefixes and authentication profiles. Execution transport determines billing separately. Hydrogen and Neon Standard rates include thinking; Haiku tiers are resolved per request including cache tokens. Ergo tier selection (Bedrock Global vs US) is not determinable from usage; both bounds are disclosed rather than assuming the cheapest served tier.
 Collector generated: 2026-12-03T08:10:45-05:00. Pricing source: pricing/2026-12-01T080238073594Z/api-pricing.json, as of 2026-12-01; earlier-date fallback: True. Pricing verification: {'status': 'passed', 'files_checked': 17, 'mismatched': [], 'verification_checks': 'passed', 'handoff_overlays': [{'file': 'pricing/2026-12-02T114658368042Z/api-pricing.json', 'sha256': 'e4cb62f0002f2a01aee70c2d09bff3ee586f20b0af549b5a0cd236e9c17af4d8', 'verification': 'pinned SHA-256 from finalizer contract / pricing-handoffs/glm-5-4.json ack; no verification.json for this single-model card'}, {'file': 'pricing/2026-12-03T002840343558Z/api-pricing.json', 'sha256': '3160fe1c34a1c11a136c723c50139600b51f73167c2a1666a570ce8c40b11016', 'verification': 'pinned SHA-256 from finalizer contract / pricing-handoffs/ergo-1-0.json ack; no verification.json for this single-model card'}]}. These are historical saved rates, not independently refreshed current rates.
-Available-telemetry API-equivalent subtotal (models with single-tier estimates): $42.04; upper-bound additions from tier-indeterminate models (Gemini 4 Argon, Gemini 4 Carbon and Qwen regional estimates) bring the batch upper bound to $55.62. Recorded OpenRouter charges for the final editions: $9.07. Pricing snapshot age at report date: 2 day(s). Hash verification checks saved-file integrity; the separate daily check verifies source rates.
+API-equivalent total for all 25 final editions: $52.89, using the same selected regional upper estimates as the daily summary. Recorded OpenRouter charges remain $9.07 and are not added to that estimate. Original collection and source snapshots are preserved; the companion audit records the authorized Ergo pricing correction.
 
 ## Collector diagnostics
 
-- Amazon Ergo 1.0 (2026-12-03T07:55:24-05:00): cache write tokens but no cache-write price on rate card
 - GLM-5.3 (2026-12-03T06:28:13-05:00): run has no session (failed before start)
 - GLM-5.4 (2026-12-03T07:47:29-05:00): tier not determinable from usage (OpenRouter / Z.AI)
 - GPT-6 Luna (2026-12-03T05:47:25-05:00): per-call sum differs from cron run usage
@@ -126,7 +125,7 @@ Pricing JSON: `/home/openclaw/.openclaw/workspace/briefs/model-tests/pricing/202
 - glm-5-3: [glm-5.3](https://docs.z.ai/guides/overview/pricing)
 - sonnet-5-5: [claude-sonnet-5-5](https://platform.claude.com/docs/en/about-claude/pricing)
 - deepseek-v4-pro: [deepseek-v4-pro](https://api-docs.deepseek.com/quick_start/pricing/)
-- ergo-1-0: [ergo-1-0](None)
+- ergo-1-0: [Amazon Bedrock](https://aws.amazon.com/bedrock/pricing/)
 - gemini-4-hydrogen: [gemini-4-hydrogen](https://aistudio.google.com/docs/pricing)
 - gpt-6-2-sol: [gpt-6.2-sol](https://developers.openai.com/api/docs/pricing)
 - haiku-5-5: [claude-haiku-5-5](https://platform.claude.com/docs/en/about-claude/pricing)
