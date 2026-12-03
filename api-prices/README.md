@@ -1,6 +1,6 @@
 # API Prices — Models in the AI Brief Comparison
 
-**Rate-card date: Tuesday, December 1, 2026 · 24 models · All prices in US dollars per 1 million tokens.**
+**Rate-card date: Tuesday, December 1, 2026 · 25 models · All prices in US dollars per 1 million tokens.**
 
 A readable reference to the saved API pricing used for our model comparisons. Prices describe token categories—not the cost of a finished briefing. For measured run costs, see [token-costs](../token-costs/).
 
@@ -10,6 +10,12 @@ Models are listed alphabetically by their full versioned report IDs. Each distin
 
 | Model | Tier | Input (uncached) | Output | Cache read | Cache write | Updated |
 |---|---|---:|---:|---:|---|---|
+| [amazon-ergo](https://aws.amazon.com/bedrock/pricing/#Amazon_Ergo) | Standard / Global CRIS | $1 | $3 | $0.03 | $1.25 (30m) | 2026-12-02 |
+| [amazon-ergo](https://aws.amazon.com/bedrock/pricing/#Amazon_Ergo) | Standard / US CRIS | $1.1 | $3.3 | $0.033 | $1.375 (30m) | 2026-12-02 |
+| [amazon-ergo](https://aws.amazon.com/bedrock/pricing/#Amazon_Ergo) | Flex / Global CRIS | $1 | $3 | $0.03 | $1.25 (30m) | 2026-12-02 |
+| [amazon-ergo](https://aws.amazon.com/bedrock/pricing/#Amazon_Ergo) | Flex / US CRIS | $1.1 | $3.3 | $0.033 | $1.375 (30m) | 2026-12-02 |
+| [amazon-ergo](https://aws.amazon.com/bedrock/pricing/#Amazon_Ergo) | Batch / Global CRIS | $1 | $3 | $0.03 | $1.25 (30m) | 2026-12-02 |
+| [amazon-ergo](https://aws.amazon.com/bedrock/pricing/#Amazon_Ergo) | Batch / US CRIS | $1.1 | $3.3 | $0.033 | $1.375 (30m) | 2026-12-02 |
 | [deepseek-v4-1-flash-1017](https://api-docs.deepseek.com/quick_start/pricing/) | Peak | $0.3 | $1.2 | $0.006 | — | 2026-10-29 |
 | [deepseek-v4-1-flash-1017](https://api-docs.deepseek.com/quick_start/pricing/) | Off-peak | $0.15 | $0.6 | $0.003 | — | 2026-10-29 |
 | [deepseek-v4-pro](https://api-docs.deepseek.com/quick_start/pricing/) | Peak | $1.32 | $3.96 | $0.044 | — | 2026-10-29 |
@@ -50,6 +56,8 @@ Models are listed alphabetically by their full versioned report IDs. Each distin
 
 **Updated:** Date we first recorded these rates or last observed a price change. Unchanged daily checks do not advance this date. These are observation dates, not necessarily provider effective dates.
 
+Amazon Ergo added from AWS official pricing. Benchmark results will be published separately; no benchmark result is implied by this pricing entry.
+
 ## Selecting the right rate
 
 - **OpenAI (older models):** Standard short applies to requests with up to 272,000 prompt tokens; Standard long applies above that threshold. The saved card lists Batch/Flex at 0.5×, Fast at 2×, and regional/FedRAMP uplift at 1.1×; these modifiers are not applied in the table.
@@ -63,6 +71,7 @@ Models are listed alphabetically by their full versioned report IDs. Each distin
 - **Gemini Carbon:** Introductory pricing ended November 30, 2026. Standard input/output/implicit-cache rates are **$4/$20/$0.20** per million tokens as of December 1, 2026. Batch and Flex are **$2/$10/$0.10**; Priority is **$7.20/$36/$0.36**. Output includes thinking tokens. Implicit caching only; explicit caching is unsupported. No free tier. The earlier $2/$10/$0.10 introductory row is retained in the history JSON only.
 - **Gemini Hydrogen:** Standard input/output/implicit-cache rates are **$1.50/$7.50/$0.075** per million tokens. Batch and Flex: **$0.75/$3.75/$0.0375**; Priority: **$2.70/$13.50/$0.135**. Output includes thinking tokens; implicit caching only. Contributor private preview is invite-only, uses content to improve Google products, and has the same rates as Batch/Flex. Tool fees excluded.
 - **Gemini Neon:** Standard input/output/implicit-cache rates: **$3/$15/$0.15** per million tokens. Batch and Flex: **$1.50/$7.50/$0.075**; Priority: **$5.40/$27/$0.27**. Output includes thinking tokens; implicit caching only, explicit caching unsupported. No free tier. Tool fees excluded.
+- **Amazon Ergo:** AWS Bedrock Global CRIS and US CRIS rates are shown separately for Standard, Flex and Batch. Use the actual benchmark route, not an assumed region. Cache-write TTL is 30 minutes.
 - **Cache writes:** “—” means a separate rate was not verified in the saved card, not that writing or storage is free. Durations describe the cache lifetime. Select the applicable lifetime before calculating a cost.
 
 Request tiers are selected per call, not from the cumulative token count of a multi-call run. These rates exclude taxes, tool fees, infrastructure, subscription allocation, and negotiated discounts. Direct-provider list prices can differ from routed provider bills.
