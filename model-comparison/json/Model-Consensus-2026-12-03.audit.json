@@ -1,0 +1,1451 @@
+{
+  "date": "2026-12-03",
+  "models": [
+    {
+      "name": "deepseek-v4-1-flash-1017",
+      "slug": "deepseek-v4-1-flash-1017",
+      "status": "review_required",
+      "score": 33,
+      "rank": 23,
+      "headline_event": "gemini4_live",
+      "story_events": [
+        "gemini4_live",
+        "aws_onprem",
+        "nvidia_nemotron4",
+        "safe_ai_act",
+        "tesla_ai45"
+      ],
+      "tweet_ids": [
+        "2128280613883162826",
+        "2128176059686248660",
+        "2127886337613427117",
+        "2128160925450637811",
+        "2128248766792618217",
+        "2127978422441767192",
+        "2128166903113978057",
+        "2128177998482588033",
+        "2127996986179633645",
+        "2128133023946113459"
+      ],
+      "elapsed_seconds": 311,
+      "elapsed_note": "Worker-reported elapsed counter from run.json.",
+      "run_id": "cron-request.9cd026a3-bf63-4fba-8014-9010c45a843c",
+      "session": "e8f68a89-4884-4f77-b78c-da7b584292e2",
+      "status_source": "run.json"
+    },
+    {
+      "name": "deepseek-v4-pro",
+      "slug": "deepseek-v4-pro",
+      "status": "complete_local",
+      "score": 57,
+      "rank": 12,
+      "headline_event": "amazon_ergo",
+      "story_events": [
+        "amazon_ergo",
+        "openai_salesforce",
+        "aws_onprem",
+        "gemini4_live",
+        "pq_joint"
+      ],
+      "tweet_ids": [
+        "2128235894683648028",
+        "2128176059686248660",
+        "2128416994567348586",
+        "2128280613883162826",
+        "2127886337613427117",
+        "2128346246264082813",
+        "2128275305320399293",
+        "2128136924430991456",
+        "2128328091781226844",
+        "2128172448981885077"
+      ],
+      "elapsed_seconds": 563,
+      "elapsed_note": "Worker-reported elapsed counter from run.json.",
+      "run_id": "cron-request.397532d3-f80e-4d3e-9427-d909cde56efc",
+      "session": "0415d7ba-df13-44e3-81ff-79f05222490b",
+      "status_source": "run.json"
+    },
+    {
+      "name": "ergo-1-0",
+      "slug": "ergo-1-0",
+      "status": "complete_local",
+      "score": 57,
+      "rank": 12,
+      "headline_event": "invariant_subspace",
+      "story_events": [
+        "invariant_subspace",
+        "openai_spacex",
+        "pq_joint",
+        "gemini4_live",
+        "discovery_loop"
+      ],
+      "tweet_ids": [
+        "2128219028669833466",
+        "2128275305320399293",
+        "2128329287031800088",
+        "2128176059686248660",
+        "2128294227326926985",
+        "2128416994567348586",
+        "2128232226332745953",
+        "2127888278816780357",
+        "2128099860029259904",
+        "2128207233553186972"
+      ],
+      "elapsed_seconds": 476,
+      "elapsed_note": "Worker-reported elapsed counter from run.json.",
+      "run_id": "cron-request.76b74f0b-9edd-4966-90aa-b16edfbfafc2",
+      "session": "a74de694-7b3c-4052-be15-ae5f0b606cc4",
+      "status_source": "run.json"
+    },
+    {
+      "name": "fable-5-1",
+      "slug": "fable-5-1",
+      "status": "review_required",
+      "score": 66,
+      "rank": 9,
+      "headline_event": "pq_joint",
+      "story_events": [
+        "pq_joint",
+        "discovery_loop",
+        "invariant_subspace",
+        "gemini4_live",
+        "perplexity_agent"
+      ],
+      "tweet_ids": [
+        "2128328091781226844",
+        "2128176058906399018",
+        "2128207233553186972",
+        "2128275305320399293",
+        "2128280613883162826",
+        "2128416994567348586",
+        "2128166903113978057",
+        "2128232226332745953",
+        "2127888624733606135",
+        "2128372737324249281"
+      ],
+      "elapsed_seconds": 853,
+      "elapsed_note": "Worker-reported elapsed counter from run.json.",
+      "run_id": "cron-request.a7020f0a-f7fc-4f11-8d49-6e6a5af69b4b",
+      "session": "7dc64559-0e80-432b-ba1b-ddfcaa597cdc",
+      "status_source": "run.json"
+    },
+    {
+      "name": "fable-5-2",
+      "slug": "fable-5-2",
+      "status": "review_required",
+      "score": 38,
+      "rank": 22,
+      "headline_event": "pq_govt",
+      "story_events": [
+        "pq_govt",
+        "invariant_subspace",
+        "discovery_loop",
+        "openai_spacex",
+        "gemini4_live"
+      ],
+      "tweet_ids": [
+        "2128328091781226844",
+        "2128372737324249281",
+        "2128219028669833466",
+        "2128275305320399293",
+        "2128176058906399018",
+        "2128280613883162826",
+        "2128166903113978057",
+        "2128191064435802542",
+        "2128207233553186972",
+        "2128294227326926985"
+      ],
+      "elapsed_seconds": 346,
+      "elapsed_note": "Worker-reported elapsed counter from run.json.",
+      "run_id": "cron-request.b9359797-361b-4563-b9a0-f6f836ddc8a8",
+      "session": "72dc01e5-7678-4249-a559-cde62d43b412",
+      "status_source": "run.json"
+    },
+    {
+      "name": "gemini-4-argon",
+      "slug": "gemini-4-argon",
+      "status": "complete_local",
+      "score": 85,
+      "rank": 2,
+      "headline_event": "gemini4_live",
+      "story_events": [
+        "gemini4_live",
+        "discovery_loop",
+        "pq_joint",
+        "aws_onprem",
+        "perplexity_agent"
+      ],
+      "tweet_ids": [
+        "2128176059686248660",
+        "2128331729010115041",
+        "2128280613883162826",
+        "2128136924430991456",
+        "2128207233553186972",
+        "2127886337613427117",
+        "2127888624733606135",
+        "2128099860029259904",
+        "2128261242477478001",
+        "2128244627207532616"
+      ],
+      "elapsed_seconds": 1086,
+      "elapsed_note": "Worker-reported elapsed counter from run.json.",
+      "run_id": "cron-request.16e3ad5c-41f7-4683-b4e1-5c0a6f17903b",
+      "session": "8c97303a-684b-424e-8516-4985b6f09855",
+      "status_source": "run.json"
+    },
+    {
+      "name": "gemini-4-carbon",
+      "slug": "gemini-4-carbon",
+      "status": "complete_local",
+      "score": 81,
+      "rank": 4,
+      "headline_event": "pq_joint",
+      "story_events": [
+        "pq_joint",
+        "gemini4_live",
+        "discovery_loop",
+        "invariant_subspace",
+        "perplexity_agent"
+      ],
+      "tweet_ids": [
+        "2128331729010115041",
+        "2128176059686248660",
+        "2128280613883162826",
+        "2128136924430991456",
+        "2128416994567348586",
+        "2128207233553186972",
+        "2128099860029259904",
+        "2128076858965229696",
+        "2128244627207532616",
+        "2128294227326926985"
+      ],
+      "elapsed_seconds": 1352,
+      "elapsed_note": "Worker-reported elapsed counter from run.json.",
+      "run_id": "cron-request.0c91c2a8-6008-4499-be26-fc406a702387",
+      "session": "ee7425fd-18d6-46eb-925f-7a0460383a8b",
+      "status_source": "run.json"
+    },
+    {
+      "name": "gemini-4-hydrogen",
+      "slug": "gemini-4-hydrogen",
+      "status": "complete_local",
+      "score": 57,
+      "rank": 12,
+      "headline_event": "discovery_loop",
+      "story_events": [
+        "discovery_loop",
+        "gemini4_live",
+        "pq_joint",
+        "trainium3sr",
+        "invariant_subspace"
+      ],
+      "tweet_ids": [
+        "2128176059686248660",
+        "2127886337613427117",
+        "2128280613883162826",
+        "2128416994567348586",
+        "2128207233553186972",
+        "2127888624733606135",
+        "2128372737324249281",
+        "2128244627207532616",
+        "2128177998482588033",
+        "2128179682491486613"
+      ],
+      "elapsed_seconds": 273,
+      "elapsed_note": "Worker-reported elapsed counter from run.json.",
+      "run_id": "cron-request.6a0c639e-4fe4-43a0-adb0-312d9c813e85",
+      "session": "bc2e2544-ae24-4394-b93c-4c05c7797dcb",
+      "status_source": "run.json"
+    },
+    {
+      "name": "gemini-4-neon",
+      "slug": "gemini-4-neon",
+      "status": "review_required",
+      "score": 95,
+      "rank": 1,
+      "headline_event": "pq_joint",
+      "story_events": [
+        "pq_joint",
+        "discovery_loop",
+        "gemini4_live",
+        "aws_onprem",
+        "perplexity_agent"
+      ],
+      "tweet_ids": [
+        "2128331729010115041",
+        "2128176059686248660",
+        "2128280613883162826",
+        "2128294227326926985",
+        "2128207233553186972",
+        "2128136924430991456",
+        "2128244627207532616",
+        "2127886337613427117",
+        "2128416994567348586",
+        "2127888624733606135"
+      ],
+      "elapsed_seconds": 520,
+      "elapsed_note": "Worker-reported elapsed counter from run.json.",
+      "run_id": "cron-request.39f14aaa-fc92-4732-8cfa-f7ae1c66bf48",
+      "session": "c1d0d303-6d7f-4bfa-8a70-903268ccfb74",
+      "status_source": "run.json"
+    },
+    {
+      "name": "glm-5-3",
+      "slug": "glm-5-3",
+      "status": "review_required",
+      "score": 62,
+      "rank": 10,
+      "headline_event": "pq_joint",
+      "story_events": [
+        "pq_joint",
+        "gemini4_live",
+        "nvidia_nemotron4",
+        "zai_glm54",
+        "aws_onprem"
+      ],
+      "tweet_ids": [
+        "2128331729010115041",
+        "2128176058906399018",
+        "2128176059686248660",
+        "2128280613883162826",
+        "2127886337613427117",
+        "2128275305320399293",
+        "2128248766792618217",
+        "2128294227326926985",
+        "2128371901492064601",
+        "2128160925450637811"
+      ],
+      "elapsed_seconds": 369,
+      "elapsed_note": "Worker-reported elapsed counter from run.json.",
+      "run_id": "cron-request.abe99d76-768e-4dd7-8fc9-e2894f7553b2",
+      "session": "b8427edf-c5c9-45a2-afd0-6c9bb5f96477",
+      "status_source": "run.json"
+    },
+    {
+      "name": "glm-5-4",
+      "slug": "glm-5-4",
+      "status": "review_required",
+      "score": 85,
+      "rank": 2,
+      "headline_event": "pq_joint",
+      "story_events": [
+        "pq_joint",
+        "discovery_loop",
+        "gemini4_live",
+        "perplexity_agent",
+        "aws_onprem"
+      ],
+      "tweet_ids": [
+        "2128331729010115041",
+        "2128176059686248660",
+        "2128207233553186972",
+        "2127886337613427117",
+        "2128280613883162826",
+        "2128227206942146744",
+        "2128232226332745953",
+        "2128294227326926985",
+        "2128365233479573748",
+        "2128099860029259904"
+      ],
+      "elapsed_seconds": 418,
+      "elapsed_note": "Worker-reported elapsed counter from run.json.",
+      "run_id": "cron-request.7253017c-4623-48d4-aba9-b6809b4fb086",
+      "session": "fab8eb2e-6cc1-41fe-9e34-ec24b8bb4357",
+      "status_source": "run.json"
+    },
+    {
+      "name": "gpt-6-1-sol",
+      "slug": "gpt-6-1-sol",
+      "status": "review_required",
+      "score": 52,
+      "rank": 18,
+      "headline_event": "gemini4_live",
+      "story_events": [
+        "gemini4_live",
+        "invariant_subspace",
+        "glm54_mistral",
+        "discovery_loop",
+        "perplexity_agent"
+      ],
+      "tweet_ids": [
+        "2128176059686248660",
+        "2128175588615811489",
+        "2128207233553186972",
+        "2128416994567348586",
+        "2127886337613427117",
+        "2128179682491486613",
+        "2128187513508597762",
+        "2127888624733606135",
+        "2128323291895197707",
+        "2128252093400236223"
+      ],
+      "elapsed_seconds": 328,
+      "elapsed_note": "Worker-reported elapsed counter from run.json.",
+      "run_id": "cron-request.75298f3b-08b3-47c5-80ea-79056f3866ee",
+      "session": "22e307a4-e29d-49c6-9cd1-0551a80b14e3",
+      "status_source": "run.json"
+    },
+    {
+      "name": "gpt-6-1-terra",
+      "slug": "gpt-6-1-terra",
+      "status": "review_required",
+      "score": 33,
+      "rank": 23,
+      "headline_event": "gemini4_live",
+      "story_events": [
+        "gemini4_live",
+        "zai_glm54",
+        "tether_visionpsy2",
+        "openai_spacex",
+        "aws_onprem"
+      ],
+      "tweet_ids": [
+        "2128176059686248660",
+        "2128280613883162826",
+        "2128099860029259904",
+        "2128186274510954889",
+        "2128179682491486613",
+        "2128202754875441383",
+        "2127900249926541685",
+        "2128130840349606019",
+        "2128172400701579655",
+        "2128406211007770772"
+      ],
+      "elapsed_seconds": 215,
+      "elapsed_note": "Elapsed reported in completion.md with explicit UTC start/end timestamps.",
+      "run_id": "cron-request.3e63640a-8f23-47d8-8abb-66428ae01a0c",
+      "session": "c07752cc-76c9-4a9c-8d83-ca84dc78b1a0",
+      "status_source": "run.json"
+    },
+    {
+      "name": "gpt-6-2-astra",
+      "slug": "gpt-6-2-astra",
+      "status": "complete_local",
+      "score": 52,
+      "rank": 18,
+      "headline_event": "gemini4_live",
+      "story_events": [
+        "gemini4_live",
+        "aws_onprem",
+        "perplexity_agent",
+        "ant_layers",
+        "liquidai_audiofc"
+      ],
+      "tweet_ids": [
+        "2128176059686248660",
+        "2128280613883162826",
+        "2128207233553186972",
+        "2128099860029259904",
+        "2128187513508597762",
+        "2128076858965229696",
+        "2128352760622182542",
+        "2127888624733606135",
+        "2128186274510954889",
+        "2128278587392262504"
+      ],
+      "elapsed_seconds": 183,
+      "elapsed_note": "Worker-reported elapsed counter from run.json.",
+      "run_id": "cron-request.5089741a-a087-4213-9a61-8180d5d306be",
+      "session": "47c5b3f2-c86d-4187-bd43-cc3822463417",
+      "status_source": "run.json"
+    },
+    {
+      "name": "gpt-6-2-sol",
+      "slug": "gpt-6-2-sol",
+      "status": "complete_local",
+      "score": 57,
+      "rank": 12,
+      "headline_event": "gemini4_live",
+      "story_events": [
+        "gemini4_live",
+        "zai_glm54",
+        "aws_onprem",
+        "molmoweb2",
+        "pq_joint"
+      ],
+      "tweet_ids": [
+        "2128176059686248660",
+        "2128280613883162826",
+        "2128416994567348586",
+        "2128099860029259904",
+        "2127886337613427117",
+        "2128136924430991456",
+        "2128244627207532616",
+        "2127949306137387072",
+        "2128187513508597762",
+        "2128278587392262504"
+      ],
+      "elapsed_seconds": 461,
+      "elapsed_note": "Worker-reported elapsed counter from run.json.",
+      "run_id": "cron-request.7f95467b-ca59-45e0-afb5-a24c4ad8976d",
+      "session": "24112ebc-c355-4d46-bf9f-81395bedd4de",
+      "status_source": "run.json"
+    },
+    {
+      "name": "gpt-6-astra",
+      "slug": "gpt-6-astra",
+      "status": "review_required",
+      "score": 52,
+      "rank": 18,
+      "headline_event": "gemini4_live",
+      "story_events": [
+        "gemini4_live",
+        "aws_onprem",
+        "ant_layers",
+        "perplexity_agent",
+        "mistral_authenticity"
+      ],
+      "tweet_ids": [
+        "2128176059686248660",
+        "2128280613883162826",
+        "2128099860029259904",
+        "2128207233553186972",
+        "2128416994567348586",
+        "2128278587392262504",
+        "2128203645791641664",
+        "2128202754875441383",
+        "2128076858965229696",
+        "2128304461718417697"
+      ],
+      "elapsed_seconds": 254,
+      "elapsed_note": "Worker-reported elapsed counter from run.json.",
+      "run_id": "cron-request.25c38fb3-8d76-4fd9-9724-c11d9dbfa1f9",
+      "session": "d7835bf5-0a50-474b-84a4-0eaf64f95a2b",
+      "status_source": "run.json"
+    },
+    {
+      "name": "gpt-6-luna",
+      "slug": "gpt-6-luna",
+      "status": "review_required",
+      "score": 43,
+      "rank": 21,
+      "headline_event": "molmoweb2",
+      "story_events": [
+        "molmoweb2",
+        "gemini4_live",
+        "voxtral3",
+        "aws_greenlight",
+        "discovery_loop"
+      ],
+      "tweet_ids": [
+        "2128176059686248660",
+        "2128416997360775340",
+        "2127886337613427117",
+        "2128232226332745953",
+        "2128187513508597762",
+        "2127888624733606135",
+        "2128352760622182542",
+        "2128280613883162826",
+        "2127986314566115655",
+        "2128294227326926985"
+      ],
+      "elapsed_seconds": 1218,
+      "elapsed_note": "Worker-reported elapsed counter from run.json.",
+      "run_id": "cron-request.eef89f60-aac4-42e1-be42-5e089aa8859b",
+      "session": "0c436222-e772-42f5-bdb4-4c9cf4c6f712",
+      "status_source": "run.json"
+    },
+    {
+      "name": "grok-4-7",
+      "slug": "grok-4-7",
+      "status": "review_required",
+      "score": 67,
+      "rank": 8,
+      "headline_event": "pq_joint",
+      "story_events": [
+        "pq_joint",
+        "gemini4_live",
+        "glm54_mistral",
+        "mistral_authenticity",
+        "aws_onprem"
+      ],
+      "tweet_ids": [
+        "2128331729010115041",
+        "2128176059686248660",
+        "2127978422441767192",
+        "2128416994567348586",
+        "2128280613883162826",
+        "2128177998482588033",
+        "2127886337613427117",
+        "2128232226332745953",
+        "2128136924430991456",
+        "2128294227326926985"
+      ],
+      "elapsed_seconds": 701,
+      "elapsed_note": "Worker-reported elapsed counter from run.json.",
+      "run_id": "cron-request.b3fa451d-5e57-4ca4-9027-eb0521007cac",
+      "session": "cc2e3db0-f090-4930-8dfb-5b0408310907",
+      "status_source": "run.json"
+    },
+    {
+      "name": "haiku-5-5",
+      "slug": "haiku-5-5",
+      "status": "review_required",
+      "score": 57,
+      "rank": 12,
+      "headline_event": "gemini4_live",
+      "story_events": [
+        "gemini4_live",
+        "zai_glm54",
+        "pq_joint",
+        "perplexity_agent",
+        "newsom_ai_eo"
+      ],
+      "tweet_ids": [
+        "2128176059686248660",
+        "2128280613883162826",
+        "2128207233553186972",
+        "2128166903113978057",
+        "2127886337613427117",
+        "2128244627207532616",
+        "2128294227326926985",
+        "2128143357298004429",
+        "2128099860029259904",
+        "2128177998482588033"
+      ],
+      "elapsed_seconds": 381,
+      "elapsed_note": "Worker-reported elapsed counter from a nested run.json timing object.",
+      "run_id": "cron-request.7e9b99dc-07bc-4fb7-9e70-df7646197fcf",
+      "session": "059442d5-c9bb-4b32-9bfd-2c6234019ddd",
+      "status_source": "run.json"
+    },
+    {
+      "name": "kimi-k3-1-pro",
+      "slug": "kimi-k3-1-pro",
+      "status": "review_required",
+      "score": 71,
+      "rank": 6,
+      "headline_event": "invariant_subspace",
+      "story_events": [
+        "invariant_subspace",
+        "gemini4_live",
+        "discovery_loop",
+        "aws_onprem",
+        "perplexity_agent"
+      ],
+      "tweet_ids": [
+        "2128219028669833466",
+        "2128176059686248660",
+        "2128169025003803012",
+        "2128207233553186972",
+        "2128280613883162826",
+        "2128416994567348586",
+        "2128331729010115041",
+        "2128187513508597762",
+        "2128294227326926985",
+        "2128136924430991456"
+      ],
+      "elapsed_seconds": 276,
+      "elapsed_note": "Worker-reported elapsed counter from run.json.",
+      "run_id": "cron-request.178e5f3d-debc-4a0a-b0ce-a6d03e972416",
+      "session": "453bbe4d-73dc-4b67-af16-fa26ef13925f",
+      "status_source": "run.json"
+    },
+    {
+      "name": "minimax-m3-1-flash",
+      "slug": "minimax-m3-1-flash",
+      "status": "complete_local",
+      "score": 5,
+      "rank": 25,
+      "headline_event": "trainium3sr",
+      "story_events": [
+        "trainium3sr",
+        "lmsys_paged",
+        "tencent_hyff",
+        "bytedance_seedtts",
+        "liquidai_audiofc"
+      ],
+      "tweet_ids": [
+        "2128193948124619259",
+        "2128076858965229696",
+        "2128232226332745953",
+        "2127986314566115655",
+        "2128187513508597762",
+        "2128172448981885077",
+        "2128179682491486613",
+        "2128191064435802542",
+        "2128207123729514757",
+        "2128275305320399293"
+      ],
+      "elapsed_seconds": 234,
+      "elapsed_note": "Worker-reported elapsed counter from run.json.",
+      "run_id": "cron-request.ddf84a53-9e9d-417c-9946-482b7e10cfb2",
+      "session": "e0511cb1-0e73-49a9-8d97-7d8579d34197",
+      "status_source": "run.json"
+    },
+    {
+      "name": "opus-5-5",
+      "slug": "opus-5-5",
+      "status": "review_required",
+      "score": 76,
+      "rank": 5,
+      "headline_event": "pq_joint",
+      "story_events": [
+        "pq_joint",
+        "invariant_subspace",
+        "discovery_loop",
+        "perplexity_agent",
+        "gemini4_live"
+      ],
+      "tweet_ids": [
+        "2128331729010115041",
+        "2128365233479573748",
+        "2128219028669833466",
+        "2128207233553186972",
+        "2128176059686248660",
+        "2128280613883162826",
+        "2128416994567348586",
+        "2127888624733606135",
+        "2128244627207532616",
+        "2128099860029259904"
+      ],
+      "elapsed_seconds": 331,
+      "elapsed_note": "Worker-reported elapsed counter from run.json.",
+      "run_id": "cron-request.1dd41f6f-65f9-42d1-aad4-e9d7d5f8163c",
+      "session": "de72a4dd-1861-4b7f-872b-283de0a15a2b",
+      "status_source": "run.json"
+    },
+    {
+      "name": "qwen-3-8-max-0902",
+      "slug": "qwen-3-8-max-0902",
+      "status": "complete_local",
+      "score": 71,
+      "rank": 6,
+      "headline_event": "pq_joint",
+      "story_events": [
+        "pq_joint",
+        "gemini4_live",
+        "discovery_loop",
+        "openai_spacex",
+        "aws_onprem"
+      ],
+      "tweet_ids": [
+        "2128328091781226844",
+        "2128275305320399293",
+        "2128176058906399018",
+        "2128280613883162826",
+        "2128136924430991456",
+        "2128202754875441383",
+        "2128232226332745953",
+        "2128416994567348586",
+        "2128099860029259904",
+        "2127888624733606135"
+      ],
+      "elapsed_seconds": 1817,
+      "elapsed_note": "Worker-reported elapsed counter from run.json.",
+      "run_id": "cron-request.80e70e07-9326-4f24-a011-4027189dadbe",
+      "session": "c9df5bdd-9649-4dc2-ba55-ecddb8dd9ef3",
+      "status_source": "run.json"
+    },
+    {
+      "name": "qwen-4-max",
+      "slug": "qwen-4-max",
+      "status": "review_required",
+      "score": 57,
+      "rank": 12,
+      "headline_event": "invariant_subspace",
+      "story_events": [
+        "invariant_subspace",
+        "gemini4_live",
+        "pq_govt",
+        "perplexity_agent",
+        "discovery_loop"
+      ],
+      "tweet_ids": [
+        "2127886337613427117",
+        "2128176059686248660",
+        "2128219028669833466",
+        "2128328487798743515",
+        "2128207233553186972",
+        "2128169025003803012",
+        "2128416994567348586",
+        "2128166903113978057",
+        "2127888624733606135",
+        "2128280613883162826"
+      ],
+      "elapsed_seconds": 862,
+      "elapsed_note": "Worker-reported elapsed counter from run.json.",
+      "run_id": "cron-request.6fc40633-90aa-4192-bf50-f0d8b63b5655",
+      "session": "d07f1a0b-622b-43f4-bedf-aef6f42c2058",
+      "status_source": "run.json"
+    },
+    {
+      "name": "sonnet-5-5",
+      "slug": "sonnet-5-5",
+      "status": "review_required",
+      "score": 62,
+      "rank": 10,
+      "headline_event": "pq_joint",
+      "story_events": [
+        "pq_joint",
+        "invariant_subspace",
+        "perplexity_agent",
+        "openai_spacex",
+        "gemini4_live"
+      ],
+      "tweet_ids": [
+        "2128328091781226844",
+        "2128365233479573748",
+        "2128207233553186972",
+        "2128275305320399293",
+        "2128280613883162826",
+        "2128176058906399018",
+        "2128219028669833466",
+        "2128136924430991456",
+        "2128416994567348586",
+        "2127888624733606135"
+      ],
+      "elapsed_seconds": 294,
+      "elapsed_note": "Worker-reported elapsed counter from run.json.",
+      "run_id": "cron-request.351b6dbd-d0c7-4c2a-9490-22bff3b10762",
+      "session": "4f405f87-2754-4f28-9f7a-09234460c921",
+      "status_source": "run.json"
+    }
+  ],
+  "excluded_models": [],
+  "event_labels": {
+    "gemini4_live": "Google launches Gemini 4 Live and Gemini 4 Live Translate real-time audio models with 0.39-second first audio",
+    "pq_joint": "Eight tech companies issue a joint statement backing accelerated migration to post-quantum cryptography",
+    "pq_govt": "US agencies (NSA/CISA/ONCD) urge immediate post-quantum migration after AI labs disclose cryptography discoveries",
+    "invariant_subspace": "Anthropic publishes Claude's machine-checked counterexample to the Invariant Subspace Problem",
+    "discovery_loop": "Jeff Dean's Discovery Loop raises a $1.2 billion seed round",
+    "perplexity_agent": "Perplexity discloses defending against an autonomous AI agent that probed for cloud credentials and breached two other firms",
+    "aws_onprem": "AWS AI Factories bring Claude and OpenAI models into customers' own data centers",
+    "openai_spacex": "OpenAI and SpaceX reach a new agreement keeping OpenAI models in Grok Build (formerly Cursor)",
+    "zai_glm54": "Z.ai opens the GLM-5.4 API at prices unchanged from GLM-5.3",
+    "glm54_mistral": "GLM-5.4 reaches Mistral Cloud with image input and a million-token context",
+    "amazon_ergo": "Amazon releases Ergo, an open-weights agentic coding model that runs at 400+ tokens/second",
+    "openai_salesforce": "OpenAI and Salesforce deepen their partnership with ChatGPTforce, embedding AI across CRM workflows",
+    "nvidia_nemotron4": "NVIDIA announces the Nemotron 4 open-model family led by Nemotron 4 Super",
+    "safe_ai_act": "A bipartisan SAFE AI Act draft sets a federal AI safety floor",
+    "tesla_ai45": "Tesla scraps its AI4.5 vehicle chip, leaving a hardware roadmap gap",
+    "trainium3sr": "Amazon unveils the Trainium3SR inference chip pairing SRAM with Trainium3",
+    "tether_visionpsy2": "Tether releases two small on-device vision models (VisionPsy2)",
+    "ant_layers": "Ant Ling open-sources an image model that separates artwork into editable layers",
+    "liquidai_audiofc": "Liquid AI releases speech-function-calling research (AudioFC) testing whether voice models know when to ask a question",
+    "molmoweb2": "Ai2 opens up MolmoWeb 2 for long web tasks, with open weights, training data and an RL recipe",
+    "mistral_authenticity": "Mistral launches output marking and a public content-authenticity detector",
+    "voxtral3": "Mistral details Voxtral Transcribe 3's 53-language speech models",
+    "aws_greenlight": "AWS puts Greenlight in preview to enforce agent boundaries with automated reasoning",
+    "newsom_ai_eo": "Governor Newsom plans an executive order to fast-track California AI safety legislation",
+    "lmsys_paged": "LMSYS runs a 167GB DeepSeek-V4-Flash model on one 16GB GPU with paged experts",
+    "tencent_hyff": "Tencent releases open HyFF models for materials simulation",
+    "bytedance_seedtts": "ByteDance launches Seed TTS 3.0 with more than 1,000 voices across 100-plus languages"
+  },
+  "headline_votes": {
+    "gemini4_live": 8,
+    "amazon_ergo": 1,
+    "invariant_subspace": 3,
+    "pq_joint": 9,
+    "pq_govt": 1,
+    "discovery_loop": 1,
+    "molmoweb2": 1,
+    "trainium3sr": 1
+  },
+  "story_votes": {
+    "gemini4_live": 24,
+    "aws_onprem": 13,
+    "nvidia_nemotron4": 2,
+    "safe_ai_act": 1,
+    "tesla_ai45": 1,
+    "amazon_ergo": 1,
+    "openai_salesforce": 1,
+    "pq_joint": 15,
+    "invariant_subspace": 10,
+    "openai_spacex": 5,
+    "discovery_loop": 14,
+    "perplexity_agent": 13,
+    "pq_govt": 2,
+    "trainium3sr": 2,
+    "zai_glm54": 4,
+    "glm54_mistral": 2,
+    "tether_visionpsy2": 1,
+    "ant_layers": 2,
+    "liquidai_audiofc": 2,
+    "molmoweb2": 2,
+    "mistral_authenticity": 2,
+    "voxtral3": 1,
+    "aws_greenlight": 1,
+    "newsom_ai_eo": 1,
+    "lmsys_paged": 1,
+    "tencent_hyff": 1,
+    "bytedance_seedtts": 1
+  },
+  "tweet_votes": {
+    "2128280613883162826": 22,
+    "2128176059686248660": 20,
+    "2127886337613427117": 13,
+    "2128160925450637811": 2,
+    "2128248766792618217": 2,
+    "2127978422441767192": 2,
+    "2128166903113978057": 5,
+    "2128177998482588033": 4,
+    "2127996986179633645": 1,
+    "2128133023946113459": 1,
+    "2128235894683648028": 1,
+    "2128416994567348586": 15,
+    "2128346246264082813": 1,
+    "2128275305320399293": 8,
+    "2128136924430991456": 9,
+    "2128328091781226844": 5,
+    "2128172448981885077": 2,
+    "2128219028669833466": 6,
+    "2128329287031800088": 1,
+    "2128294227326926985": 10,
+    "2128232226332745953": 7,
+    "2127888278816780357": 1,
+    "2128099860029259904": 11,
+    "2128207233553186972": 16,
+    "2128176058906399018": 5,
+    "2127888624733606135": 11,
+    "2128372737324249281": 3,
+    "2128191064435802542": 2,
+    "2128331729010115041": 8,
+    "2128261242477478001": 1,
+    "2128244627207532616": 7,
+    "2128076858965229696": 4,
+    "2128179682491486613": 4,
+    "2128371901492064601": 1,
+    "2128227206942146744": 1,
+    "2128365233479573748": 3,
+    "2128175588615811489": 1,
+    "2128187513508597762": 6,
+    "2128323291895197707": 1,
+    "2128252093400236223": 1,
+    "2128186274510954889": 2,
+    "2128202754875441383": 3,
+    "2127900249926541685": 1,
+    "2128130840349606019": 1,
+    "2128172400701579655": 1,
+    "2128406211007770772": 1,
+    "2128352760622182542": 2,
+    "2128278587392262504": 3,
+    "2127949306137387072": 1,
+    "2128203645791641664": 1,
+    "2128304461718417697": 1,
+    "2128416997360775340": 1,
+    "2127986314566115655": 2,
+    "2128143357298004429": 1,
+    "2128169025003803012": 2,
+    "2128193948124619259": 1,
+    "2128207123729514757": 1,
+    "2128328487798743515": 1
+  },
+  "cutoffs": {
+    "story_cut_votes": 13,
+    "tweet_cut_votes": 8,
+    "eligible_stories": [
+      "aws_onprem",
+      "discovery_loop",
+      "gemini4_live",
+      "perplexity_agent",
+      "pq_joint"
+    ],
+    "eligible_tweets": [
+      "2127886337613427117",
+      "2127888624733606135",
+      "2128099860029259904",
+      "2128136924430991456",
+      "2128176059686248660",
+      "2128207233553186972",
+      "2128275305320399293",
+      "2128280613883162826",
+      "2128294227326926985",
+      "2128331729010115041",
+      "2128416994567348586"
+    ]
+  },
+  "eligible_denominator": 25,
+  "cohort_size": 25,
+  "source_hashes": {
+    "2026-12-03/deepseek-v4-1-flash-1017/2026-12-03.edition.md": "f5105665c64f2ef4d6d75915cff6a101537fafbed7fa0565d659550592852c83",
+    "2026-12-03/deepseek-v4-1-flash-1017/2026-12-03.html": "780a3ab4d9080f1476b7308e180eec472ee352af168d9df9351410cc0abe42c3",
+    "2026-12-03/deepseek-v4-1-flash-1017/run.json": "efd36a8a270325faabd7c132a47fa40de4679e168dc48c4ff93ffa360ac80ba7",
+    "2026-12-03/deepseek-v4-1-flash-1017/headline.json": "edd24c514c99a3b2b013cf09fbb72dd91e61b795858315169c8ee2b7d676b11e",
+    "2026-12-03/deepseek-v4-1-flash-1017/2026-12-03.x-collection.json": "13b583ca0021fef95827c737f4e138739bb0f8430075a3073ccf957d1f963c4e",
+    "2026-12-03/deepseek-v4-1-flash-1017/2026-12-03.web-search.json": "1e45333c7f9cee317df4a88f81b72bb4a74bd1e794a1a26f3a275d49b34ec48f",
+    "2026-12-03/deepseek-v4-pro/2026-12-03.edition.md": "cca25da942d0b41afe2fa4c3111a8b560fa36cd27d2340e6d53c134ced147f27",
+    "2026-12-03/deepseek-v4-pro/2026-12-03.html": "89029e623611b5e3460b6caa587c4ebf8022ac3c8fba7fc74c7f3c46325617b4",
+    "2026-12-03/deepseek-v4-pro/run.json": "9cdd695eb84dc1a9bece8681060c9c8de35b3cea1d74f8c9f1813284e860b6d1",
+    "2026-12-03/deepseek-v4-pro/headline.json": "a21f41883d74c24175e111570fbf43b15a21d0b917da2682a062ead936114979",
+    "2026-12-03/deepseek-v4-pro/2026-12-03.x-collection.json": "13b583ca0021fef95827c737f4e138739bb0f8430075a3073ccf957d1f963c4e",
+    "2026-12-03/deepseek-v4-pro/2026-12-03.web-search.json": "1e45333c7f9cee317df4a88f81b72bb4a74bd1e794a1a26f3a275d49b34ec48f",
+    "2026-12-03/ergo-1-0/2026-12-03.edition.md": "7bab52155bead82cc31b000971c4643d29519ebabb0706dc8ee5ca2b03b09c4b",
+    "2026-12-03/ergo-1-0/2026-12-03.html": "1f307be54707600f2a673472706b09ef77dd6b2d616715ad8930ae7e0ff059fb",
+    "2026-12-03/ergo-1-0/run.json": "b6e6953d64738532eb09a542d9f2e9f7503e91aae2fee93e00aa91a2e758d28f",
+    "2026-12-03/ergo-1-0/headline.json": "f4103f0bdb5770cf374760acb3c93230560ab627df9538ee159d3cad5d98ea10",
+    "2026-12-03/ergo-1-0/2026-12-03.x-collection.json": "9ee794bf8c77565f9f52aa8e15ca99892c50ee054175f63868921ddd1766bc73",
+    "2026-12-03/ergo-1-0/2026-12-03.web-search.json": "1e45333c7f9cee317df4a88f81b72bb4a74bd1e794a1a26f3a275d49b34ec48f",
+    "2026-12-03/fable-5-1/2026-12-03.edition.md": "c0883ccc232c095392e6a4cc4cbb49e5200c6e3fc61f3550926455c17981c2b3",
+    "2026-12-03/fable-5-1/2026-12-03.html": "abb64296408043fef0fe79f44d1a68271ed8e931709611783de9ee1c84b6f5f8",
+    "2026-12-03/fable-5-1/run.json": "918a7b882fa0f91a20b4d14ae1fa382b1384ee998973985d1ca3e060faaebbde",
+    "2026-12-03/fable-5-1/headline.json": "6088c7f0a3e0e0e95429b8404fb41d9755fdc01d4a8ed8a9e836dc863209bb8b",
+    "2026-12-03/fable-5-1/2026-12-03.x-collection.json": "a9cc59f0885f2ba87b715bfec31a8bd21f62364d4524ba5f0a33709831b2c1fd",
+    "2026-12-03/fable-5-1/2026-12-03.web-search.json": "1e45333c7f9cee317df4a88f81b72bb4a74bd1e794a1a26f3a275d49b34ec48f",
+    "2026-12-03/fable-5-2/2026-12-03.edition.md": "5e01bba90aef6ba5c0292df69483970474f9160b8d0c7b6eb10d760877a98a90",
+    "2026-12-03/fable-5-2/2026-12-03.html": "0c95f3d42f3aeea55d90e77d2bc3b6c19efd9766ff010529a382a65f265fc045",
+    "2026-12-03/fable-5-2/run.json": "1aed3e948345ec1bdcffa60aa9a4029a591981d5241a8b15e7012d48de547830",
+    "2026-12-03/fable-5-2/headline.json": "0b83c5ebd1b1b54f79daf6f622275a7e2723539a84ad8d2b52516cdc52a1310b",
+    "2026-12-03/fable-5-2/2026-12-03.x-collection.json": "6f9234f96d5451a684f763b3c3c749e6dca7bae3deed084c2435f1253b68293e",
+    "2026-12-03/fable-5-2/2026-12-03.web-search.json": "1e45333c7f9cee317df4a88f81b72bb4a74bd1e794a1a26f3a275d49b34ec48f",
+    "2026-12-03/gemini-4-argon/2026-12-03.edition.md": "dfa5df358d8b74ddc6eb8da56d298ee1a5fe10848c948d4215b9704720857be7",
+    "2026-12-03/gemini-4-argon/2026-12-03.html": "e7220f916743d3ed3ebc2e6031992788c58a52f22d4efd0ab26b4fe503ba997f",
+    "2026-12-03/gemini-4-argon/run.json": "c3be3b5876bd044737a9ae8f945d61149ae9b72639fa273211e380463c0180d5",
+    "2026-12-03/gemini-4-argon/headline.json": "a0ed486432fe0d568337907367fa1e4b8570570e70a00af78bf6e2592471b473",
+    "2026-12-03/gemini-4-argon/2026-12-03.x-collection.json": "13b583ca0021fef95827c737f4e138739bb0f8430075a3073ccf957d1f963c4e",
+    "2026-12-03/gemini-4-argon/2026-12-03.web-search.json": "1e45333c7f9cee317df4a88f81b72bb4a74bd1e794a1a26f3a275d49b34ec48f",
+    "2026-12-03/gemini-4-carbon/2026-12-03.edition.md": "d2125391ba9e657700c005f13d5d0427b266ecbdf79f1fc895752ffba4e88c46",
+    "2026-12-03/gemini-4-carbon/2026-12-03.html": "47101fb26fcb24c210b42430af68fdc6fc618e02524cfaf08dc518b44eb4444e",
+    "2026-12-03/gemini-4-carbon/run.json": "ad55857876c2c1770cc4eb4b966172f3b6b83cac229cd0fc5e1324f38e89152d",
+    "2026-12-03/gemini-4-carbon/headline.json": "198421e8c6f4d346e626ec1ea6ca67b3cc688edee489c70daa98306b5ed41b8f",
+    "2026-12-03/gemini-4-carbon/2026-12-03.x-collection.json": "13b583ca0021fef95827c737f4e138739bb0f8430075a3073ccf957d1f963c4e",
+    "2026-12-03/gemini-4-carbon/2026-12-03.web-search.json": "1e45333c7f9cee317df4a88f81b72bb4a74bd1e794a1a26f3a275d49b34ec48f",
+    "2026-12-03/gemini-4-hydrogen/2026-12-03.edition.md": "c89d9389f954f562ee2030f13111c49ed016a73c6a638b80adbf32e238649da3",
+    "2026-12-03/gemini-4-hydrogen/2026-12-03.html": "ee6e423650cdb376d54c35f6ee877d144b0898c14d05e2b38c96304abdeaed95",
+    "2026-12-03/gemini-4-hydrogen/run.json": "c959988e461fd34ce2eee748b5402715a83ad78b542bd95c23e4e8780569d768",
+    "2026-12-03/gemini-4-hydrogen/headline.json": "bb7b034d2456fd32fb878b1a009b398b8bdb5dabc5089258db715e0e069b023d",
+    "2026-12-03/gemini-4-hydrogen/2026-12-03.x-collection.json": "13b583ca0021fef95827c737f4e138739bb0f8430075a3073ccf957d1f963c4e",
+    "2026-12-03/gemini-4-hydrogen/2026-12-03.web-search.json": "1e45333c7f9cee317df4a88f81b72bb4a74bd1e794a1a26f3a275d49b34ec48f",
+    "2026-12-03/gemini-4-neon/2026-12-03.edition.md": "d934d0da94a2744f3b8e3bc4228db82e62b83f40ca8deaad77b9a5661b4e9ead",
+    "2026-12-03/gemini-4-neon/2026-12-03.html": "69e4da3950d5c1f75664e8cdf3164fdf7b20d44b401c1667dc9fb25515d4502c",
+    "2026-12-03/gemini-4-neon/run.json": "ae4a359fc84ee41dae555144a6459f06b5b66633c3723db35a0cc7d16ac58cf4",
+    "2026-12-03/gemini-4-neon/headline.json": "f8fdece59706b536356b15481dd3beabb354654c317a5363e3c85490afce145f",
+    "2026-12-03/gemini-4-neon/2026-12-03.x-collection.json": "13b583ca0021fef95827c737f4e138739bb0f8430075a3073ccf957d1f963c4e",
+    "2026-12-03/gemini-4-neon/2026-12-03.web-search.json": "1e45333c7f9cee317df4a88f81b72bb4a74bd1e794a1a26f3a275d49b34ec48f",
+    "2026-12-03/glm-5-3/2026-12-03.edition.md": "806d5e7e6a7e047f9405c11ce864a89fa466f632cd53a0ad8e415e1e3ca791bf",
+    "2026-12-03/glm-5-3/2026-12-03.html": "9f632a1b9826b7594ce38df01b4bb385b2201280c7cdcedc898f0be5b609fcb6",
+    "2026-12-03/glm-5-3/run.json": "221bcd75d0bceecb1b65096bef69bd576f08a007f8215ddb497e6f28c2186dd1",
+    "2026-12-03/glm-5-3/headline.json": "65cc58870b24bb9464478b4a749f49d8b7d8d010afd755f9243238c2e61f361e",
+    "2026-12-03/glm-5-3/2026-12-03.x-collection.json": "13b583ca0021fef95827c737f4e138739bb0f8430075a3073ccf957d1f963c4e",
+    "2026-12-03/glm-5-3/2026-12-03.web-search.json": "1e45333c7f9cee317df4a88f81b72bb4a74bd1e794a1a26f3a275d49b34ec48f",
+    "2026-12-03/glm-5-4/2026-12-03.edition.md": "61a02fc0205aff2b195702f207f8ee32c0a048213ac2f32f699b978ed0a57c8e",
+    "2026-12-03/glm-5-4/2026-12-03.html": "7eb7b0b8016d8801f187ee4be4f5f66ff8e4f2684bdf4bcc0f0d33b98f60a833",
+    "2026-12-03/glm-5-4/run.json": "36c644cf99032917967eac25489c12f991fedb55d950403a9937cfa39657c693",
+    "2026-12-03/glm-5-4/headline.json": "954e8bb933df8b7024024ea25a9031eebe8faf6e2bfe23c32a43fe03241b6fd2",
+    "2026-12-03/glm-5-4/2026-12-03.x-collection.json": "13b583ca0021fef95827c737f4e138739bb0f8430075a3073ccf957d1f963c4e",
+    "2026-12-03/glm-5-4/2026-12-03.web-search.json": "1e45333c7f9cee317df4a88f81b72bb4a74bd1e794a1a26f3a275d49b34ec48f",
+    "2026-12-03/gpt-6-1-sol/2026-12-03.edition.md": "83e9c7ad7b452d6e4a2c931a993c9dbd651fe2e5368810623553bf9445eb02ab",
+    "2026-12-03/gpt-6-1-sol/2026-12-03.html": "b886b5ced0eefeeab5271d54519f591aea18941e0f920796e4a404fbf92ab391",
+    "2026-12-03/gpt-6-1-sol/run.json": "d830c9f8f8059663b311552c3ab14593a1a816a750b8e66c5d54b15f8d17ad33",
+    "2026-12-03/gpt-6-1-sol/headline.json": "e29d06255d4a9a6705850473cd6b3bb5d522e9db2fba46af4b32e0e094697811",
+    "2026-12-03/gpt-6-1-sol/2026-12-03.x-collection.json": "13b583ca0021fef95827c737f4e138739bb0f8430075a3073ccf957d1f963c4e",
+    "2026-12-03/gpt-6-1-sol/2026-12-03.web-search.json": "1e45333c7f9cee317df4a88f81b72bb4a74bd1e794a1a26f3a275d49b34ec48f",
+    "2026-12-03/gpt-6-1-terra/2026-12-03.edition.md": "e2932dfab9740e77e46aade3fc72686f133f4bf6ab46204eff9d590030eec280",
+    "2026-12-03/gpt-6-1-terra/2026-12-03.html": "da1468a3e432751645f5e02fc31cf7a06705bc93544d48eb36f05b82f5055288",
+    "2026-12-03/gpt-6-1-terra/run.json": "562566833e7c74550b0c52926096af63135e8bdbaefaf5a64ff1d7d718498863",
+    "2026-12-03/gpt-6-1-terra/headline.json": "5b00cfbd8cc3081fa218058742bd15ad58cf7e8c878b9a3858a9a54cc1dc45c0",
+    "2026-12-03/gpt-6-1-terra/2026-12-03.x-collection.json": "13b583ca0021fef95827c737f4e138739bb0f8430075a3073ccf957d1f963c4e",
+    "2026-12-03/gpt-6-1-terra/2026-12-03.web-search.json": "1e45333c7f9cee317df4a88f81b72bb4a74bd1e794a1a26f3a275d49b34ec48f",
+    "2026-12-03/gpt-6-2-astra/2026-12-03.edition.md": "3b96838db4cf947a092853baf52b515bb80e8d2f13519f2038e5a4163d862f4b",
+    "2026-12-03/gpt-6-2-astra/2026-12-03.html": "16c758cb1ce9258ab796a6283cfd9bc85ebb1cac88f35905ff8fd0dd00150f0d",
+    "2026-12-03/gpt-6-2-astra/run.json": "2c0eaf9c17ba6d8010ffef5750fe49afc19dac1f3096ed451e93095dbd66925e",
+    "2026-12-03/gpt-6-2-astra/headline.json": "0fa8291a087ccdf8eb583cf15e642b1c302614abb3874e544cae9e45ac67f970",
+    "2026-12-03/gpt-6-2-astra/2026-12-03.x-collection.json": "13b583ca0021fef95827c737f4e138739bb0f8430075a3073ccf957d1f963c4e",
+    "2026-12-03/gpt-6-2-astra/2026-12-03.web-search.json": "1e45333c7f9cee317df4a88f81b72bb4a74bd1e794a1a26f3a275d49b34ec48f",
+    "2026-12-03/gpt-6-2-sol/2026-12-03.edition.md": "4f9c2373ccafb679e1e73d2b606d837a4b8520b13618a9acf8655caefa1b4048",
+    "2026-12-03/gpt-6-2-sol/2026-12-03.html": "b93220ec4062b8cc1600f19c4c37d767645eee15e56cb07ca3fe12cff8476378",
+    "2026-12-03/gpt-6-2-sol/run.json": "5ea86a0277c750f83430630a5738df1721745d631fbde2149b2fbf3204d7c3f1",
+    "2026-12-03/gpt-6-2-sol/headline.json": "aae135ccb1ce04c03e6e3180f38697f63dd8cdd18e2e45632af0c5c8dd170913",
+    "2026-12-03/gpt-6-2-sol/2026-12-03.x-collection.json": "13b583ca0021fef95827c737f4e138739bb0f8430075a3073ccf957d1f963c4e",
+    "2026-12-03/gpt-6-2-sol/2026-12-03.web-search.json": "1e45333c7f9cee317df4a88f81b72bb4a74bd1e794a1a26f3a275d49b34ec48f",
+    "2026-12-03/gpt-6-astra/2026-12-03.edition.md": "23721bc753ce9663afe706c4e07efa6283293e9f32f88f62d6fda544486c60b9",
+    "2026-12-03/gpt-6-astra/2026-12-03.html": "5b7fb3b3201d56a83c62a0796501faa41b501976044335fde2648d1345ff521e",
+    "2026-12-03/gpt-6-astra/run.json": "8763be1e4f5bdaf840f7be9be1aee125c75a9255625cb174b3a522f3f531033b",
+    "2026-12-03/gpt-6-astra/headline.json": "47dacc68b6d52a4a5affb200b284e03de3c48d17d57ebc3ddc2dcb9930cc9dd8",
+    "2026-12-03/gpt-6-astra/2026-12-03.x-collection.json": "13b583ca0021fef95827c737f4e138739bb0f8430075a3073ccf957d1f963c4e",
+    "2026-12-03/gpt-6-astra/2026-12-03.web-search.json": "1e45333c7f9cee317df4a88f81b72bb4a74bd1e794a1a26f3a275d49b34ec48f",
+    "2026-12-03/gpt-6-luna/2026-12-03.edition.md": "277e02e81392b62e111c18f54cf17e2e2fdc5794f6b1bb7bb0f332876e0109c3",
+    "2026-12-03/gpt-6-luna/2026-12-03.html": "e7b653abac5292253bf9fa7dfeb77724139fc92422e4c800cfac187ee9464c79",
+    "2026-12-03/gpt-6-luna/run.json": "ab466c73a087f8d3bb8071ae22383ec0e0dff3ab16ee7b6e79c3e32d533f0309",
+    "2026-12-03/gpt-6-luna/headline.json": "2300673cc77865bfac5aced5b1f684fee8fdbe3871779820221e5bc49350f923",
+    "2026-12-03/gpt-6-luna/2026-12-03.x-collection.json": "13b583ca0021fef95827c737f4e138739bb0f8430075a3073ccf957d1f963c4e",
+    "2026-12-03/gpt-6-luna/2026-12-03.web-search.json": "1e45333c7f9cee317df4a88f81b72bb4a74bd1e794a1a26f3a275d49b34ec48f",
+    "2026-12-03/grok-4-7/2026-12-03.edition.md": "0c8a8313fae05b35a95977c0db1150fd391e30ebd423ae61a3fc758f170f6196",
+    "2026-12-03/grok-4-7/2026-12-03.html": "03a6347bf1ad1da7115307cb0bcd06c26c48d683e4d98e81e4a5773939add088",
+    "2026-12-03/grok-4-7/run.json": "6c9612cfccb256a8d8582262a213d6c03c46cab0528ba665d98d1fa3cef5f0dc",
+    "2026-12-03/grok-4-7/headline.json": "ca18119e824bd7dc1c02965fdb8ab42e096532a00caaa3eb8463c7c685c72a65",
+    "2026-12-03/grok-4-7/2026-12-03.x-collection.json": "13b583ca0021fef95827c737f4e138739bb0f8430075a3073ccf957d1f963c4e",
+    "2026-12-03/grok-4-7/2026-12-03.web-search.json": "1e45333c7f9cee317df4a88f81b72bb4a74bd1e794a1a26f3a275d49b34ec48f",
+    "2026-12-03/haiku-5-5/2026-12-03.edition.md": "017fe887729db69fe4e2a3d78cf3a8c8f27e732e836c5bd34b3504512de47321",
+    "2026-12-03/haiku-5-5/2026-12-03.html": "71a34e8860fd08e824fca3c6fad538dcb032b6efbd294ce9657065801d8739b6",
+    "2026-12-03/haiku-5-5/run.json": "ed4361663614f5b295b6b15ecb15db0ff15ad25bb60fe5ee843113807c792e47",
+    "2026-12-03/haiku-5-5/headline.json": "12fc40e4fa2ec0bdcd8ed1ad01d80a9ed59c6ea473253a06e55201a0e9a8fe5a",
+    "2026-12-03/haiku-5-5/2026-12-03.x-collection.json": "13b583ca0021fef95827c737f4e138739bb0f8430075a3073ccf957d1f963c4e",
+    "2026-12-03/haiku-5-5/2026-12-03.web-search.json": "1e45333c7f9cee317df4a88f81b72bb4a74bd1e794a1a26f3a275d49b34ec48f",
+    "2026-12-03/kimi-k3-1-pro/2026-12-03.edition.md": "844c04aabe3d93303376246761c380608702e8ea3c73f3b27ca323bad18e53d3",
+    "2026-12-03/kimi-k3-1-pro/2026-12-03.html": "341f0c6a2d1eb762e9037ce5b9f9f3284a0373ec3b50a76a10c63419c6f0ef05",
+    "2026-12-03/kimi-k3-1-pro/run.json": "f3fbfcb0ab3fd2f567585306720b4d1d95e59aec49ee514c362ec0118a48a61f",
+    "2026-12-03/kimi-k3-1-pro/headline.json": "92befa1b39b865f32f16ad76d5f18bbbd12a132a933081a5f49d216489dafc56",
+    "2026-12-03/kimi-k3-1-pro/2026-12-03.x-collection.json": "13b583ca0021fef95827c737f4e138739bb0f8430075a3073ccf957d1f963c4e",
+    "2026-12-03/kimi-k3-1-pro/2026-12-03.web-search.json": "1e45333c7f9cee317df4a88f81b72bb4a74bd1e794a1a26f3a275d49b34ec48f",
+    "2026-12-03/minimax-m3-1-flash/2026-12-03.edition.md": "2a9fadf621b88263608ab9927a5b9884be669d65afb220723b8303a19439ef21",
+    "2026-12-03/minimax-m3-1-flash/2026-12-03.html": "28e219a865b7aaa302786bd9753d60fceff6ece01a957b62aaec9bec83047afe",
+    "2026-12-03/minimax-m3-1-flash/run.json": "6836eb0d03782e0c7e7288347e4063eba27e7a74b42c77f84e63ad5ebc26288e",
+    "2026-12-03/minimax-m3-1-flash/headline.json": "4b331e14cfaa06189f1a8790e93c63d4e95ecf2ec6dfc661b73a87e8fe35e5d5",
+    "2026-12-03/minimax-m3-1-flash/2026-12-03.x-collection.json": "13b583ca0021fef95827c737f4e138739bb0f8430075a3073ccf957d1f963c4e",
+    "2026-12-03/minimax-m3-1-flash/2026-12-03.web-search.json": "1e45333c7f9cee317df4a88f81b72bb4a74bd1e794a1a26f3a275d49b34ec48f",
+    "2026-12-03/opus-5-5/2026-12-03.edition.md": "deaf91e5dbaaf3bad3de86bb39d5c9c9f9fab31f0cc9fd34ff1aa15d3b809f0b",
+    "2026-12-03/opus-5-5/2026-12-03.html": "b2a2e3ca226dd91fbf541d530ae780480258f822858fc3f0b377da4831f8e34f",
+    "2026-12-03/opus-5-5/run.json": "047777ff126ab1403af69894beef4c0e1731ceb2dbe71cbe46c5aedc5e133049",
+    "2026-12-03/opus-5-5/headline.json": "44df52864fb4e6e80c680222a29e0eed689b92ef1b8f6705ce05fdc9d371d74b",
+    "2026-12-03/opus-5-5/2026-12-03.x-collection.json": "13b583ca0021fef95827c737f4e138739bb0f8430075a3073ccf957d1f963c4e",
+    "2026-12-03/opus-5-5/2026-12-03.web-search.json": "1e45333c7f9cee317df4a88f81b72bb4a74bd1e794a1a26f3a275d49b34ec48f",
+    "2026-12-03/qwen-3-8-max-0902/2026-12-03.edition.md": "e5a7c9b5c37203bf842f639b5be219c2d3b9fab61f767c45fd10f9335255a074",
+    "2026-12-03/qwen-3-8-max-0902/2026-12-03.html": "14c512eb2e25a0f265d55a79abde05cf25a25b8ff1106f61a00a1b6f3951032f",
+    "2026-12-03/qwen-3-8-max-0902/run.json": "14e3fe6f681b85f0cc140285c43ccb07227c8a31ba4eb6436592b4f420528140",
+    "2026-12-03/qwen-3-8-max-0902/headline.json": "c6c0a9535decc4d9329b45667108d0ca5389a84fa40edef6457f73a1af7e49f2",
+    "2026-12-03/qwen-3-8-max-0902/2026-12-03.x-collection.json": "422b2eca01a5da3f2be57e5e25818db5ab33b9994dcf3f2b537a957212aa5a9f",
+    "2026-12-03/qwen-3-8-max-0902/2026-12-03.web-search.json": "1e45333c7f9cee317df4a88f81b72bb4a74bd1e794a1a26f3a275d49b34ec48f",
+    "2026-12-03/qwen-4-max/2026-12-03.edition.md": "308d7c5865df9fc59448ca8c38ec1a83e2c6bcd7cf00b8b603b26a26cf846308",
+    "2026-12-03/qwen-4-max/2026-12-03.html": "8ca7b88ec7e5de96bfbad4c849894921cbf4172018ea8cb34fcd0f94d9d365ae",
+    "2026-12-03/qwen-4-max/run.json": "bfdfddec262a65fb267221c4b2b1690a6b8e6f9a752597e604bea4ce02963e8e",
+    "2026-12-03/qwen-4-max/headline.json": "a236d1ca854a4bd6b8b6c332045eb7d0f1a4f1c097c4a24c29d3a2e49a676bba",
+    "2026-12-03/qwen-4-max/2026-12-03.x-collection.json": "a89858b86d1600f2d19bd5c44189e5d8d446def4567df1593d5cae39f8f2f23d",
+    "2026-12-03/qwen-4-max/2026-12-03.web-search.json": "1e45333c7f9cee317df4a88f81b72bb4a74bd1e794a1a26f3a275d49b34ec48f",
+    "2026-12-03/sonnet-5-5/2026-12-03.edition.md": "7ef5c9f3797812f1da7f95276b873796ae2c7a5696e6543ca9863df1c6a348a0",
+    "2026-12-03/sonnet-5-5/2026-12-03.html": "7ceb53cd23866128830a486d8e43b1abed42ac92bd76c35192157e8cc05740f2",
+    "2026-12-03/sonnet-5-5/run.json": "917bbd2f8e57d8b9951d0ee2294ac6f83457bf9a7da1e7e5e1dc73ee96c3c14d",
+    "2026-12-03/sonnet-5-5/headline.json": "125eea83afc493ce215bad08a04cda4c667a6d22f2acd89f7462db302884e4da",
+    "2026-12-03/sonnet-5-5/2026-12-03.x-collection.json": "739922649c160bc79d55660352dba05837f035f23a7844057ae747176d864b61",
+    "2026-12-03/sonnet-5-5/2026-12-03.web-search.json": "1e45333c7f9cee317df4a88f81b72bb4a74bd1e794a1a26f3a275d49b34ec48f"
+  },
+  "event_url_bindings": {
+    "deepseek-v4-1-flash-1017": {
+      "gemini4_live": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "aws_onprem": "https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents",
+      "nvidia_nemotron4": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
+      "safe_ai_act": "https://www.deseret.com/politics/2026/12/02/jacobs-maloy-beyer-address-ai-safety-legislation/",
+      "tesla_ai45": "https://www.theinformation.com/articles/tesla-cancels-ai-chip-vehicles-leaving-gap-hardware-roadmap"
+    },
+    "deepseek-v4-pro": {
+      "amazon_ergo": "https://www.aboutamazon.com/amazon-ergo",
+      "openai_salesforce": "https://x.com/OpenAI/status/2128235894683648028",
+      "aws_onprem": "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-claude-on-premises/",
+      "gemini4_live": "https://x.com/GoogleDeepMind/status/2128176059686248660",
+      "pq_joint": "https://x.com/AnthropicAI/status/2128328091781226844"
+    },
+    "ergo-1-0": {
+      "invariant_subspace": "https://github.com/anthropics/formal-math/tree/main/isp-hilbert-spaces",
+      "openai_spacex": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+      "pq_joint": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+      "gemini4_live": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "discovery_loop": "https://www.discoveryloop.com/blog/our-seed-round/"
+    },
+    "fable-5-1": {
+      "pq_joint": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+      "discovery_loop": "https://www.discoveryloop.com/blog/our-seed-round/",
+      "invariant_subspace": "https://github.com/anthropics/formal-math/tree/main/isp-hilbert-spaces",
+      "gemini4_live": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "perplexity_agent": "https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker"
+    },
+    "fable-5-2": {
+      "pq_govt": "https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance",
+      "invariant_subspace": "https://interestingengineering.com/culture/claude-counterexample-hilbert-space-invariant-subspace-problem",
+      "discovery_loop": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
+      "openai_spacex": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+      "gemini4_live": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+    },
+    "gemini-4-argon": {
+      "gemini4_live": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "discovery_loop": "https://www.discoveryloop.com/blog/our-seed-round/",
+      "pq_joint": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
+      "aws_onprem": "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/",
+      "perplexity_agent": "https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker"
+    },
+    "gemini-4-carbon": {
+      "pq_joint": "https://www.aljazeera.com/economy/2026/12/3/tech-giants-urge-shift-to-post-quantum-encryption-after-us-govt-warning",
+      "gemini4_live": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "discovery_loop": "https://www.discoveryloop.com/blog/our-seed-round/",
+      "invariant_subspace": "https://github.com/anthropics/formal-math/tree/main/isp-hilbert-spaces",
+      "perplexity_agent": "https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker"
+    },
+    "gemini-4-hydrogen": {
+      "discovery_loop": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
+      "gemini4_live": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "pq_joint": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
+      "trainium3sr": "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip",
+      "invariant_subspace": "https://mlq.ai/news/anthropic-posts-claudes-claimed-disproof-of-invariant-subspace-problem/"
+    },
+    "gemini-4-neon": {
+      "pq_joint": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+      "discovery_loop": "https://www.discoveryloop.com/blog/our-seed-round/",
+      "gemini4_live": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "aws_onprem": "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/",
+      "perplexity_agent": "https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker"
+    },
+    "glm-5-3": {
+      "pq_joint": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
+      "gemini4_live": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "nvidia_nemotron4": "https://the-decoder.com/nvidia-teams-up-with-ai-labs-and-cybersecurity-firms-to-build-its-next-generation-of-open-ai-models/",
+      "zai_glm54": "https://runtimewire.com/article/z-ai-opens-glm-5-4-api-at-glm-5-3-prices",
+      "aws_onprem": "https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories"
+    },
+    "glm-5-4": {
+      "pq_joint": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
+      "discovery_loop": "https://www.discoveryloop.com/blog/our-seed-round/",
+      "gemini4_live": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "perplexity_agent": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
+      "aws_onprem": "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/"
+    },
+    "gpt-6-1-sol": {
+      "gemini4_live": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "invariant_subspace": "https://github.com/anthropics/formal-math/tree/main/isp-hilbert-spaces",
+      "glm54_mistral": "https://mistral.ai/news/glm-5-4/",
+      "discovery_loop": "https://www.discoveryloop.com/blog/our-seed-round/",
+      "perplexity_agent": "https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker"
+    },
+    "gpt-6-1-terra": {
+      "gemini4_live": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "zai_glm54": "https://cheapestinference.com/blog/glm-5-4/",
+      "tether_visionpsy2": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "openai_spacex": "https://thenextweb.com/news/openai-spacex-deal-grok-build-cursor",
+      "aws_onprem": "https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents"
+    },
+    "gpt-6-2-astra": {
+      "gemini4_live": "https://x.com/GoogleDeepMind/status/2128176059686248660",
+      "aws_onprem": "https://x.com/claudeai/status/2128280613883162826",
+      "perplexity_agent": "https://x.com/perplexity_ai/status/2128207233553186972",
+      "ant_layers": "https://x.com/AntLingAGI/status/2128099860029259904",
+      "liquidai_audiofc": "https://x.com/liquidai/status/2128187513508597762"
+    },
+    "gpt-6-2-sol": {
+      "gemini4_live": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "zai_glm54": "https://alphasignal.ai/news/z-ai-opens-glm-5-4-api-to-developers-at-no-extra-cost",
+      "aws_onprem": "https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws",
+      "molmoweb2": "https://allenai.org/blog/molmoweb2",
+      "pq_joint": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
+    },
+    "gpt-6-astra": {
+      "gemini4_live": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "aws_onprem": "https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories",
+      "ant_layers": "https://x.com/AntLingAGI/status/2128099860029259904",
+      "perplexity_agent": "https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker",
+      "mistral_authenticity": "https://mistral.ai/news/content-authenticity/"
+    },
+    "gpt-6-luna": {
+      "molmoweb2": "https://allenai.org/blog/molmoweb2",
+      "gemini4_live": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "voxtral3": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/",
+      "aws_greenlight": "https://www.aboutamazon.com/news/aws/aws-greenlight-automated-reasoning-ai-agents",
+      "discovery_loop": "https://www.discoveryloop.com/blog/our-seed-round/"
+    },
+    "grok-4-7": {
+      "pq_joint": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+      "gemini4_live": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "glm54_mistral": "https://mistral.ai/news/glm-5-4/",
+      "mistral_authenticity": "https://mistral.ai/news/content-authenticity/",
+      "aws_onprem": "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/"
+    },
+    "haiku-5-5": {
+      "gemini4_live": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "zai_glm54": "https://alphasignal.ai/news/z-ai-opens-glm-5-4-api-to-developers-at-no-extra-cost",
+      "pq_joint": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+      "perplexity_agent": "https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker",
+      "newsom_ai_eo": "https://calmatters.org/politics/2026/12/newsom-plans-executive-order-to-fast-track-ai-safety-laws-before-they-pass/"
+    },
+    "kimi-k3-1-pro": {
+      "invariant_subspace": "https://i10x.ai/news/claude-invariant-subspace-problem-counterexample-lean-proof-anthropic",
+      "gemini4_live": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "discovery_loop": "https://www.discoveryloop.com/blog/our-seed-round/",
+      "aws_onprem": "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/",
+      "perplexity_agent": "https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker"
+    },
+    "minimax-m3-1-flash": {
+      "trainium3sr": "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip",
+      "lmsys_paged": "https://www.lmsys.org/blog/2026-12-02-paged-experts",
+      "tencent_hyff": "https://theindependentai.com/news/2026-12-02/tencent-releases-hyff-materials-simulation-models",
+      "bytedance_seedtts": "https://technode.com/2026/12/02/bytedance-launches-seed-tts-3-0-with-more-than-1000-voices/",
+      "liquidai_audiofc": "https://alphasignal.ai/news/liquidai-s-audiofc-benchmark-reveals-how-small-voice-models-handle-real-tool"
+    },
+    "opus-5-5": {
+      "pq_joint": "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html",
+      "invariant_subspace": "https://github.com/anthropics/formal-math/tree/main/isp-hilbert-spaces",
+      "discovery_loop": "https://www.discoveryloop.com/blog/our-seed-round/",
+      "perplexity_agent": "https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker",
+      "gemini4_live": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+    },
+    "qwen-3-8-max-0902": {
+      "pq_joint": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+      "gemini4_live": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "discovery_loop": "https://www.discoveryloop.com/blog/our-seed-round/",
+      "openai_spacex": "https://thenextweb.com/news/openai-spacex-deal-grok-build-cursor",
+      "aws_onprem": "https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents"
+    },
+    "qwen-4-max": {
+      "invariant_subspace": "https://github.com/anthropics/formal-math/tree/main/isp-hilbert-spaces",
+      "gemini4_live": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "pq_govt": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities",
+      "perplexity_agent": "https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker",
+      "discovery_loop": "https://www.discoveryloop.com/blog/our-seed-round/"
+    },
+    "sonnet-5-5": {
+      "pq_joint": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+      "invariant_subspace": "https://github.com/anthropics/formal-math/tree/main/isp-hilbert-spaces",
+      "perplexity_agent": "https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker",
+      "openai_spacex": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+      "gemini4_live": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+    }
+  },
+  "ambiguous_matches": [
+    {
+      "model": "fable-5-2",
+      "story": "pq_govt",
+      "reason": "Kept distinct from pq_joint: fable-5-2's story is sourced to The Record's coverage of the NSA/CISA/ONCD government warnings, a different artifact from the eight-company industry joint statement; the two events are related parts of one news cycle but are not grouped. Disclosed judgment call."
+    },
+    {
+      "model": "qwen-4-max",
+      "story": "pq_govt",
+      "reason": "Kept distinct from pq_joint: qwen-4-max selected the CISA interagency joint statement on recent advances in cryptographic and cybersecurity capabilities, the government-side statement the industry joint statement responds to; treated as a distinct government announcement, not grouped with the industry statement. Disclosed judgment call."
+    },
+    {
+      "model": "gemini-4-carbon",
+      "story": "pq_joint",
+      "reason": "Grouped with pq_joint: Al Jazeera's coverage of the eight-company post-quantum statement is the same announcement as the Anthropic/OpenAI joint-statement pages."
+    },
+    {
+      "model": "opus-5-5",
+      "story": "pq_joint",
+      "reason": "Grouped with pq_joint: CNBC's coverage of the tech-industry response to the NSA warning reports the same eight-company joint statement."
+    },
+    {
+      "model": "gpt-6-2-sol",
+      "story": "aws_onprem",
+      "reason": "Grouped with aws_onprem: gpt-6-2-sol selected Anthropic's 'new ways to build with Claude on AWS' article covering the same AWS AI Factories on-premises Claude announcement as the AWS whats-new pages and Amazon announcement."
+    },
+    {
+      "model": "gpt-6-astra",
+      "story": "aws_onprem",
+      "reason": "Grouped with aws_onprem: the claude.com 'run Claude on-premises via AWS AI Factories' article is the same AWS AI Factories announcement as the AWS whats-new pages."
+    },
+    {
+      "model": "deepseek-v4-1-flash-1017",
+      "story": "aws_onprem",
+      "reason": "Grouped with aws_onprem: Amazon's 'Claude on-premises managed agents' announcement is the same AWS AI Factories event as the AWS whats-new pages."
+    },
+    {
+      "model": "glm-5-3",
+      "story": "aws_onprem",
+      "reason": "Grouped with aws_onprem: the claude.com on-premises article is the same AWS AI Factories event as the AWS whats-new pages."
+    },
+    {
+      "model": "gpt-6-2-astra",
+      "story": "aws_onprem",
+      "reason": "Grouped with aws_onprem: the claudeai announcement tweet (status 2128280613883162826) covers the same AWS AI Factories on-premises announcement; a distinct status ID is a source URL, not a distinct event."
+    },
+    {
+      "model": "gpt-6-2-astra",
+      "story": "gemini4_live",
+      "reason": "Grouped with gemini4_live: the Google DeepMind announcement tweet (status 2128176059686248660) covers the same Gemini 4 Live / Live Translate release as the Google blog post; a distinct status ID is a source URL, not a distinct event."
+    },
+    {
+      "model": "deepseek-v4-pro",
+      "story": "gemini4_live",
+      "reason": "Grouped with gemini4_live: the Google DeepMind tweet is the same Gemini 4 Live release as the blog post used by most models."
+    },
+    {
+      "model": "gpt-6-2-astra",
+      "story": "perplexity_agent",
+      "reason": "Grouped with perplexity_agent: the perplexity_ai tweet (status 2128207233553186972) covers the same autonomous-agent attack disclosure as the Perplexity blog post; a distinct status ID is a source URL, not a distinct event."
+    },
+    {
+      "model": "glm-5-4",
+      "story": "perplexity_agent",
+      "reason": "Grouped with perplexity_agent: BleepingComputer's coverage is the same Perplexity autonomous-agent attack disclosure as the Perplexity blog post."
+    },
+    {
+      "model": "glm-5-4",
+      "story": "aws_onprem",
+      "reason": "Grouped with aws_onprem: the 'ai-factories-frontiermodels-on-premises' whats-new page is the same AWS AI Factories announcement as the 'ai-factories-claude-on-premises' whats-new page and the Amazon announcement."
+    },
+    {
+      "model": "gpt-6-1-sol",
+      "story": "glm54_mistral",
+      "reason": "Kept distinct from zai_glm54: Mistral Cloud adding GLM-5.4 is Mistral's own distribution announcement, not the Z.ai API opening; two genuinely different releases even though both involve GLM-5.4 availability. Disclosed judgment call."
+    },
+    {
+      "model": "grok-4-7",
+      "story": "glm54_mistral",
+      "reason": "Kept distinct from zai_glm54: same Mistral Cloud GLM-5.4 announcement as gpt-6-1-sol's selection; distinct from the Z.ai API opening."
+    },
+    {
+      "model": "gpt-6-1-terra",
+      "story": "zai_glm54",
+      "reason": "Grouped with zai_glm54: cheapestinference.com's GLM-5.4 API post covers the same Z.ai API opening as runtimewire's article."
+    },
+    {
+      "model": "haiku-5-5",
+      "story": "zai_glm54",
+      "reason": "Grouped with zai_glm54: AlphaSignal's article covers the same Z.ai GLM-5.4 API opening at unchanged pricing as the other coverage."
+    },
+    {
+      "model": "gpt-6-2-sol",
+      "story": "zai_glm54",
+      "reason": "Grouped with zai_glm54: AlphaSignal coverage of the same Z.ai GLM-5.4 API opening."
+    },
+    {
+      "model": "kimi-k3-1-pro",
+      "story": "invariant_subspace",
+      "reason": "Grouped with invariant_subspace: i10x.ai's coverage is the same Claude invariant-subspace counterexample publication as the anthropics GitHub repository."
+    },
+    {
+      "model": "fable-5-2",
+      "story": "invariant_subspace",
+      "reason": "Grouped with invariant_subspace: Interesting Engineering's coverage is the same Claude counterexample publication as the anthropics GitHub repository."
+    },
+    {
+      "model": "gemini-4-hydrogen",
+      "story": "invariant_subspace",
+      "reason": "Grouped with invariant_subspace: mlq.ai's coverage is the same Claude counterexample publication as the anthropics GitHub repository."
+    },
+    {
+      "model": "ergo-1-0",
+      "story": "openai_spacex",
+      "reason": "Grouped with openai_spacex: TechCrunch's article is the same OpenAI/SpaceX Grok Build agreement as The Next Web's coverage; ergo-1-0's title says 'Grok Build cutoff' from the same TechCrunch URL the other selections use."
+    },
+    {
+      "model": "fable-5-2",
+      "story": "openai_spacex",
+      "reason": "Grouped with openai_spacex: same TechCrunch URL."
+    },
+    {
+      "model": "qwen-3-8-max-0902",
+      "story": "openai_spacex",
+      "reason": "Grouped with openai_spacex: The Next Web coverage of the same OpenAI/SpaceX Grok Build agreement."
+    },
+    {
+      "model": "sonnet-5-5",
+      "story": "openai_spacex",
+      "reason": "Grouped with openai_spacex: same TechCrunch URL."
+    },
+    {
+      "model": "ergo-1-0",
+      "story": "discovery_loop",
+      "reason": "Grouped with discovery_loop: Discovery Loop's own seed-round post is the same $1.2B seed round as TechCrunch's coverage."
+    },
+    {
+      "model": "gemini-4-hydrogen",
+      "story": "discovery_loop",
+      "reason": "Grouped with discovery_loop: TechCrunch coverage of the same $1.2B Discovery Loop seed round."
+    },
+    {
+      "model": "minimax-m3-1-flash",
+      "story": "liquidai_audiofc",
+      "reason": "Grouped with liquidai_audiofc: AlphaSignal's AudioFC benchmark article is Liquid AI's same speech function-calling release family as gpt-6-2-astra's liquidai tweet selection; artifact-level differences (benchmark release versus voice-model research preview) are disclosed rather than adjudicated."
+    },
+    {
+      "model": "gpt-6-2-astra",
+      "story": "liquidai_audiofc",
+      "reason": "Grouped with liquidai_audiofc: the liquidai tweet (status 2128187513508597762) is treated as part of the same Liquid AI speech function-calling research family as the AudioFC benchmark; a distinct status ID is a source URL, not a distinct event, and the grouping is a disclosed judgment call."
+    },
+    {
+      "model": "gemini-4-hydrogen",
+      "story": "trainium3sr",
+      "reason": "Grouped with trainium3sr: Amazon's Trainium3SR announcement; the title also mentions a Trainium4 roadmap, but the source URL is the Trainium3SR announcement, so no separate Trainium4 selection is counted."
+    },
+    {
+      "model": "gpt-6-1-terra",
+      "story": "tether_visionpsy2",
+      "reason": "Kept distinct: Tether's VisionPsy2 on-device vision models are a genuinely different release from all other events."
+    }
+  ]
+}
