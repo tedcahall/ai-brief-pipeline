@@ -1174,17 +1174,39 @@
         "snapshot": "2026-12-03T002538442197Z/api-pricing.json",
         "sha256": "7aaeb1f718dcc85ae63fea0d21057f0beec97e901ef723a14065f4d6ad8606c4"
       }
+    },
+    {
+      "model": "minimax-m4",
+      "tier": "Standard",
+      "first_recorded": "2026-12-03",
+      "last_price_change_observed": null,
+      "updated": "2026-12-03",
+      "rates": {
+        "input_uncached": 0.8,
+        "output": 3.1,
+        "cache_read": 0.05,
+        "cache_write_by_ttl": {}
+      },
+      "changes": [],
+      "first_recorded_evidence": {
+        "snapshot": "2026-12-04T000248383336Z/api-pricing.json",
+        "sha256": "a6091357f41cccb85827f904b3238aff9672746a2a2fa5cfa43f45ec56d99614"
+      },
+      "latest_snapshot_evidence": {
+        "snapshot": "2026-12-04T000248383336Z/api-pricing.json",
+        "sha256": "a6091357f41cccb85827f904b3238aff9672746a2a2fa5cfa43f45ec56d99614"
+      }
     }
   ],
   "last_model_addition": {
     "models": [
-      "amazon-ergo"
+      "minimax-m4"
     ],
-    "checked_at": "2026-12-03T00:25:38.442197+00:00",
-    "source": "https://aws.amazon.com/bedrock/pricing/",
+    "checked_at": "2026-12-04T00:02:33.706301+00:00",
+    "source": "https://platform.minimax.io/docs/pricing/overview",
     "snapshot_evidence": {
-      "snapshot": "2026-12-03T002538442197Z/api-pricing.json",
-      "sha256": "7aaeb1f718dcc85ae63fea0d21057f0beec97e901ef723a14065f4d6ad8606c4"
+      "snapshot": "2026-12-04T000248383336Z/api-pricing.json",
+      "sha256": "a6091357f41cccb85827f904b3238aff9672746a2a2fa5cfa43f45ec56d99614"
     }
   },
   "last_manual_addition": {

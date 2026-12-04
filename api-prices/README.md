@@ -1,6 +1,6 @@
 # API Prices — Models in the AI Brief Comparison
 
-**Rate-card date: Tuesday, December 1, 2026 · 25 models · All prices in US dollars per 1 million tokens.**
+**Rate-card date: Thursday, December 3, 2026 · 26 models · All prices in US dollars per 1 million tokens.**
 
 A readable reference to the saved API pricing used for our model comparisons. Prices describe token categories—not the cost of a finished briefing. For measured run costs, see [token-costs](../token-costs/).
 
@@ -46,6 +46,7 @@ Models are listed alphabetically by their full versioned report IDs. Each distin
 | [haiku-5-5](https://platform.claude.com/docs/en/about-claude/pricing) | Standard long | $0.5 | $2.5 | $0.05 | $0.625 (5m); $1 (1h) | 2026-11-08 |
 | [kimi-k3-1-pro](https://www.kimi.ai/resources/kimi-k3-1-pro-pricing) | Standard flat | $2 | $10 | $0.2 | $2 (5m); $4 (1h) | 2026-10-29 |
 | [minimax-m3-1-flash](https://www.minimax.io/blog/minimax-m31f) | Direct flat | $0.15 | $0.6 | $0.015 | — | 2026-10-29 |
+| [minimax-m4](https://platform.minimax.io/docs/pricing/overview) | Standard | $0.80 | $3.10 | $0.05 | Not separately published | 2026-12-03 |
 | [opus-5-5](https://platform.claude.com/docs/en/models/opus-5-5/overview) | Standard | $4 | $20 | $0.2 | $5 (5m); $8 (1h) | 2026-10-29 |
 | [qwen-3-8-max-0902](https://www.alibabacloud.com/help/en/model-studio/qwen3-8-max) | Singapore / International | $2 | $6 | $0.25 implicit; $0.17 explicit | $2.5 (explicit) | 2026-10-29 |
 | [qwen-3-8-max-0902](https://www.alibabacloud.com/help/en/model-studio/qwen3-8-max) | Global | $1.65 | $4.951 | $0.206 implicit; $0.137 explicit | $2.063 (explicit) | 2026-10-29 |
@@ -99,3 +100,5 @@ Model-name links in the table point to the pricing sources recorded in the JSON.
 ## Daily maintenance
 
 On each successful daily pricing refresh, regenerate this table from the approved rate card and current model cohort, retaining explicitly approved pricing additions such as Gemini 4 Carbon, GPT-6.2 Astra and GPT-6.2 Sol even before their comparison jobs are configured. Preserve all applicable tiers, cache durations, source links, and verification metadata. If verification fails, retain the last verified table and disclose the stale status rather than advancing its date.
+
+MiniMax M4: verified against the [official pricing page](https://platform.minimax.io/docs/pricing/overview) linked in the [launch post](https://x.com/MiniMax_AI/status/2128508504067436763). Cache-write pricing is not separately published; it is not assumed zero. Prior model prices and source verification timestamps are unchanged. Pricing inclusion does not imply a benchmark run.
