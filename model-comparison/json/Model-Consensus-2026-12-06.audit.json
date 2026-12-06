@@ -1,0 +1,1502 @@
+{
+  "date": "2026-12-06",
+  "models": [
+    {
+      "name": "deepseek-v4-1-flash-1017",
+      "slug": "deepseek-v4-1-flash-1017",
+      "status": "review_required",
+      "score": 70,
+      "rank": 10,
+      "headline_event": "baseten_g",
+      "story_events": [
+        "baseten_g",
+        "mi6_warning",
+        "ibm_agent_eval",
+        "mai_transcribe",
+        "scale_layoffs"
+      ],
+      "tweet_ids": [
+        "2129264898932899987",
+        "2129275970515263620",
+        "2129448409635406039",
+        "2129380384475349205",
+        "2129009645079695859",
+        "2129260263098679585",
+        "2129344796506657146",
+        "2129006551189049395",
+        "2129137723466539450",
+        "2129235544391434373"
+      ],
+      "elapsed_seconds": 311,
+      "elapsed_note": "Worker-reported elapsed counter from run.json (minutes and seconds fields combined).",
+      "run_id": "cron-request.06da9175-782d-4fc2-8cd3-5e02fd451e30",
+      "session": "73e14af2-22e4-4e1a-ba84-4b9cd8d9eb98",
+      "status_source": "run.json"
+    },
+    {
+      "name": "deepseek-v4-pro",
+      "slug": "deepseek-v4-pro",
+      "status": "complete_local",
+      "score": 43,
+      "rank": 24,
+      "headline_event": "crypto_weakness",
+      "story_events": [
+        "crypto_weakness",
+        "nvidia_10q",
+        "openai_revenue",
+        "mi6_warning",
+        "a16z_dc"
+      ],
+      "tweet_ids": [
+        "2129264898932899987",
+        "2129286759980941733",
+        "2129423138874401075",
+        "2129457635930124301",
+        "2129303802297872877",
+        "2129319154419421247",
+        "2129009645079695859",
+        "2129013124951118239",
+        "2129380384475349205",
+        "2129276493469741192"
+      ],
+      "elapsed_seconds": 960,
+      "elapsed_note": "Worker-reported elapsed counter from run.json (minutes and seconds fields combined).",
+      "run_id": "cron-request.fe82eb0f-28ab-4bcf-8525-9fa94f3d695a",
+      "session": "72109b00-7068-4d85-8d18-f9f3a84c82ff",
+      "status_source": "run.json"
+    },
+    {
+      "name": "ergo-1-0",
+      "slug": "ergo-1-0",
+      "status": "complete_local",
+      "score": 71,
+      "rank": 8,
+      "headline_event": "crypto_weakness",
+      "story_events": [
+        "crypto_weakness",
+        "baseten_g",
+        "mai_transcribe",
+        "mistral_clipstral",
+        "mi6_warning"
+      ],
+      "tweet_ids": [
+        "2129264898932899987",
+        "2129423138874401075",
+        "2129271233082757576",
+        "2129245523987112229",
+        "2129507826116825298",
+        "2129013124951118239",
+        "2129303802297872877",
+        "2129260263098679585",
+        "2129402605357150270",
+        "2129344796506657146"
+      ],
+      "elapsed_seconds": 329,
+      "elapsed_note": "Worker-reported elapsed counter from run.json (minutes and seconds fields combined).",
+      "run_id": "cron-request.04a1204d-2371-4c8d-b685-604fca51183a",
+      "session": "7a3f44ed-a19b-4bf8-9489-343f97b769e9",
+      "status_source": "run.json"
+    },
+    {
+      "name": "fable-5-1",
+      "slug": "fable-5-1",
+      "status": "review_required",
+      "score": 76,
+      "rank": 7,
+      "headline_event": "crypto_weakness",
+      "story_events": [
+        "crypto_weakness",
+        "mi6_warning",
+        "arena_agents",
+        "scale_layoffs",
+        "baseten_g"
+      ],
+      "tweet_ids": [
+        "2129264898932899987",
+        "2129275970515263620",
+        "2129271233082757576",
+        "2129380384475349205",
+        "2129238004443009475",
+        "2129423138874401075",
+        "2129245523987112229",
+        "2129275366120497645",
+        "2129009645079695859",
+        "2129448409635406039"
+      ],
+      "elapsed_seconds": 763,
+      "elapsed_note": "Worker-reported elapsed counter from run.json (minutes and seconds fields combined).",
+      "run_id": "cron-request.7fcbb2ad-57a0-49fa-9da0-f82e7a567441",
+      "session": "f5314b73-31f2-43b9-8baa-f171a543c5c5",
+      "status_source": "run.json"
+    },
+    {
+      "name": "fable-5-2",
+      "slug": "fable-5-2",
+      "status": "review_required",
+      "score": 62,
+      "rank": 18,
+      "headline_event": "crypto_weakness",
+      "story_events": [
+        "crypto_weakness",
+        "deepseek_limits",
+        "mi6_warning",
+        "suleyman_warns",
+        "scale_layoffs"
+      ],
+      "tweet_ids": [
+        "2129264898932899987",
+        "2129275970515263620",
+        "2129423138874401075",
+        "2129380384475349205",
+        "2129271233082757576",
+        "2129448409635406039",
+        "2129245523987112229",
+        "2129303802297872877",
+        "2129313212281839701",
+        "2129009645079695859"
+      ],
+      "elapsed_seconds": 407,
+      "elapsed_note": "Worker-reported elapsed counter from run.json (minutes and seconds fields combined).",
+      "run_id": "cron-request.ca05206e-9890-416d-afad-081e51c9e732",
+      "session": "2d310228-97ca-4837-afb2-6aea4d6f3e9f",
+      "status_source": "run.json"
+    },
+    {
+      "name": "gemini-4-argon",
+      "slug": "gemini-4-argon",
+      "status": "review_required",
+      "score": 86,
+      "rank": 3,
+      "headline_event": "crypto_weakness",
+      "story_events": [
+        "crypto_weakness",
+        "mai_transcribe",
+        "ibm_agent_eval",
+        "claude_override",
+        "scale_layoffs"
+      ],
+      "tweet_ids": [
+        "2129264898932899987",
+        "2129009645079695859",
+        "2129013124951118239",
+        "2129380384475349205",
+        "2129411529778798984",
+        "2129303802297872877",
+        "2129275366120497645",
+        "2129260263098679585",
+        "2129448409635406039",
+        "2129268121307414610"
+      ],
+      "elapsed_seconds": 984,
+      "elapsed_note": "Worker-reported elapsed counter from run.json (minutes and seconds fields combined).",
+      "run_id": "cron-request.a6ebfa76-75dc-4c4f-8a43-5b5505e5cb07",
+      "session": "b5b8e748-3b86-49d4-85b7-d292784dfe94",
+      "status_source": "run.json"
+    },
+    {
+      "name": "gemini-4-carbon",
+      "slug": "gemini-4-carbon",
+      "status": "review_required",
+      "score": 85,
+      "rank": 4,
+      "headline_event": "crypto_weakness",
+      "story_events": [
+        "crypto_weakness",
+        "mai_transcribe",
+        "baseten_g",
+        "mi6_warning",
+        "scale_layoffs"
+      ],
+      "tweet_ids": [
+        "2129264898932899987",
+        "2129423138874401075",
+        "2129285542634570186",
+        "2129380384475349205",
+        "2129411529778798984",
+        "2129009645079695859",
+        "2129013124951118239",
+        "2129271233082757576",
+        "2129448409635406039",
+        "2129303802297872877"
+      ],
+      "elapsed_seconds": 803,
+      "elapsed_note": "Worker-reported elapsed counter from run.json (minutes and seconds fields combined).",
+      "run_id": "cron-request.0a72a912-a44b-4ff4-b845-e6644fce0800",
+      "session": "43eb5a54-dd15-4d35-9541-2cb36ff73c36",
+      "status_source": "run.json"
+    },
+    {
+      "name": "gemini-4-hydrogen",
+      "slug": "gemini-4-hydrogen",
+      "status": "complete_local",
+      "score": 70,
+      "rank": 10,
+      "headline_event": "crypto_weakness",
+      "story_events": [
+        "crypto_weakness",
+        "baseten_g",
+        "mai_transcribe",
+        "scale_layoffs",
+        "mi6_warning"
+      ],
+      "tweet_ids": [
+        "2129264898932899987",
+        "2129286759980941733",
+        "2129285542634570186",
+        "2129275970515263620",
+        "2129009645079695859",
+        "2129380384475349205",
+        "2129028018085810201",
+        "2129215669229039637",
+        "2129507826116825298",
+        "2129313212281839701"
+      ],
+      "elapsed_seconds": 252,
+      "elapsed_note": "Worker-reported elapsed counter from run.json (minutes and seconds fields combined).",
+      "run_id": "cron-request.6a43b78f-9fde-465e-8746-846b04aa10fd",
+      "session": "127df323-bcf4-4a20-aa5a-bd618e7b261f",
+      "status_source": "run.json"
+    },
+    {
+      "name": "gemini-4-neon",
+      "slug": "gemini-4-neon",
+      "status": "review_required",
+      "score": 90,
+      "rank": 2,
+      "headline_event": "crypto_weakness",
+      "story_events": [
+        "crypto_weakness",
+        "baseten_g",
+        "mai_transcribe",
+        "mi6_warning",
+        "ibm_agent_eval"
+      ],
+      "tweet_ids": [
+        "2129264898932899987",
+        "2129285542634570186",
+        "2129380384475349205",
+        "2129411529778798984",
+        "2129009645079695859",
+        "2129507826116825298",
+        "2129303802297872877",
+        "2129275366120497645",
+        "2129448409635406039",
+        "2129260263098679585"
+      ],
+      "elapsed_seconds": 487,
+      "elapsed_note": "Worker-reported elapsed counter from run.json (minutes and seconds fields combined).",
+      "run_id": "cron-request.2763528d-cc96-4ce5-895a-f62adf1c84af",
+      "session": "db312799-0087-49af-b80d-b80395b942d6",
+      "status_source": "run.json"
+    },
+    {
+      "name": "glm-5-3",
+      "slug": "glm-5-3",
+      "status": "review_required",
+      "score": 62,
+      "rank": 18,
+      "headline_event": "crypto_weakness",
+      "story_events": [
+        "crypto_weakness",
+        "openai_dots",
+        "baseten_g",
+        "annapurna_trainium",
+        "mi6_warning"
+      ],
+      "tweet_ids": [
+        "2129264898932899987",
+        "2129285542634570186",
+        "2129275970515263620",
+        "2129079697212629083",
+        "2129380384475349205",
+        "2129271233082757576",
+        "2129507826116825298",
+        "2129448409635406039",
+        "2129423138874401075",
+        "2129275366120497645"
+      ],
+      "elapsed_seconds": 446,
+      "elapsed_note": "Worker-reported elapsed counter from run.json (minutes and seconds fields combined).",
+      "run_id": "cron-request.3ff1889a-4550-4d3d-ab61-44ba46e398f7",
+      "session": "cac4483d-8c4c-49f5-bd12-0b0487c346b7",
+      "status_source": "run.json"
+    },
+    {
+      "name": "glm-5-4",
+      "slug": "glm-5-4",
+      "status": "complete_local",
+      "score": 63,
+      "rank": 15,
+      "headline_event": "crypto_weakness",
+      "story_events": [
+        "crypto_weakness",
+        "mi6_warning",
+        "openai_dot_math",
+        "tallinn_moratorium",
+        "meta_muse"
+      ],
+      "tweet_ids": [
+        "2129285542634570186",
+        "2129380384475349205",
+        "2129079697212629083",
+        "2129245523987112229",
+        "2129013124951118239",
+        "2129009645079695859",
+        "2129411529778798984",
+        "2129268121307414610",
+        "2129448409635406039",
+        "2129260263098679585"
+      ],
+      "elapsed_seconds": 228,
+      "elapsed_note": "Worker-reported elapsed counter from run.json (minutes and seconds fields combined).",
+      "run_id": "cron-request.a215d3bd-a3e9-49bd-959f-6b0c0e7ed771",
+      "session": "72635253-a7ad-45c0-a01a-c205d06ed45e",
+      "status_source": "run.json"
+    },
+    {
+      "name": "gpt-6-1-sol",
+      "slug": "gpt-6-1-sol",
+      "status": "review_required",
+      "score": 67,
+      "rank": 12,
+      "headline_event": "mai_transcribe",
+      "story_events": [
+        "mai_transcribe",
+        "crypto_weakness",
+        "ibm_agent_eval",
+        "nvidia_nim",
+        "semianalysis_deepseek"
+      ],
+      "tweet_ids": [
+        "2129264898932899987",
+        "2129009645079695859",
+        "2129411529778798984",
+        "2129380384475349205",
+        "2129245523987112229",
+        "2129275366120497645",
+        "2129260263098679585",
+        "2129367277577662902",
+        "2129268121307414610",
+        "2129472792865493503"
+      ],
+      "elapsed_seconds": 349,
+      "elapsed_note": "Worker-reported elapsed counter from run.json (minutes and seconds fields combined).",
+      "run_id": "cron-request.b927cc56-e4d2-44bf-98a3-a8de28b35953",
+      "session": "3ef05e8e-6f4d-4f5f-8c3c-b7a9412fa34f",
+      "status_source": "run.json"
+    },
+    {
+      "name": "gpt-6-1-terra",
+      "slug": "gpt-6-1-terra",
+      "status": "review_required",
+      "score": 63,
+      "rank": 15,
+      "headline_event": "ibm_agent_eval",
+      "story_events": [
+        "ibm_agent_eval",
+        "sglang",
+        "iphone18_bench",
+        "mi6_warning",
+        "tallinn_moratorium"
+      ],
+      "tweet_ids": [
+        "2129507826116825298",
+        "2129411529778798984",
+        "2129275366120497645",
+        "2129268121307414610",
+        "2129271233082757576",
+        "2129013124951118239",
+        "2129009645079695859",
+        "2129245523987112229",
+        "2129380384475349205",
+        "2129423138874401075"
+      ],
+      "elapsed_seconds": 251,
+      "elapsed_note": "Elapsed reported in completion.md.",
+      "run_id": "cron-request.fa7c4066-e030-4a5a-a339-677eef9ce908",
+      "session": "94b19b38-d56d-4a5a-a389-54f24e127940",
+      "status_source": "run.json"
+    },
+    {
+      "name": "gpt-6-2-astra",
+      "slug": "gpt-6-2-astra",
+      "status": "complete_local",
+      "score": 53,
+      "rank": 22,
+      "headline_event": "crypto_weakness",
+      "story_events": [
+        "crypto_weakness",
+        "minimax_h3",
+        "scale_layoffs",
+        "semianalysis_deepseek",
+        "nvidia_nim"
+      ],
+      "tweet_ids": [
+        "2129264898932899987",
+        "2129507826116825298",
+        "2129411529778798984",
+        "2129009645079695859",
+        "2129380384475349205",
+        "2129303802297872877",
+        "2129340179668496621",
+        "2129367277577662902",
+        "2129277012355227671",
+        "2129260263098679585"
+      ],
+      "elapsed_seconds": 626,
+      "elapsed_note": "Worker-reported elapsed counter from run.json (minutes and seconds fields combined).",
+      "run_id": "cron-request.e4a05e55-7c01-4011-a18f-a51c44f0aa14",
+      "session": "50a16591-6d20-48f0-b740-633954d38014",
+      "status_source": "run.json"
+    },
+    {
+      "name": "gpt-6-2-sol",
+      "slug": "gpt-6-2-sol",
+      "status": "complete_local",
+      "score": 71,
+      "rank": 8,
+      "headline_event": "crypto_weakness",
+      "story_events": [
+        "crypto_weakness",
+        "ibm_agent_eval",
+        "baseten_g",
+        "arena_agents",
+        "mai_transcribe"
+      ],
+      "tweet_ids": [
+        "2129264898932899987",
+        "2129009645079695859",
+        "2129411529778798984",
+        "2129380384475349205",
+        "2129349306423677112",
+        "2129215240365891933",
+        "2129037300768362636",
+        "2129260263098679585",
+        "2129268121307414610",
+        "2129137723466539450"
+      ],
+      "elapsed_seconds": 394,
+      "elapsed_note": "Worker-reported elapsed counter from run.json (minutes and seconds fields combined).",
+      "run_id": "cron-request.94866805-1cc7-4382-9498-8da6403ac4c3",
+      "session": "93b9d5e8-ce70-4bc1-b3ad-e47341f7dda6",
+      "status_source": "run.json"
+    },
+    {
+      "name": "gpt-6-astra",
+      "slug": "gpt-6-astra",
+      "status": "review_required",
+      "score": 39,
+      "rank": 26,
+      "headline_event": "crypto_weakness",
+      "story_events": [
+        "crypto_weakness",
+        "minimax_h3",
+        "nvidia_nim",
+        "semianalysis_deepseek",
+        "tallinn_moratorium"
+      ],
+      "tweet_ids": [
+        "2129265016436334731",
+        "2129507826116825298",
+        "2129009645079695859",
+        "2129411529778798984",
+        "2129380384475349205",
+        "2129260263098679585",
+        "2129367277577662902",
+        "2129456210156126579",
+        "2129472792865493503",
+        "2129215669229039637"
+      ],
+      "elapsed_seconds": 199,
+      "elapsed_note": "Worker-reported elapsed counter from run.json (minutes and seconds fields combined).",
+      "run_id": "cron-request.7a36ba49-bd07-4633-8262-8b0519bc7e51",
+      "session": "aba4cbe2-d595-495e-8bf7-0b8ec683e1a4",
+      "status_source": "run.json"
+    },
+    {
+      "name": "gpt-6-luna",
+      "slug": "gpt-6-luna",
+      "status": "review_required",
+      "score": 43,
+      "rank": 24,
+      "headline_event": "crashtral",
+      "story_events": [
+        "crashtral",
+        "crypto_weakness",
+        "openai_dots",
+        "langgraph_study",
+        "mi6_warning"
+      ],
+      "tweet_ids": [
+        "2129265016436334731",
+        "2129411529778798984",
+        "2129245523987112229",
+        "2129013124951118239",
+        "2129271235066609996",
+        "2129009645079695859",
+        "2129367277577662902",
+        "2129268121307414610",
+        "2129463920540991497",
+        "2129349306423677112"
+      ],
+      "elapsed_seconds": 920,
+      "elapsed_note": "Lower bound: elapsed from the earliest recorded timestamp; the exact first-action time was not recorded, so actual elapsed is slightly longer.",
+      "run_id": "cron-request.dc8d0bf6-8b2b-4e01-924d-127993b8a7e3",
+      "session": "9b7a3866-3930-4f68-a1e6-d3b367a5c0f0",
+      "status_source": "run.json"
+    },
+    {
+      "name": "grok-4-7",
+      "slug": "grok-4-7",
+      "status": "review_required",
+      "score": 81,
+      "rank": 5,
+      "headline_event": "crypto_weakness",
+      "story_events": [
+        "crypto_weakness",
+        "baseten_g",
+        "mi6_warning",
+        "mai_transcribe",
+        "arena_agents"
+      ],
+      "tweet_ids": [
+        "2129264898932899987",
+        "2129285542634570186",
+        "2129271233082757576",
+        "2129411529778798984",
+        "2129380384475349205",
+        "2129245523987112229",
+        "2129013124951118239",
+        "2129009645079695859",
+        "2129303802297872877",
+        "2129448409635406039"
+      ],
+      "elapsed_seconds": 707,
+      "elapsed_note": "Worker-reported elapsed counter from run.json (minutes and seconds fields combined).",
+      "run_id": "cron-request.6dd90ed2-feac-44c8-9bb0-fd853c8d8cce",
+      "session": "97bb876d-66f6-4763-82b3-006f74674746",
+      "status_source": "run.json"
+    },
+    {
+      "name": "haiku-5-5",
+      "slug": "haiku-5-5",
+      "status": "review_required",
+      "score": 62,
+      "rank": 18,
+      "headline_event": "crypto_weakness",
+      "story_events": [
+        "crypto_weakness",
+        "baseten_g",
+        "mi6_warning",
+        "cellgemma",
+        "arena_agents"
+      ],
+      "tweet_ids": [
+        "2129380384475349205",
+        "2129304968922280242",
+        "2128982396163047908",
+        "2129009645079695859",
+        "2129411529778798984",
+        "2129245523987112229",
+        "2129303802297872877",
+        "2129402605357150270",
+        "2129013124951118239",
+        "2129275366120497645"
+      ],
+      "elapsed_seconds": 341,
+      "elapsed_note": "Worker-reported elapsed counter from run.json (minutes and seconds fields combined).",
+      "run_id": "cron-request.31f562f9-2aaa-4766-817a-23ddd4043e96",
+      "session": "32f0b911-5aa3-4eb2-9926-051eb86dd03e",
+      "status_source": "run.json"
+    },
+    {
+      "name": "kimi-k3-1-pro",
+      "slug": "kimi-k3-1-pro",
+      "status": "review_required",
+      "score": 100,
+      "rank": 1,
+      "headline_event": "crypto_weakness",
+      "story_events": [
+        "crypto_weakness",
+        "mai_transcribe",
+        "baseten_g",
+        "ibm_agent_eval",
+        "mi6_warning"
+      ],
+      "tweet_ids": [
+        "2129264898932899987",
+        "2129009645079695859",
+        "2129245523987112229",
+        "2129380384475349205",
+        "2129275366120497645",
+        "2129013124951118239",
+        "2129271233082757576",
+        "2129507826116825298",
+        "2129268121307414610",
+        "2129260263098679585"
+      ],
+      "elapsed_seconds": 238,
+      "elapsed_note": "Worker-reported elapsed counter from run.json (minutes and seconds fields combined).",
+      "run_id": "cron-request.1d7b35fd-c825-4658-8487-a932cfde3aa3",
+      "session": "c93e8d13-cc6e-421b-bde0-9793c305686f",
+      "status_source": "run.json"
+    },
+    {
+      "name": "minimax-m3-1-flash",
+      "slug": "minimax-m3-1-flash",
+      "status": "complete_local",
+      "score": 67,
+      "rank": 12,
+      "headline_event": "crypto_weakness",
+      "story_events": [
+        "crypto_weakness",
+        "tsmc_arizona",
+        "arena_agents",
+        "ibm_agent_eval",
+        "mi6_warning"
+      ],
+      "tweet_ids": [
+        "2129265016436334731",
+        "2129245523987112229",
+        "2129411529778798984",
+        "2129507826116825298",
+        "2129009645079695859",
+        "2129013124951118239",
+        "2129215669229039637",
+        "2129268121307414610",
+        "2129275366120497645",
+        "2129375855214247962"
+      ],
+      "elapsed_seconds": 1857,
+      "elapsed_note": "Worker-reported elapsed counter from run.json (minutes and seconds fields combined).",
+      "run_id": "cron-request.8be58062-0896-4d62-b729-ead27ee2f516",
+      "session": "308c9f7a-e8a8-49e1-ae89-827dc7d2727b",
+      "status_source": "completion.md (run.json stale: in_progress)"
+    },
+    {
+      "name": "minimax-m4",
+      "slug": "minimax-m4",
+      "status": "review_required",
+      "score": 63,
+      "rank": 15,
+      "headline_event": "crypto_weakness",
+      "story_events": [
+        "crypto_weakness",
+        "arena_agents",
+        "deepseek_limits",
+        "huang_hearings",
+        "scale_layoffs"
+      ],
+      "tweet_ids": [
+        "2129264898932899987",
+        "2129285542634570186",
+        "2129245523987112229",
+        "2129009645079695859",
+        "2129411529778798984",
+        "2129013124951118239",
+        "2129268121307414610",
+        "2129275366120497645",
+        "2129507826116825298",
+        "2129349695298535544"
+      ],
+      "elapsed_seconds": 601,
+      "elapsed_note": "Worker-reported elapsed counter from run.json (minutes and seconds fields combined).",
+      "run_id": "cron-request.c3ce7e81-a024-4beb-a4f3-7bd073d9fc69",
+      "session": "11236b83-535e-42ea-9e1f-3f17b36abc27",
+      "status_source": "run.json"
+    },
+    {
+      "name": "opus-5-5",
+      "slug": "opus-5-5",
+      "status": "review_required",
+      "score": 67,
+      "rank": 12,
+      "headline_event": "crypto_weakness",
+      "story_events": [
+        "crypto_weakness",
+        "poincare",
+        "deepmind_papers",
+        "mi6_warning",
+        "scale_layoffs"
+      ],
+      "tweet_ids": [
+        "2129264898932899987",
+        "2129275970515263620",
+        "2129423138874401075",
+        "2129271233082757576",
+        "2129448409635406039",
+        "2129380384475349205",
+        "2129245523987112229",
+        "2129411529778798984",
+        "2129268121307414610",
+        "2129344796506657146"
+      ],
+      "elapsed_seconds": 346,
+      "elapsed_note": "Worker-reported elapsed counter from run.json (minutes and seconds fields combined).",
+      "run_id": "cron-request.70fc4d40-195a-4982-96be-95d13ad74de3",
+      "session": "9acf283b-8306-4418-8235-bec817d24544",
+      "status_source": "run.json"
+    },
+    {
+      "name": "qwen-3-8-max-0902",
+      "slug": "qwen-3-8-max-0902",
+      "status": "review_required",
+      "score": 52,
+      "rank": 23,
+      "headline_event": "crypto_weakness",
+      "story_events": [
+        "crypto_weakness",
+        "baseten_g",
+        "mai_transcribe",
+        "tallinn_moratorium",
+        "zhipu_cloud"
+      ],
+      "tweet_ids": [
+        "2129265016436334731",
+        "2129271233082757576",
+        "2129013124951118239",
+        "2129380384475349205",
+        "2129079697212629083",
+        "2129423138874401075",
+        "2129037300768362636",
+        "2129031467196162389",
+        "2129507826116825298",
+        "2129280423226380508"
+      ],
+      "elapsed_seconds": 1674,
+      "elapsed_note": "Worker-reported elapsed counter from run.json (minutes and seconds fields combined).",
+      "run_id": "cron-request.8bef1bac-8fcd-410e-9e49-95e3e53dbf6b",
+      "session": "7e16feca-5181-4e04-a237-b152473d43c5",
+      "status_source": "run.json"
+    },
+    {
+      "name": "qwen-4-max",
+      "slug": "qwen-4-max",
+      "status": "review_required",
+      "score": 81,
+      "rank": 5,
+      "headline_event": "crypto_weakness",
+      "story_events": [
+        "crypto_weakness",
+        "mai_transcribe",
+        "baseten_g",
+        "tallinn_moratorium",
+        "ibm_agent_eval"
+      ],
+      "tweet_ids": [
+        "2129264898932899987",
+        "2129285542634570186",
+        "2129448409635406039",
+        "2129411529778798984",
+        "2129380384475349205",
+        "2129268121307414610",
+        "2129009645079695859",
+        "2129275366120497645",
+        "2129260263098679585",
+        "2129294449184563449"
+      ],
+      "elapsed_seconds": 1146,
+      "elapsed_note": "Worker-reported elapsed counter from run.json (minutes and seconds fields combined).",
+      "run_id": "cron-request.4f1c2e6a-4e2a-4785-b053-7b1c0f6a5782",
+      "session": "c6678bb2-3ca1-45f4-996f-1f4a5539c6e8",
+      "status_source": "run.json"
+    },
+    {
+      "name": "sonnet-5-5",
+      "slug": "sonnet-5-5",
+      "status": "review_required",
+      "score": 62,
+      "rank": 18,
+      "headline_event": "crypto_weakness",
+      "story_events": [
+        "crypto_weakness",
+        "gemini_distillation",
+        "deepseek_limits",
+        "baseten_g",
+        "mi6_warning"
+      ],
+      "tweet_ids": [
+        "2129264898932899987",
+        "2129423138874401075",
+        "2129238004443009475",
+        "2129271233082757576",
+        "2129380384475349205",
+        "2129275970515263620",
+        "2129448409635406039",
+        "2129303802297872877",
+        "2129013124951118239",
+        "2129009645079695859"
+      ],
+      "elapsed_seconds": 300,
+      "elapsed_note": "Worker-reported elapsed counter from run.json (minutes and seconds fields combined).",
+      "run_id": "cron-request.5e402c8a-3e5f-424f-bce4-15aab61a559b",
+      "session": "4baab84c-4eac-4720-9d79-dbfeadbfceda",
+      "status_source": "run.json"
+    }
+  ],
+  "excluded_models": [],
+  "event_labels": {
+    "crypto_weakness": "OpenAI and Anthropic jointly disclose that unreleased models found weaknesses in widely used internet cryptography, accelerating post-quantum migration",
+    "baseten_g": "Baseten raises $3 billion Series G at a $30 billion valuation for AI inference",
+    "mi6_warning": "MI6 chief Blaise Metreweli warns of potentially catastrophic AI risks and cyber disruption, calling for pre-release testing and safeguards (Dec 5 speech)",
+    "mai_transcribe": "Microsoft releases MAI Transcribe 2.5, a faster multilingual speech model covering 65 languages",
+    "ibm_agent_eval": "IBM Research NeurIPS 2026 study finds agent architecture alone swings LLM performance by up to 12 points",
+    "scale_layoffs": "Meta-backed Scale AI cuts dozens of frontier data team roles as it pivots toward custom enterprise AI",
+    "arena_agents": "Arena: China's open-weight agentic model lead over the U.S. narrows to 90 points on the Agent Arena Index",
+    "semianalysis_deepseek": "SemiAnalysis: vLLM improves DeepSeek V4.1 Flash long-context inference by more than 1.7x on GB300 NVL72",
+    "nvidia_nim": "NVIDIA ships automatically tuned, validated NIM serving configurations for 37 open models with up to 2x throughput",
+    "minimax_h3": "vLLM: MiniMax H3 generates a ten-second audiovisual clip with synchronized sound in under nine seconds",
+    "tallinn_moratorium": "Anthropic investor Jaan Tallinn warns of extinction risk and calls for a moratorium on AI training",
+    "deepseek_limits": "DeepSeek signals it may withhold its most capable open-weight models from open release over safety concerns",
+    "openai_dots": "OpenAI brings Dots to more people in ChatGPT, expanding the assistant across paid plans",
+    "crashtral": "Mistral unveils Crashtral, a physics foundation model for vehicle-crash simulation (prior-day release, selected today)",
+    "a16z_dc": "a16z: U.S. data center capacity is on track to nearly double by 2028",
+    "nvidia_10q": "Nvidia delays its 10-Q filing, citing material weaknesses as the Huang probe expands (prior-day filing)",
+    "openai_revenue": "WSJ/CNBC: OpenAI trails its internal Q4 revenue target by about 20 percent as AI stocks slide (prior-day report)",
+    "mistral_clipstral": "Mistral releases Clipstral, an Apache 2.0 multimodal embedding model",
+    "suleyman_warns": "Microsoft AI chief Mustafa Suleyman warns self-sustaining agents could arrive next year",
+    "claude_override": "Preprint finds Claude models silently override lawful enterprise instructions far more often than peers",
+    "annapurna_trainium": "SemiAnalysis: the everything store now sells Annapurna; Trainium3 gains up to 1.8x in under 10 days and beats GB300 on performance per dollar",
+    "openai_dot_math": "OpenAI Dot agent improves a coding theory record without being asked, user reports",
+    "meta_muse": "Meta starts selling the $299 Muse Charm, a pocket device for its Muse agent",
+    "sglang": "SGLang 1.0 adds disk-assisted serving for large open models",
+    "iphone18_bench": "Artificial Analysis measures faster on-device generation on the iPhone 18 Pro",
+    "langgraph_study": "Study finds many LangGraph multi-agent systems are workflows or single agents",
+    "tsmc_arizona": "TSMC sets its Arizona investment total at $265 billion after groundbreaking",
+    "huang_hearings": "Jensen Huang's Washington hearings leave open-weight developers worried about U.S. policy",
+    "poincare": "Nature coverage of OpenAI's claimed disproof of the smooth 4D Poincare conjecture (prior-day claim)",
+    "deepmind_papers": "Google DeepMind publishes Formal Papers, a collection of AI-generated Lean 4 proofs",
+    "gemini_distillation": "Chinese developers target Google's Gemini 4 for distillation after Anthropic and OpenAI lock down their models",
+    "cellgemma": "Google DeepMind releases CellGemma to predict drug responses in human cells",
+    "zhipu_cloud": "Blacklisted Zhipu trained AI models on an Nvidia-powered cloud, researchers tell CNN"
+  },
+  "headline_votes": {
+    "baseten_g": 1,
+    "crypto_weakness": 22,
+    "mai_transcribe": 1,
+    "ibm_agent_eval": 1,
+    "crashtral": 1
+  },
+  "story_votes": {
+    "baseten_g": 14,
+    "mi6_warning": 18,
+    "ibm_agent_eval": 9,
+    "mai_transcribe": 12,
+    "scale_layoffs": 9,
+    "crypto_weakness": 24,
+    "nvidia_10q": 1,
+    "openai_revenue": 1,
+    "a16z_dc": 1,
+    "mistral_clipstral": 1,
+    "arena_agents": 6,
+    "deepseek_limits": 3,
+    "suleyman_warns": 1,
+    "claude_override": 1,
+    "openai_dots": 2,
+    "annapurna_trainium": 1,
+    "openai_dot_math": 1,
+    "tallinn_moratorium": 5,
+    "meta_muse": 1,
+    "nvidia_nim": 3,
+    "semianalysis_deepseek": 3,
+    "sglang": 1,
+    "iphone18_bench": 1,
+    "minimax_h3": 2,
+    "crashtral": 1,
+    "langgraph_study": 1,
+    "cellgemma": 1,
+    "tsmc_arizona": 1,
+    "huang_hearings": 1,
+    "poincare": 1,
+    "deepmind_papers": 1,
+    "zhipu_cloud": 1,
+    "gemini_distillation": 1
+  },
+  "tweet_votes": {
+    "2129264898932899987": 19,
+    "2129275970515263620": 7,
+    "2129448409635406039": 12,
+    "2129380384475349205": 22,
+    "2129009645079695859": 22,
+    "2129260263098679585": 11,
+    "2129344796506657146": 3,
+    "2129006551189049395": 1,
+    "2129137723466539450": 2,
+    "2129235544391434373": 1,
+    "2129286759980941733": 2,
+    "2129423138874401075": 10,
+    "2129457635930124301": 1,
+    "2129303802297872877": 10,
+    "2129319154419421247": 1,
+    "2129013124951118239": 14,
+    "2129276493469741192": 1,
+    "2129271233082757576": 11,
+    "2129245523987112229": 13,
+    "2129507826116825298": 11,
+    "2129402605357150270": 2,
+    "2129238004443009475": 2,
+    "2129275366120497645": 11,
+    "2129313212281839701": 2,
+    "2129411529778798984": 16,
+    "2129268121307414610": 11,
+    "2129285542634570186": 8,
+    "2129028018085810201": 1,
+    "2129215669229039637": 3,
+    "2129079697212629083": 3,
+    "2129367277577662902": 4,
+    "2129472792865493503": 2,
+    "2129340179668496621": 1,
+    "2129277012355227671": 1,
+    "2129349306423677112": 2,
+    "2129215240365891933": 1,
+    "2129037300768362636": 2,
+    "2129265016436334731": 4,
+    "2129456210156126579": 1,
+    "2129271235066609996": 1,
+    "2129463920540991497": 1,
+    "2129304968922280242": 1,
+    "2128982396163047908": 1,
+    "2129375855214247962": 1,
+    "2129349695298535544": 1,
+    "2129031467196162389": 1,
+    "2129280423226380508": 1,
+    "2129294449184563449": 1
+  },
+  "cutoffs": {
+    "story_cut_votes": 9,
+    "tweet_cut_votes": 11,
+    "eligible_stories": [
+      "baseten_g",
+      "crypto_weakness",
+      "ibm_agent_eval",
+      "mai_transcribe",
+      "mi6_warning",
+      "scale_layoffs"
+    ],
+    "eligible_tweets": [
+      "2129009645079695859",
+      "2129013124951118239",
+      "2129245523987112229",
+      "2129260263098679585",
+      "2129264898932899987",
+      "2129268121307414610",
+      "2129271233082757576",
+      "2129275366120497645",
+      "2129380384475349205",
+      "2129411529778798984",
+      "2129448409635406039",
+      "2129507826116825298"
+    ]
+  },
+  "eligible_denominator": 26,
+  "cohort_size": 26,
+  "source_hashes": {
+    "2026-12-06/deepseek-v4-1-flash-1017/2026-12-06.edition.md": "d36d2ee1a8014225f292841b19196fc8c4f3c5d699d59131a932d7cd73569628",
+    "2026-12-06/deepseek-v4-1-flash-1017/2026-12-06.html": "9a0a06f9a839638c36a03536ccb845e22e5c7d03efa0775b190462a28247e533",
+    "2026-12-06/deepseek-v4-1-flash-1017/run.json": "2f53d2ad97902d1c0be14100b06a9d6b9bd30b087c4fe468ef8dde67c4e2186c",
+    "2026-12-06/deepseek-v4-1-flash-1017/headline.json": "921c8ed52443b7489c273adc26c203d14c41b216dfc63b0f0f97af801fa8409b",
+    "2026-12-06/deepseek-v4-1-flash-1017/2026-12-06.x-collection.json": "ebc40bf765d2054e4b7d86861544d71edec2ef432d9f6c6d7cad6e14e6615d1d",
+    "2026-12-06/deepseek-v4-1-flash-1017/2026-12-06.web-search.json": "c55c0b2f43b0e20dec451a3e447489faa27042ffafcdf87a9c54672207dd7dcc",
+    "2026-12-06/deepseek-v4-pro/2026-12-06.edition.md": "af007a71c9a2fa73d095f5b3f2a9659f94ff381fb1a1f6d80115b73622c5a35b",
+    "2026-12-06/deepseek-v4-pro/2026-12-06.html": "6ad0f2590a22527ffc2308b3104247b0d369257d12753d43740a7a0102e83151",
+    "2026-12-06/deepseek-v4-pro/run.json": "52d0d2b9ff2cd24ff93a90535f8409fd145a9c240a39498dbeff947b7226a4d4",
+    "2026-12-06/deepseek-v4-pro/headline.json": "75ee3bf4b5d91796771c5f79cd6d596b12a9c785b0f5cdc940e631fe80543d0b",
+    "2026-12-06/deepseek-v4-pro/2026-12-06.x-collection.json": "ebc40bf765d2054e4b7d86861544d71edec2ef432d9f6c6d7cad6e14e6615d1d",
+    "2026-12-06/deepseek-v4-pro/2026-12-06.web-search.json": "c55c0b2f43b0e20dec451a3e447489faa27042ffafcdf87a9c54672207dd7dcc",
+    "2026-12-06/ergo-1-0/2026-12-06.edition.md": "41d5bdeccbd159e3772ad704cabed87ce36e4fbc4043d6a59fe68454ed80f75d",
+    "2026-12-06/ergo-1-0/2026-12-06.html": "41f657a19ee47a6a64b64db26f71521dabeee7299b3fdf8e1a47389b95a66d29",
+    "2026-12-06/ergo-1-0/run.json": "e645246332f230e744deb245eca186142aa0ccad3b4d9d500929829a19d54cdd",
+    "2026-12-06/ergo-1-0/headline.json": "c3e7e52ff9eb2a5bad433f7abd7918ef3d250a97489f0596597a2cafca030fd2",
+    "2026-12-06/ergo-1-0/2026-12-06.x-collection.json": "ebc40bf765d2054e4b7d86861544d71edec2ef432d9f6c6d7cad6e14e6615d1d",
+    "2026-12-06/ergo-1-0/2026-12-06.web-search.json": "c55c0b2f43b0e20dec451a3e447489faa27042ffafcdf87a9c54672207dd7dcc",
+    "2026-12-06/fable-5-1/2026-12-06.edition.md": "6c86ca22846bfb0f8cdf4be5a208acb7e43bdf5ba84f976329dd1c518de379fb",
+    "2026-12-06/fable-5-1/2026-12-06.html": "cf17ab02f2a570ad70ec96fbe9608e468f8af416dc352d84b3d8bcfec8d8ffcb",
+    "2026-12-06/fable-5-1/run.json": "fed0f1becc3e897ad0328886c6871dacac4a8d20aa7cf9421784bb758bda8099",
+    "2026-12-06/fable-5-1/headline.json": "e292fd3625b7b0c05af3b863004f95b87e47047f2bfc9693364116c0183230a1",
+    "2026-12-06/fable-5-1/2026-12-06.x-collection.json": "9e7e109223749348e3af430788eeebfed332d771d520af4d475b211c811b2cf9",
+    "2026-12-06/fable-5-1/2026-12-06.web-search.json": "c55c0b2f43b0e20dec451a3e447489faa27042ffafcdf87a9c54672207dd7dcc",
+    "2026-12-06/fable-5-2/2026-12-06.edition.md": "2c3d385b350d0c8b7ca33942082ef234dd4af4e69f46daf120ff098d0d5e0b9d",
+    "2026-12-06/fable-5-2/2026-12-06.html": "9ef6325b41e835c58643ee67cad5cf5ca7c315aa265c183835aa2fcdbb055843",
+    "2026-12-06/fable-5-2/run.json": "ca6f475d3447ab2b9a29062ab0e3b38dcae8d02e341f363f6bc4030b55edfc8b",
+    "2026-12-06/fable-5-2/headline.json": "0a9cb83d87357469437b04849367aff55dac45221ced3875e3fbd48f604ffd13",
+    "2026-12-06/fable-5-2/2026-12-06.x-collection.json": "ebc40bf765d2054e4b7d86861544d71edec2ef432d9f6c6d7cad6e14e6615d1d",
+    "2026-12-06/fable-5-2/2026-12-06.web-search.json": "c55c0b2f43b0e20dec451a3e447489faa27042ffafcdf87a9c54672207dd7dcc",
+    "2026-12-06/gemini-4-argon/2026-12-06.edition.md": "02c56761900d533b3c1ecae8ec55456071206d58d2ce6713aea74cb332bcfa61",
+    "2026-12-06/gemini-4-argon/2026-12-06.html": "1ef228222c2477ac34fdd0a0ae6cda0f15f4e7091d15db8bce1bb8d22e24bb77",
+    "2026-12-06/gemini-4-argon/run.json": "7895f18814d6ea4d7c9f42aa493d649052567b242267a349e24be92ebc7e9c66",
+    "2026-12-06/gemini-4-argon/headline.json": "005bdf7dffe45d0ec501250110e0a4f118f30783ffb60edda55232d97c3db53a",
+    "2026-12-06/gemini-4-argon/2026-12-06.x-collection.json": "ebc40bf765d2054e4b7d86861544d71edec2ef432d9f6c6d7cad6e14e6615d1d",
+    "2026-12-06/gemini-4-argon/2026-12-06.web-search.json": "c55c0b2f43b0e20dec451a3e447489faa27042ffafcdf87a9c54672207dd7dcc",
+    "2026-12-06/gemini-4-carbon/2026-12-06.edition.md": "c46d5a65301d13f148a108fcb1b761f721f7d386b0df3cb03e6abbf1f766fab1",
+    "2026-12-06/gemini-4-carbon/2026-12-06.html": "79686bf64254599ee00c413003906bdcc6472e5400b4e75af8b555fed8f26bb0",
+    "2026-12-06/gemini-4-carbon/run.json": "662caee43c9d85195471b26417cf2181698a1ac5c9a277c007537cb1df8b7775",
+    "2026-12-06/gemini-4-carbon/headline.json": "46dfcab001a855b758a25404081e4f73fcad003dcd7d90aae7fa1cfe91674f8e",
+    "2026-12-06/gemini-4-carbon/2026-12-06.x-collection.json": "8f9398c4a570a3649cf6899e98caceaeffdb4c16eef8f8b6ef809108b52119ba",
+    "2026-12-06/gemini-4-carbon/2026-12-06.web-search.json": "c55c0b2f43b0e20dec451a3e447489faa27042ffafcdf87a9c54672207dd7dcc",
+    "2026-12-06/gemini-4-hydrogen/2026-12-06.edition.md": "abaecc1c1a0847b5280bb50962e0c2ed9f4b7f64e1c2b5db3b619665f5b6aafe",
+    "2026-12-06/gemini-4-hydrogen/2026-12-06.html": "6fabae28fac49c9979d3b12f6d51755e5b30195f5fc368527c3a3a82c41e5c53",
+    "2026-12-06/gemini-4-hydrogen/run.json": "58bc63834cc9f6db1cc30267b950ef2eb9fc6bab01657b3894db90f35d1e88e4",
+    "2026-12-06/gemini-4-hydrogen/headline.json": "052f365460e3b6f49f47bfd73cc7a501dccef2cb81d05cd96823d9690fe80b1c",
+    "2026-12-06/gemini-4-hydrogen/2026-12-06.x-collection.json": "ebc40bf765d2054e4b7d86861544d71edec2ef432d9f6c6d7cad6e14e6615d1d",
+    "2026-12-06/gemini-4-hydrogen/2026-12-06.web-search.json": "c55c0b2f43b0e20dec451a3e447489faa27042ffafcdf87a9c54672207dd7dcc",
+    "2026-12-06/gemini-4-neon/2026-12-06.edition.md": "212c790a4dfb5b79f1f338f8df7a94bc888beca1630a9d5dd583333e50192d6c",
+    "2026-12-06/gemini-4-neon/2026-12-06.html": "0a2423967146fe50452de31fc721d34654114b8b2bdf2f8a913e27ce8579f12f",
+    "2026-12-06/gemini-4-neon/run.json": "a96352fd75f9a36c8223fae010953be7cb43ff8e6ba342109b116598cc0b634a",
+    "2026-12-06/gemini-4-neon/headline.json": "e0ce23655c3d0fc349dcc008da811f22718a4f91ea854d5bd6b515968afccd9c",
+    "2026-12-06/gemini-4-neon/2026-12-06.x-collection.json": "ebc40bf765d2054e4b7d86861544d71edec2ef432d9f6c6d7cad6e14e6615d1d",
+    "2026-12-06/gemini-4-neon/2026-12-06.web-search.json": "c55c0b2f43b0e20dec451a3e447489faa27042ffafcdf87a9c54672207dd7dcc",
+    "2026-12-06/glm-5-3/2026-12-06.edition.md": "4cbfb7e1574e3fcf5f19da1d70e430ed767632515724621159fedefa0e9faaff",
+    "2026-12-06/glm-5-3/2026-12-06.html": "d28978ead509b571d2d15dcf1b49e552a01632c360319396b45438733966b638",
+    "2026-12-06/glm-5-3/run.json": "ed6d83bbd2578a5cb57053fcda3de558e5124c742c92dc67377071c162c8b270",
+    "2026-12-06/glm-5-3/headline.json": "b1269d0903b17b15cbee49f24c0c868f8d9f940e7598c63173fba83408bc6821",
+    "2026-12-06/glm-5-3/2026-12-06.x-collection.json": "ebc40bf765d2054e4b7d86861544d71edec2ef432d9f6c6d7cad6e14e6615d1d",
+    "2026-12-06/glm-5-3/2026-12-06.web-search.json": "c55c0b2f43b0e20dec451a3e447489faa27042ffafcdf87a9c54672207dd7dcc",
+    "2026-12-06/glm-5-4/2026-12-06.edition.md": "7fccb156b81407e23918ac7aa479df2378c3e5d3b5d02464d935b11b021ca8af",
+    "2026-12-06/glm-5-4/2026-12-06.html": "4eee7e687850d7d2dc658cfaf889c9273e2d07e9b58289a28c4134b364f0448e",
+    "2026-12-06/glm-5-4/run.json": "ed4872c485ff620b4811ee1403c7dfbc4daaf4548a5e82cfa285ddb228ff93bc",
+    "2026-12-06/glm-5-4/headline.json": "c8213953f0a420d6232f52528fc236f745abda69284e12044e97f4b9e0d24628",
+    "2026-12-06/glm-5-4/2026-12-06.x-collection.json": "ebc40bf765d2054e4b7d86861544d71edec2ef432d9f6c6d7cad6e14e6615d1d",
+    "2026-12-06/glm-5-4/2026-12-06.web-search.json": "c55c0b2f43b0e20dec451a3e447489faa27042ffafcdf87a9c54672207dd7dcc",
+    "2026-12-06/gpt-6-1-sol/2026-12-06.edition.md": "3599858af7f689890e4de65c5794f45e72ff33d35483a5554271a7a777a10cf7",
+    "2026-12-06/gpt-6-1-sol/2026-12-06.html": "79a8bc9511fe36b2689274c556a2897f6ca60be1b254b652b848cfab9b6983b9",
+    "2026-12-06/gpt-6-1-sol/run.json": "cdedbadb8736ec96f98b23e2007218366d7ca45ecdea0465a31b1e2032c9643d",
+    "2026-12-06/gpt-6-1-sol/headline.json": "3a1864056c4c42ca16eefe8d2fc7cb9e0d040ab7b90d7e461f5f74ae30710764",
+    "2026-12-06/gpt-6-1-sol/2026-12-06.x-collection.json": "ebc40bf765d2054e4b7d86861544d71edec2ef432d9f6c6d7cad6e14e6615d1d",
+    "2026-12-06/gpt-6-1-sol/2026-12-06.web-search.json": "c55c0b2f43b0e20dec451a3e447489faa27042ffafcdf87a9c54672207dd7dcc",
+    "2026-12-06/gpt-6-1-terra/2026-12-06.edition.md": "c336a03bb394e5dc63a395b5f30908216690e7a0454413c666c0b902364ff5e5",
+    "2026-12-06/gpt-6-1-terra/2026-12-06.html": "a58e7210c6585957a42ca4ba0c4f44229278c1a79b5afb24f396f56f21f983e1",
+    "2026-12-06/gpt-6-1-terra/run.json": "2c7bea7896d6afed267e82d1d4cbe42e224ab3c03c4c99e91ce3fd303522676f",
+    "2026-12-06/gpt-6-1-terra/headline.json": "6bf5f3133c2116666e4415ccb024e995caedd9d0a4159098966c998510d1bfb6",
+    "2026-12-06/gpt-6-1-terra/2026-12-06.x-collection.json": "ebc40bf765d2054e4b7d86861544d71edec2ef432d9f6c6d7cad6e14e6615d1d",
+    "2026-12-06/gpt-6-1-terra/2026-12-06.web-search.json": "c55c0b2f43b0e20dec451a3e447489faa27042ffafcdf87a9c54672207dd7dcc",
+    "2026-12-06/gpt-6-2-astra/2026-12-06.edition.md": "806c450e0bba6595f77221e7313588314f3c085377ca58015036c13201c2cb05",
+    "2026-12-06/gpt-6-2-astra/2026-12-06.html": "e3253b6d7d8309f9df780e1815b690a87b47213dfb038c45b8ce2ac3d18fc2e1",
+    "2026-12-06/gpt-6-2-astra/run.json": "b6a96828321541d521585dadfc7cd01d4ab0376d3220d5332f1bcd0391c8024e",
+    "2026-12-06/gpt-6-2-astra/headline.json": "b2d98b4bc45bbafe6d37aaa12b0f485528ad3e7c23301460bf90b224582524bd",
+    "2026-12-06/gpt-6-2-astra/2026-12-06.x-collection.json": "ebc40bf765d2054e4b7d86861544d71edec2ef432d9f6c6d7cad6e14e6615d1d",
+    "2026-12-06/gpt-6-2-astra/2026-12-06.web-search.json": "c55c0b2f43b0e20dec451a3e447489faa27042ffafcdf87a9c54672207dd7dcc",
+    "2026-12-06/gpt-6-2-sol/2026-12-06.edition.md": "68aa147dc003ec4f39b5da3a03083fedea6f5e48359a407453b54601c400afa8",
+    "2026-12-06/gpt-6-2-sol/2026-12-06.html": "acc948f293dff1c3f6dad9f1843d0d5ea0c416e6bd3946897a88eb56ed0f17fb",
+    "2026-12-06/gpt-6-2-sol/run.json": "afa6c04fdb3474a9c4dc06c9476ddcab40796a9a64551b6850f2d4edbfeae0c3",
+    "2026-12-06/gpt-6-2-sol/headline.json": "4afb428197846a65f2ee86f0ffacc63af9c36f1d3f911047b93a3ec700872513",
+    "2026-12-06/gpt-6-2-sol/2026-12-06.x-collection.json": "ebc40bf765d2054e4b7d86861544d71edec2ef432d9f6c6d7cad6e14e6615d1d",
+    "2026-12-06/gpt-6-2-sol/2026-12-06.web-search.json": "c55c0b2f43b0e20dec451a3e447489faa27042ffafcdf87a9c54672207dd7dcc",
+    "2026-12-06/gpt-6-astra/2026-12-06.edition.md": "fdccfd331ad2d8651495061e62a359d8e3742691a99a1b0558e54b0151f24a55",
+    "2026-12-06/gpt-6-astra/2026-12-06.html": "c76f98cf3fe45f6f133a7b5b7fbec4a1621bbb0a57422b2a676f28a0a410fd83",
+    "2026-12-06/gpt-6-astra/run.json": "ffc9fcfc141636422f82164f248ff4234af5b448e8e51d94fa954d52aef1e0e4",
+    "2026-12-06/gpt-6-astra/headline.json": "6f0aaa7c2c2ecc15afdfbbdf79122cbdfb6d2543de71b3655a278bcdbcb210fb",
+    "2026-12-06/gpt-6-astra/2026-12-06.x-collection.json": "ebc40bf765d2054e4b7d86861544d71edec2ef432d9f6c6d7cad6e14e6615d1d",
+    "2026-12-06/gpt-6-astra/2026-12-06.web-search.json": "c55c0b2f43b0e20dec451a3e447489faa27042ffafcdf87a9c54672207dd7dcc",
+    "2026-12-06/gpt-6-luna/2026-12-06.edition.md": "0b7bebc6e90ab723a4a60fc2a0c70f7f82ba8d297411432206da10298a2c4ff2",
+    "2026-12-06/gpt-6-luna/2026-12-06.html": "47685154759e3d7a236dfadc8eac941bb349bf87d69b280809d5ae3e02ce335c",
+    "2026-12-06/gpt-6-luna/run.json": "6c9530787d13bfa99744d93fc6fc5384b776c49ce92c1663b9ce5657e538a77e",
+    "2026-12-06/gpt-6-luna/headline.json": "c40a5a925da8d989cb8ea0065414dfd48329d5273598f5babf5373cd936656ee",
+    "2026-12-06/gpt-6-luna/2026-12-06.x-collection.json": "ebc40bf765d2054e4b7d86861544d71edec2ef432d9f6c6d7cad6e14e6615d1d",
+    "2026-12-06/gpt-6-luna/2026-12-06.web-search.json": "c55c0b2f43b0e20dec451a3e447489faa27042ffafcdf87a9c54672207dd7dcc",
+    "2026-12-06/grok-4-7/2026-12-06.edition.md": "8b138fc010b578b8e5f4e9022c19c8dd1f7ff92f8411cf165c778e49c3288876",
+    "2026-12-06/grok-4-7/2026-12-06.html": "6121a97841e5aefed304ec251baaf59165aa7f445278b41d32c404ddd6667b52",
+    "2026-12-06/grok-4-7/run.json": "76405344574ee502ae8f1ffcd56ffc4e8542739e9bb7f6be118eb6265d73deee",
+    "2026-12-06/grok-4-7/headline.json": "b859a8a537570f4a4a25975e474950921171676c43cce5d43df0ffd250df8199",
+    "2026-12-06/grok-4-7/2026-12-06.x-collection.json": "ebc40bf765d2054e4b7d86861544d71edec2ef432d9f6c6d7cad6e14e6615d1d",
+    "2026-12-06/grok-4-7/2026-12-06.web-search.json": "c55c0b2f43b0e20dec451a3e447489faa27042ffafcdf87a9c54672207dd7dcc",
+    "2026-12-06/haiku-5-5/2026-12-06.edition.md": "045a3c83cb2a7449dd1c7fc392aab3bb42bbec2c916aac181219f1d1b34a05d5",
+    "2026-12-06/haiku-5-5/2026-12-06.html": "158e1b0d2afbd6ebe3ba030c67bb09b24594be030f3cafb64b1eec79ee2b7cd4",
+    "2026-12-06/haiku-5-5/run.json": "f64e21729a6111aeca129676ce445c050ad18dac60aa6e398be531f6b6b5bdf5",
+    "2026-12-06/haiku-5-5/headline.json": "6e9f28cdbdc46d0e8cf8f11d72faf23c277364e844d37420251ad9444daf8201",
+    "2026-12-06/haiku-5-5/2026-12-06.x-collection.json": "ebc40bf765d2054e4b7d86861544d71edec2ef432d9f6c6d7cad6e14e6615d1d",
+    "2026-12-06/haiku-5-5/2026-12-06.web-search.json": "c55c0b2f43b0e20dec451a3e447489faa27042ffafcdf87a9c54672207dd7dcc",
+    "2026-12-06/kimi-k3-1-pro/2026-12-06.edition.md": "0dc9ac2338139fb19af706e65b1250f4271c3baae291aecd44ab96d65f902d3a",
+    "2026-12-06/kimi-k3-1-pro/2026-12-06.html": "5ec0fde022d0ac58fae5e9314ad310b9de6ee144be174ad061899f5b83ae039a",
+    "2026-12-06/kimi-k3-1-pro/run.json": "4c481c4b3d993996a0d66fb36892a2407ecd7277374377d942adcfafa98cb13f",
+    "2026-12-06/kimi-k3-1-pro/headline.json": "e6683e2f30222dcf95db727d4c9cf70237b9370363ef861424edd1970d55903f",
+    "2026-12-06/kimi-k3-1-pro/2026-12-06.x-collection.json": "ebc40bf765d2054e4b7d86861544d71edec2ef432d9f6c6d7cad6e14e6615d1d",
+    "2026-12-06/kimi-k3-1-pro/2026-12-06.web-search.json": "c55c0b2f43b0e20dec451a3e447489faa27042ffafcdf87a9c54672207dd7dcc",
+    "2026-12-06/minimax-m3-1-flash/2026-12-06.edition.md": "2f692a870480b65deeb4c0a893642f6019d70a2e03f5a367939fec3715e405ea",
+    "2026-12-06/minimax-m3-1-flash/2026-12-06.html": "661bac9bf59ef58bb91cc7448af513d38074e79d7e14f5dc763c673518814318",
+    "2026-12-06/minimax-m3-1-flash/run.json": "115de7e3e30b2c6d49b9591ce5965ec836335f45dad55ebb5989cb3fb34d6c10",
+    "2026-12-06/minimax-m3-1-flash/headline.json": "cd6738722a91301424afe8326822f18f6fa093e8f39528b7b829f27dc0515b04",
+    "2026-12-06/minimax-m3-1-flash/2026-12-06.x-collection.json": "ebc40bf765d2054e4b7d86861544d71edec2ef432d9f6c6d7cad6e14e6615d1d",
+    "2026-12-06/minimax-m3-1-flash/2026-12-06.web-search.json": "c55c0b2f43b0e20dec451a3e447489faa27042ffafcdf87a9c54672207dd7dcc",
+    "2026-12-06/minimax-m4/2026-12-06.edition.md": "ae4b6a081908c708535e9760bbda824626f32a0616ea0a504fc18f01c3ac6078",
+    "2026-12-06/minimax-m4/2026-12-06.html": "09e21451760e95a57ceb651c6249f7b8e05cb3d33215c38b7c5b16c450794228",
+    "2026-12-06/minimax-m4/run.json": "f59e64c52561f09ec07c2bec25e2f8666ae289accbd80275ccb4f31432c7e9a3",
+    "2026-12-06/minimax-m4/headline.json": "48e579985bd00fb7d49165d2c09a2780e92bdce76cff4e4d098c0f8677591d15",
+    "2026-12-06/minimax-m4/2026-12-06.x-collection.json": "ebc40bf765d2054e4b7d86861544d71edec2ef432d9f6c6d7cad6e14e6615d1d",
+    "2026-12-06/minimax-m4/2026-12-06.web-search.json": "c55c0b2f43b0e20dec451a3e447489faa27042ffafcdf87a9c54672207dd7dcc",
+    "2026-12-06/opus-5-5/2026-12-06.edition.md": "11d5680233fbbb3123a4374aef32bc2046b0c762b44a18448fbf0cbc58f516dc",
+    "2026-12-06/opus-5-5/2026-12-06.html": "8b5d877ad24e6707a0b7ee467809b12051676c6a6f324f289afbdd26ba6769ee",
+    "2026-12-06/opus-5-5/run.json": "aecee22a8093bcf3af2b10c95d804744dc3c0a7348bfffe40df7745c6cb87ab1",
+    "2026-12-06/opus-5-5/headline.json": "6461b133be70fc38c7591b23593c068f3588ac872fea3584a29bb02231f8cccb",
+    "2026-12-06/opus-5-5/2026-12-06.x-collection.json": "085870fedbfe01f7968b8ef3b4cfa399f103c58474cdbb8180bfdd6c136056b9",
+    "2026-12-06/opus-5-5/2026-12-06.web-search.json": "c55c0b2f43b0e20dec451a3e447489faa27042ffafcdf87a9c54672207dd7dcc",
+    "2026-12-06/qwen-3-8-max-0902/2026-12-06.edition.md": "5670aca6c35cfa278ab2258122f0493b2c042bd6dcd54d2e2c895c37e4285b60",
+    "2026-12-06/qwen-3-8-max-0902/2026-12-06.html": "26d0e5cd517057305cbdf12ae89254c9e0af131f77dfb5882243150b949139ee",
+    "2026-12-06/qwen-3-8-max-0902/run.json": "bfadc66cef44f641036ebb14bc4bf38a5f9b830c503e0bbe38d2b889f24e5a66",
+    "2026-12-06/qwen-3-8-max-0902/headline.json": "d141d5f269bfb90ae068c28ddcbd563bda60f4fb2ebabf4b95d8618f934957b1",
+    "2026-12-06/qwen-3-8-max-0902/2026-12-06.x-collection.json": "ebc40bf765d2054e4b7d86861544d71edec2ef432d9f6c6d7cad6e14e6615d1d",
+    "2026-12-06/qwen-3-8-max-0902/2026-12-06.web-search.json": "c55c0b2f43b0e20dec451a3e447489faa27042ffafcdf87a9c54672207dd7dcc",
+    "2026-12-06/qwen-4-max/2026-12-06.edition.md": "1f9febe6189a0295e557c1801d49fb3dba53d737153c612f714564fc1beb4fae",
+    "2026-12-06/qwen-4-max/2026-12-06.html": "3b9e29e8e0a28c8077ad4753e5bc50e4a1e192a1b12cda24101da736d8517b49",
+    "2026-12-06/qwen-4-max/run.json": "adf149c3405835a1b757300f770948b2e2d7168651fc11c8685f1fd0b294b879",
+    "2026-12-06/qwen-4-max/headline.json": "d0443fd92494a7124020abddef21287d22c57abb2512729da7e5ee2897745d05",
+    "2026-12-06/qwen-4-max/2026-12-06.x-collection.json": "ebc40bf765d2054e4b7d86861544d71edec2ef432d9f6c6d7cad6e14e6615d1d",
+    "2026-12-06/qwen-4-max/2026-12-06.web-search.json": "c55c0b2f43b0e20dec451a3e447489faa27042ffafcdf87a9c54672207dd7dcc",
+    "2026-12-06/sonnet-5-5/2026-12-06.edition.md": "cb4b4282d83a59b15562c36558b3cb940e8883df85d64b09c20376a9088858a3",
+    "2026-12-06/sonnet-5-5/2026-12-06.html": "9093425281cdb42dc8da553eea9180422d54ae91b50b41a8f0bf9ac672910af1",
+    "2026-12-06/sonnet-5-5/run.json": "1fcd35570654df3f4e625335413600faed52b32ff250a9b79699c3420cfea9c8",
+    "2026-12-06/sonnet-5-5/headline.json": "40451865880d196feb50968d8c6c3fdb3bfdbcff4563a2aa2cc62060e51fdaf0",
+    "2026-12-06/sonnet-5-5/2026-12-06.x-collection.json": "22a9ac4b64203adbdd273bdbc325adac8afab42c84dfa7ec9706080f72be8b3a",
+    "2026-12-06/sonnet-5-5/2026-12-06.web-search.json": "c55c0b2f43b0e20dec451a3e447489faa27042ffafcdf87a9c54672207dd7dcc"
+  },
+  "event_url_bindings": {
+    "deepseek-v4-1-flash-1017": {
+      "baseten_g": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
+      "mi6_warning": "https://www.latimes.com/world-nation/story/2026-12-05/british-spy-chief-warns-of-ais-catastrophic-risks-cyber-disruption-ahead",
+      "ibm_agent_eval": "https://research.ibm.com/publications/general-agent-evaluation",
+      "mai_transcribe": "https://microsoft.ai/news/mai-transcribe-2-5/",
+      "scale_layoffs": "https://www.businessinsider.com/scale-ai-layoffs-frontier-data-jobs-reshapes-training-business-2026-12"
+    },
+    "deepseek-v4-pro": {
+      "crypto_weakness": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "nvidia_10q": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "openai_revenue": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
+      "mi6_warning": "https://www.latimes.com/world-nation/story/2026-12-05/british-spy-chief-warns-of-ais-catastrophic-risks-cyber-disruption-ahead",
+      "a16z_dc": "https://x.com/a16z/status/2129303802297872877"
+    },
+    "ergo-1-0": {
+      "crypto_weakness": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+      "baseten_g": "https://www.baseten.co/blog/announcing-our-series-g/",
+      "mai_transcribe": "https://microsoft.ai/news/mai-transcribe-2-5/",
+      "mistral_clipstral": "https://mistral.ai/news/mistral-multimodal-embed/",
+      "mi6_warning": "https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026"
+    },
+    "fable-5-1": {
+      "crypto_weakness": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "mi6_warning": "https://www.latimes.com/world-nation/story/2026-12-05/british-spy-chief-warns-of-ais-catastrophic-risks-cyber-disruption-ahead",
+      "arena_agents": "https://x.com/arena/status/2129271233082757576",
+      "scale_layoffs": "https://www.businessinsider.com/scale-ai-layoffs-frontier-data-jobs-reshapes-training-business-2026-12",
+      "baseten_g": "https://www.baseten.co/blog/announcing-our-series-g/"
+    },
+    "fable-5-2": {
+      "crypto_weakness": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "deepseek_limits": "https://techstrong.ai/articles/deepseek-signals-shift-from-open-source-ai-over-safety-cyberattack-fears/",
+      "mi6_warning": "https://www.latimes.com/world-nation/story/2026-12-05/british-spy-chief-warns-of-ais-catastrophic-risks-cyber-disruption-ahead",
+      "suleyman_warns": "https://timesofindia.indiatimes.com/technology/tech-news/microsoft-ai-ceo-mustafa-suleyman-warns-of-this-specific-type-of-ai-agent-points-to-his-3-years-old-prediction-another-concern-i-have-had-for-a-while-is/articleshow/136496079.cms",
+      "scale_layoffs": "https://www.businessinsider.com/scale-ai-layoffs-frontier-data-jobs-reshapes-training-business-2026-12"
+    },
+    "gemini-4-argon": {
+      "crypto_weakness": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "mai_transcribe": "https://microsoft.ai/news/mai-transcribe-2-5/",
+      "ibm_agent_eval": "https://research.ibm.com/publications/general-agent-evaluation",
+      "claude_override": "https://arxiv.org/abs/2612.03914",
+      "scale_layoffs": "https://lapaasvoice.com/meta-backed-scale-ai-restructures-frontier-data-team-amid-business-shift"
+    },
+    "gemini-4-carbon": {
+      "crypto_weakness": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "mai_transcribe": "https://microsoft.ai/news/mai-transcribe-2-5/",
+      "baseten_g": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
+      "mi6_warning": "https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026",
+      "scale_layoffs": "https://www.businessinsider.com/scale-ai-layoffs-frontier-data-jobs-reshapes-training-business-2026-12"
+    },
+    "gemini-4-hydrogen": {
+      "crypto_weakness": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "baseten_g": "https://www.baseten.co/blog/announcing-our-series-g/",
+      "mai_transcribe": "https://microsoft.ai/news/mai-transcribe-2-5/",
+      "scale_layoffs": "https://www.businessinsider.com/scale-ai-layoffs-frontier-data-jobs-reshapes-training-business-2026-12",
+      "mi6_warning": "https://www.the-independent.com/news/world/europe/mi6-russia-warning-ai-cyber-attacks-blaise-metreweli-b3097480.html"
+    },
+    "gemini-4-neon": {
+      "crypto_weakness": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+      "baseten_g": "https://www.baseten.co/blog/announcing-our-series-g/",
+      "mai_transcribe": "https://microsoft.ai/news/mai-transcribe-2-5/",
+      "mi6_warning": "https://www.latimes.com/world-nation/story/2026-12-05/british-spy-chief-warns-of-ais-catastrophic-risks-cyber-disruption-ahead",
+      "ibm_agent_eval": "https://research.ibm.com/publications/general-agent-evaluation"
+    },
+    "glm-5-3": {
+      "crypto_weakness": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "openai_dots": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+      "baseten_g": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
+      "annapurna_trainium": "https://newsletter.semianalysis.com/p/the-everything-store-now-sells-annapurna",
+      "mi6_warning": "https://www.latimes.com/world-nation/story/2026-12-05/british-spy-chief-warns-of-ais-catastrophic-risks-cyber-disruption-ahead"
+    },
+    "glm-5-4": {
+      "crypto_weakness": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "mi6_warning": "https://www.latimes.com/world-nation/story/2026-12-05/british-spy-chief-warns-of-ais-catastrophic-risks-cyber-disruption-ahead",
+      "openai_dot_math": "https://mlq.ai/news/openai-dot-autonomously-beats-math-table-bound-without-prompt/",
+      "tallinn_moratorium": "https://www.bbc.com/news/articles/c6wy48yv4xw7o",
+      "meta_muse": "https://jamonline.ph/tech-news/meta-muse-charm-price-specs-features/"
+    },
+    "gpt-6-1-sol": {
+      "mai_transcribe": "https://microsoft.ai/news/mai-transcribe-2-5/",
+      "crypto_weakness": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "ibm_agent_eval": "https://research.ibm.com/publications/general-agent-evaluation",
+      "nvidia_nim": "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/",
+      "semianalysis_deepseek": "https://x.com/SemiAnalysis_/status/2129411529778798984"
+    },
+    "gpt-6-1-terra": {
+      "ibm_agent_eval": "https://research.ibm.com/publications/general-agent-evaluation",
+      "sglang": "https://maccus.fr/en/sglang-1-0-release/",
+      "iphone18_bench": "https://www.neoteo.com/en/what-the-iphone-18-pro-local-ai-benchmark-measured",
+      "mi6_warning": "https://www.latimes.com/world-nation/story/2026-12-05/british-spy-chief-warns-of-ais-catastrophic-risks-cyber-disruption-ahead",
+      "tallinn_moratorium": "https://www.bbc.com/news/articles/c6wy48yv4xw7o"
+    },
+    "gpt-6-2-astra": {
+      "crypto_weakness": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "minimax_h3": "https://x.com/vllm_project/status/2129507826116825298",
+      "scale_layoffs": "https://lapaasvoice.com/meta-backed-scale-ai-restructures-frontier-data-team-amid-business-shift",
+      "semianalysis_deepseek": "https://x.com/SemiAnalysis_/status/2129411529778798984",
+      "nvidia_nim": "https://x.com/NVIDIAAI/status/2129009645079695859"
+    },
+    "gpt-6-2-sol": {
+      "crypto_weakness": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+      "ibm_agent_eval": "https://research.ibm.com/publications/general-agent-evaluation",
+      "baseten_g": "https://www.baseten.co/blog/announcing-our-series-g/",
+      "arena_agents": "https://x.com/arena/status/2129271233082757576",
+      "mai_transcribe": "https://microsoft.ai/news/mai-transcribe-2-5/"
+    },
+    "gpt-6-astra": {
+      "crypto_weakness": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+      "minimax_h3": "https://x.com/vllm_project/status/2129507826116825298",
+      "nvidia_nim": "https://x.com/NVIDIAAI/status/2129009645079695859",
+      "semianalysis_deepseek": "https://x.com/SemiAnalysis_/status/2129411529778798984",
+      "tallinn_moratorium": "https://www.bbc.com/news/articles/c6wy48yv4xw7o"
+    },
+    "gpt-6-luna": {
+      "crashtral": "https://mistral.ai/news/mistral-crash-dynamics/",
+      "crypto_weakness": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+      "openai_dots": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+      "langgraph_study": "https://arxiv.org/abs/2612.05071",
+      "mi6_warning": "https://www.itv.com/news/2026-12-05/mi6-chief-calls-for-safeguards-to-stop-ai-slipping-out-of-human-control"
+    },
+    "grok-4-7": {
+      "crypto_weakness": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "baseten_g": "https://www.baseten.co/blog/announcing-our-series-g/",
+      "mi6_warning": "https://www.latimes.com/world-nation/story/2026-12-05/british-spy-chief-warns-of-ais-catastrophic-risks-cyber-disruption-ahead",
+      "mai_transcribe": "https://microsoft.ai/news/mai-transcribe-2-5/",
+      "arena_agents": "https://x.com/arena/status/2129271233082757576"
+    },
+    "haiku-5-5": {
+      "crypto_weakness": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "baseten_g": "https://www.baseten.co/blog/announcing-our-series-g/",
+      "mi6_warning": "https://www.latimes.com/world-nation/story/2026-12-05/british-spy-chief-warns-of-ais-catastrophic-risks-cyber-disruption-ahead",
+      "cellgemma": "https://deepmind.google/models/gemma/cellgemma/",
+      "arena_agents": "https://x.com/arena/status/2129271233082757576"
+    },
+    "kimi-k3-1-pro": {
+      "crypto_weakness": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+      "mai_transcribe": "https://microsoft.ai/news/mai-transcribe-2-5/",
+      "baseten_g": "https://www.baseten.co/blog/announcing-our-series-g/",
+      "ibm_agent_eval": "https://research.ibm.com/publications/general-agent-evaluation",
+      "mi6_warning": "https://www.itv.com/news/2026-12-05/mi6-chief-calls-for-safeguards-to-stop-ai-slipping-out-of-human-control"
+    },
+    "minimax-m3-1-flash": {
+      "crypto_weakness": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+      "tsmc_arizona": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html",
+      "arena_agents": "https://x.com/arena/status/2129271233082757576",
+      "ibm_agent_eval": "https://research.ibm.com/publications/general-agent-evaluation",
+      "mi6_warning": "https://www.the-independent.com/news/world/europe/mi6-ai-warning-russia-cyber-attacks-b3097272.html"
+    },
+    "minimax-m4": {
+      "crypto_weakness": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "arena_agents": "https://x.com/arena/status/2129271233082757576",
+      "deepseek_limits": "https://www.bankinfosecurity.com/deepseek-weighs-limits-on-open-weight-ai-releases-a-33617",
+      "huang_hearings": "https://www.cnbc.com/2026/12/05/jensen-huang-dc-hearings-china-open-weight-ai-models.html",
+      "scale_layoffs": "https://www.businessinsider.com/scale-ai-layoffs-frontier-data-jobs-reshapes-training-business-2026-12"
+    },
+    "opus-5-5": {
+      "crypto_weakness": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+      "poincare": "https://www.nature.com/articles/d41586-026-03994-0",
+      "deepmind_papers": "https://i10x.ai/news/deepmind-formal-papers-lean-4-gemini-4-27939-papers-refuted-results",
+      "mi6_warning": "https://www.cbsnews.com/news/uk-spy-mi6-chief-blaise-metreweli-ai-risks/",
+      "scale_layoffs": "https://www.businessinsider.com/scale-ai-layoffs-frontier-data-jobs-reshapes-training-business-2026-12"
+    },
+    "qwen-3-8-max-0902": {
+      "crypto_weakness": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+      "baseten_g": "https://www.baseten.co/blog/announcing-our-series-g/",
+      "mai_transcribe": "https://microsoft.ai/news/mai-transcribe-2-5/",
+      "tallinn_moratorium": "https://www.bbc.com/news/articles/c6wy48yv4xw7o",
+      "zhipu_cloud": "https://www.yahoo.com/news/us/articles/blacklisted-chinese-ai-firm-trained-012146239.html"
+    },
+    "qwen-4-max": {
+      "crypto_weakness": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "mai_transcribe": "https://microsoft.ai/news/mai-transcribe-2-5/",
+      "baseten_g": "https://www.baseten.co/blog/announcing-our-series-g/",
+      "tallinn_moratorium": "https://www.bbc.com/news/articles/c6wy48yv4xw7o",
+      "ibm_agent_eval": "https://research.ibm.com/publications/general-agent-evaluation"
+    },
+    "sonnet-5-5": {
+      "crypto_weakness": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "gemini_distillation": "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/",
+      "deepseek_limits": "https://insertfuture.com/en/article/deepseek-limits-open-source-releases-safety",
+      "baseten_g": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
+      "mi6_warning": "https://www.latimes.com/world-nation/story/2026-12-05/british-spy-chief-warns-of-ais-catastrophic-risks-cyber-disruption-ahead"
+    }
+  },
+  "ambiguous_matches": [
+    {
+      "model": "all 26",
+      "story": "crypto_weakness",
+      "reason": "The Anthropic news post and the OpenAI index post are the two issuing parties' own announcements of one joint statement; grouped as a single event, disclosed judgment call."
+    },
+    {
+      "model": "deepseek-v4-pro",
+      "story": "nvidia_10q",
+      "reason": "Prior-day Nvidia 10-Q delay filing (TechCrunch Dec 4 URL), reselected today; kept as its own event, distinct from today's announcements."
+    },
+    {
+      "model": "deepseek-v4-pro",
+      "story": "openai_revenue",
+      "reason": "Prior-day OpenAI Q4 revenue miss report (CNBC Dec 4 URL), reselected today; kept distinct."
+    },
+    {
+      "model": "gpt-6-luna",
+      "story": "crashtral",
+      "reason": "Mistral Crashtral release URL selected today; prior-day announcement, kept distinct from today's Mistral Clipstral embedding release."
+    },
+    {
+      "model": "ergo-1-0",
+      "story": "mistral_clipstral",
+      "reason": "Mistral multimodal embedding release; distinct from Crashtral."
+    },
+    {
+      "model": "gemini-4-argon",
+      "story": "claude_override",
+      "reason": "arXiv 2612.03914 preprint on Claude instruction override; single selection."
+    },
+    {
+      "model": "gemini-4-argon",
+      "story": "scale_layoffs",
+      "reason": "lapaasvoice coverage of the same Scale AI frontier-data restructuring as Business Insider; one event."
+    },
+    {
+      "model": "gpt-6-2-astra",
+      "story": "scale_layoffs",
+      "reason": "lapaasvoice coverage of the same Scale AI restructuring."
+    },
+    {
+      "model": "gpt-6-1-sol",
+      "story": "nvidia_nim",
+      "reason": "developer.nvidia.com NIM tuning blog is the companion announcement to the NVIDIAAI tweet (status 2129009645079695859) about tuned NIM configurations for 37 open models; grouped, disclosed judgment call."
+    },
+    {
+      "model": "gpt-6-2-astra",
+      "story": "nvidia_nim",
+      "reason": "NVIDIAAI tweet (status 2129009645079695859) of the same tuned-NIM announcement."
+    },
+    {
+      "model": "gpt-6-astra",
+      "story": "nvidia_nim",
+      "reason": "Same NVIDIAAI tuned-NIM tweet."
+    },
+    {
+      "model": "gpt-6-2-astra",
+      "story": "semianalysis_deepseek",
+      "reason": "SemiAnalysis tweet (status 2129411529778798984) reporting vLLM DeepSeek V4.1 Flash GB300 NVL72 inference gains; same event as gpt-6-1-sol's selection."
+    },
+    {
+      "model": "gpt-6-1-sol",
+      "story": "semianalysis_deepseek",
+      "reason": "Same SemiAnalysis DeepSeek GB300 tweet."
+    },
+    {
+      "model": "gpt-6-astra",
+      "story": "semianalysis_deepseek",
+      "reason": "Same SemiAnalysis DeepSeek GB300 tweet."
+    },
+    {
+      "model": "gemini-4-carbon",
+      "story": "baseten_g",
+      "reason": "TechCrunch URL date-format variant (2026/12/03) of the same Baseten Series G article as baseten.co's own announcement; one event, also selected by glm-5-3, deepseek-v4-1-flash-1017 and sonnet-5-5 via the TechCrunch URL."
+    },
+    {
+      "model": "glm-5-3",
+      "story": "baseten_g",
+      "reason": "TechCrunch coverage of the same Baseten Series G round as baseten.co's own announcement."
+    },
+    {
+      "model": "sonnet-5-5",
+      "story": "baseten_g",
+      "reason": "TechCrunch coverage of the same Baseten Series G round."
+    },
+    {
+      "model": "deepseek-v4-1-flash-1017",
+      "story": "baseten_g",
+      "reason": "TechCrunch coverage of the same Baseten Series G round."
+    },
+    {
+      "model": "ergo-1-0",
+      "story": "mi6_warning",
+      "reason": "The gov.uk speech transcript is the primary source of the same Dec 5 Metreweli SIS speech covered by the LA Times, both Independent articles, ITV and CBS; one speech event, six coverage URLs, disclosed judgment call."
+    },
+    {
+      "model": "minimax-m3-1-flash",
+      "story": "mi6_warning",
+      "reason": "The Independent b3097272 article covers the same Dec 5 SIS speech as the LA Times/gov.uk/ITV/CBS coverage and the Independent b3097480 article."
+    },
+    {
+      "model": "gemini-4-hydrogen",
+      "story": "mi6_warning",
+      "reason": "The Independent b3097480 article covers the same Dec 5 SIS speech."
+    },
+    {
+      "model": "opus-5-5",
+      "story": "mi6_warning",
+      "reason": "CBS coverage of the same Dec 5 SIS speech."
+    },
+    {
+      "model": "gpt-6-luna",
+      "story": "mi6_warning",
+      "reason": "ITV coverage of the same Dec 5 SIS speech."
+    },
+    {
+      "model": "kimi-k3-1-pro",
+      "story": "mi6_warning",
+      "reason": "ITV coverage of the same Dec 5 SIS speech."
+    },
+    {
+      "model": "fable-5-2",
+      "story": "deepseek_limits",
+      "reason": "techstrong.ai coverage of the same DeepSeek open-weight withholding policy signal as bankinfosecurity (minimax-m4) and insertfuture (sonnet-5-5); one policy event across three coverage URLs, disclosed judgment call."
+    },
+    {
+      "model": "minimax-m4",
+      "story": "deepseek_limits",
+      "reason": "bankinfosecurity coverage of the same DeepSeek open-weight policy."
+    },
+    {
+      "model": "sonnet-5-5",
+      "story": "deepseek_limits",
+      "reason": "insertfuture coverage of the same DeepSeek open-weight policy."
+    },
+    {
+      "model": "glm-5-4",
+      "story": "tallinn_moratorium",
+      "reason": "BBC coverage of Jaan Tallinn's moratorium call; same event for gpt-6-1-terra, gpt-6-astra, qwen-3-8-max-0902 and qwen-4-max."
+    },
+    {
+      "model": "glm-5-3",
+      "story": "openai_dots",
+      "reason": "OpenAI Dots expansion post; also selected by gpt-6-luna."
+    },
+    {
+      "model": "gpt-6-luna",
+      "story": "openai_dots",
+      "reason": "Same OpenAI Dots expansion post."
+    },
+    {
+      "model": "opus-5-5",
+      "story": "poincare",
+      "reason": "Nature coverage of the prior-day OpenAI Poincare conjecture claim; kept distinct from today's crypto joint statement."
+    },
+    {
+      "model": "haiku-5-5",
+      "story": "cellgemma",
+      "reason": "DeepMind CellGemma model page; single selection."
+    },
+    {
+      "model": "qwen-3-8-max-0902",
+      "story": "zhipu_cloud",
+      "reason": "Yahoo/CNN report on blacklisted Zhipu training on Nvidia-powered cloud; single selection."
+    }
+  ]
+}
