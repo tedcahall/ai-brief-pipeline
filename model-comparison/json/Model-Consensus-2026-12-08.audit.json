@@ -1,0 +1,1447 @@
+{
+  "date": "2026-12-08",
+  "models": [
+    {
+      "name": "deepseek-v4-1-flash-1017",
+      "slug": "deepseek-v4-1-flash-1017",
+      "status": "complete_local",
+      "score": 71,
+      "rank": 15,
+      "headline_event": "beam2",
+      "story_events": [
+        "beam2",
+        "transcribe2",
+        "ling32",
+        "devin_redteam",
+        "california_bills"
+      ],
+      "tweet_ids": [
+        "2130038467321380880",
+        "2129983905034100982",
+        "2129946885452615697",
+        "2129981625538576856",
+        "2130154584865698083",
+        "2130105136706167114",
+        "2130056958887780487",
+        "2130094471672893810",
+        "2129710976064999872",
+        "2130170589197611136"
+      ],
+      "elapsed_seconds": 164,
+      "elapsed_note": "Worker-reported elapsed counter from run.json (minutes and seconds fields combined).",
+      "run_id": "cron-request.aaa8f2c6-582c-40e6-8f5d-43fc0765de3b",
+      "session": "0a307385-2150-46ab-b580-0972d8f7aeb3",
+      "status_source": "run.json"
+    },
+    {
+      "name": "deepseek-v4-pro",
+      "slug": "deepseek-v4-pro",
+      "status": "complete_local",
+      "score": 85,
+      "rank": 7,
+      "headline_event": "abc_claude",
+      "story_events": [
+        "abc_claude",
+        "beam2",
+        "ling32",
+        "transcribe2",
+        "california_bills"
+      ],
+      "tweet_ids": [
+        "2129946885452615697",
+        "2130038467321380880",
+        "2129983905034100982",
+        "2130094471672893810",
+        "2130154584865698083",
+        "2129981625538576856",
+        "2130005290460541181",
+        "2130105136706167114",
+        "2130197282658422947",
+        "2130062704354492661"
+      ],
+      "elapsed_seconds": 352,
+      "elapsed_note": "Worker-reported elapsed counter from run.json (minutes and seconds fields combined).",
+      "run_id": "cron-request.5960c1ce-659f-4ce3-9e0a-e747c1fe7d77",
+      "session": "53557787-8a9d-49db-ac44-0cb5ed4a55ee",
+      "status_source": "run.json"
+    },
+    {
+      "name": "ergo-1-0",
+      "slug": "ergo-1-0",
+      "status": "complete_local",
+      "score": 76,
+      "rank": 11,
+      "headline_event": "beam2",
+      "story_events": [
+        "beam2",
+        "crashtral",
+        "ling32",
+        "transcribe2",
+        "abc_claude"
+      ],
+      "tweet_ids": [
+        "2130094471672893810",
+        "2130038467321380880",
+        "2129983905034100982",
+        "2129946885452615697",
+        "2130154584865698083",
+        "2130226719311401195",
+        "2130007839133618581",
+        "2130013150762414095",
+        "2129981625538576856",
+        "2130054234397896732"
+      ],
+      "elapsed_seconds": 1202,
+      "elapsed_note": "Worker-reported elapsed counter from run.json (minutes and seconds fields combined).",
+      "run_id": "cron-request.6621003c-a394-4dcc-9744-f19cf1be8963",
+      "session": "8cbfb7ff-2d8e-4bbb-aaa4-41a5c6d0628f",
+      "status_source": "run.json"
+    },
+    {
+      "name": "fable-5-1",
+      "slug": "fable-5-1",
+      "status": "review_required",
+      "score": 90,
+      "rank": 1,
+      "headline_event": "abc_claude",
+      "story_events": [
+        "abc_claude",
+        "ling32",
+        "transcribe2",
+        "california_bills",
+        "beam2"
+      ],
+      "tweet_ids": [
+        "2130094471672893810",
+        "2129946885452615697",
+        "2129983905034100982",
+        "2130038467321380880",
+        "2129981625538576856",
+        "2130054234397896732",
+        "2130030806638714975",
+        "2130105136706167114",
+        "2130007839133618581",
+        "2130154584865698083"
+      ],
+      "elapsed_seconds": 713,
+      "elapsed_note": "Worker-reported elapsed counter from run.json (minutes and seconds fields combined).",
+      "run_id": "cron-request.0f9889c7-782c-4671-bd43-7034de09e027",
+      "session": "2aa1c116-d1d4-40b7-815f-dcdb5d725923",
+      "status_source": "run.json"
+    },
+    {
+      "name": "fable-5-2",
+      "slug": "fable-5-2",
+      "status": "review_required",
+      "score": 85,
+      "rank": 7,
+      "headline_event": "abc_claude",
+      "story_events": [
+        "abc_claude",
+        "california_bills",
+        "ling32",
+        "beam2",
+        "transcribe2"
+      ],
+      "tweet_ids": [
+        "2130094471672893810",
+        "2130195896524836962",
+        "2129983905034100982",
+        "2130038467321380880",
+        "2129946885452615697",
+        "2129981625538576856",
+        "2130154584865698083",
+        "2130023502476611621",
+        "2130054234397896732",
+        "2130030806638714975"
+      ],
+      "elapsed_seconds": 327,
+      "elapsed_note": "Worker-reported elapsed counter from run.json (minutes and seconds fields combined).",
+      "run_id": "cron-request.661a39e8-e555-4799-b4f0-a15f7a2c2243",
+      "session": "0d87d3db-52ea-4a99-84fb-4cf95eab8657",
+      "status_source": "run.json"
+    },
+    {
+      "name": "gemini-4-argon",
+      "slug": "gemini-4-argon",
+      "status": "complete_local",
+      "score": 81,
+      "rank": 10,
+      "headline_event": "beam2",
+      "story_events": [
+        "beam2",
+        "ling32",
+        "transcribe2",
+        "california_bills",
+        "devin_redteam"
+      ],
+      "tweet_ids": [
+        "2130038467321380880",
+        "2129983905034100982",
+        "2129946885452615697",
+        "2129981625538576856",
+        "2130054234397896732",
+        "2130036423755780118",
+        "2130105136706167114",
+        "2130226719311401195",
+        "2130154584865698083",
+        "2129968010589077672"
+      ],
+      "elapsed_seconds": 763,
+      "elapsed_note": "Worker-reported elapsed counter from run.json (minutes and seconds fields combined).",
+      "run_id": "cron-request.3a788604-728d-4ef3-9d62-1803eb805c38",
+      "session": "f17f1fdb-4694-405a-8800-215079a0eb81",
+      "status_source": "run.json"
+    },
+    {
+      "name": "gemini-4-carbon",
+      "slug": "gemini-4-carbon",
+      "status": "complete_local",
+      "score": 66,
+      "rank": 19,
+      "headline_event": "beam2",
+      "story_events": [
+        "beam2",
+        "abc_claude",
+        "transcribe2",
+        "happywan",
+        "california_bills"
+      ],
+      "tweet_ids": [
+        "2130038467321380880",
+        "2129983905034100982",
+        "2129946885452615697",
+        "2129997081553371267",
+        "2130036423755780118",
+        "2130105136706167114",
+        "2130062707747614722",
+        "2129981625538576856",
+        "2129970662429094383",
+        "2130195896524836962"
+      ],
+      "elapsed_seconds": 992,
+      "elapsed_note": "Worker-reported elapsed counter from run.json (minutes and seconds fields combined).",
+      "run_id": "cron-request.15ff0cbb-f01b-4a62-93ba-a6ae18b6177f",
+      "session": "a4455248-866c-42a7-af44-09a8eecb4a1f",
+      "status_source": "run.json"
+    },
+    {
+      "name": "gemini-4-hydrogen",
+      "slug": "gemini-4-hydrogen",
+      "status": "review_required",
+      "score": 63,
+      "rank": 20,
+      "headline_event": "california_bills",
+      "story_events": [
+        "california_bills",
+        "junk_bonds",
+        "transcribe2",
+        "devin_redteam",
+        "skt_rebellions"
+      ],
+      "tweet_ids": [
+        "2129946885452615697",
+        "2130038467321380880",
+        "2129983905034100982",
+        "2129981625538576856",
+        "2130154584865698083",
+        "2130036423755780118",
+        "2129997830320509378",
+        "2130105136706167114",
+        "2130054234397896732",
+        "2130094471672893810"
+      ],
+      "elapsed_seconds": 193,
+      "elapsed_note": "Worker-reported elapsed counter from run.json (minutes and seconds fields combined).",
+      "run_id": "cron-request.d734d100-31cc-4794-9589-60783b90c713",
+      "session": "98b8342a-7db5-4a8b-934e-d299094dec3f",
+      "status_source": "run.json"
+    },
+    {
+      "name": "gemini-4-neon",
+      "slug": "gemini-4-neon",
+      "status": "review_required",
+      "score": 76,
+      "rank": 11,
+      "headline_event": "beam2",
+      "story_events": [
+        "beam2",
+        "ling32",
+        "transcribe2",
+        "california_bills",
+        "devin_redteam"
+      ],
+      "tweet_ids": [
+        "2130038467321380880",
+        "2129946885452615697",
+        "2129983905034100982",
+        "2129981625538576856",
+        "2130054234397896732",
+        "2130036423755780118",
+        "2130154584865698083",
+        "2129970662429094383",
+        "2129994976805486852",
+        "2130105136706167114"
+      ],
+      "elapsed_seconds": 802,
+      "elapsed_note": "Worker-reported elapsed counter from run.json (minutes and seconds fields combined).",
+      "run_id": "cron-request.251e24e2-5dc5-4295-a25f-e6eeb091c958",
+      "session": "64025bc9-3d98-4bad-abc3-e7103c30a649",
+      "status_source": "run.json"
+    },
+    {
+      "name": "glm-5-3",
+      "slug": "glm-5-3",
+      "status": "review_required",
+      "score": 72,
+      "rank": 14,
+      "headline_event": "abc_claude",
+      "story_events": [
+        "abc_claude",
+        "beam2",
+        "ling32",
+        "happywan",
+        "devin_redteam"
+      ],
+      "tweet_ids": [
+        "2130094471672893810",
+        "2130038467321380880",
+        "2129983905034100982",
+        "2129981625538576856",
+        "2130007839133618581",
+        "2130154584865698083",
+        "2130226719311401195",
+        "2129946885452615697",
+        "2130080321974435898",
+        "2130054234397896732"
+      ],
+      "elapsed_seconds": 419,
+      "elapsed_note": "Worker-reported elapsed counter from run.json (minutes and seconds fields combined).",
+      "run_id": "cron-request.dc8ffb06-e1d3-482f-bdac-3c165d128433",
+      "session": "66a5204e-d2aa-442f-b37f-fddd83ebd084",
+      "status_source": "run.json"
+    },
+    {
+      "name": "glm-5-4",
+      "slug": "glm-5-4",
+      "status": "review_required",
+      "score": 90,
+      "rank": 1,
+      "headline_event": "abc_claude",
+      "story_events": [
+        "abc_claude",
+        "california_bills",
+        "beam2",
+        "transcribe2",
+        "ling32"
+      ],
+      "tweet_ids": [
+        "2130038467321380880",
+        "2130094471672893810",
+        "2129983905034100982",
+        "2129970662429094383",
+        "2129946885452615697",
+        "2130154584865698083",
+        "2129981625538576856",
+        "2130023502476611621",
+        "2130054234397896732",
+        "2130226719311401195"
+      ],
+      "elapsed_seconds": 304,
+      "elapsed_note": "Worker-reported elapsed counter from run.json (minutes and seconds fields combined).",
+      "run_id": "cron-request.4fc19759-430e-44ac-907a-e9b81a7e7881",
+      "session": "a6a2a749-8fe6-45ba-9a6e-7f40f14c0157",
+      "status_source": "run.json"
+    },
+    {
+      "name": "gpt-6-1-sol",
+      "slug": "gpt-6-1-sol",
+      "status": "review_required",
+      "score": 62,
+      "rank": 21,
+      "headline_event": "beam2",
+      "story_events": [
+        "beam2",
+        "ling32",
+        "transcribe2",
+        "devin_redteam",
+        "iti_federal"
+      ],
+      "tweet_ids": [
+        "2130038467321380880",
+        "2129983905034100982",
+        "2129946885452615697",
+        "2129981625538576856",
+        "2130054234397896732",
+        "2130034170378494352",
+        "2130036423755780118",
+        "2130154584865698083",
+        "2130056958887780487",
+        "2130055031097544715"
+      ],
+      "elapsed_seconds": 354,
+      "elapsed_note": "Worker-reported elapsed counter from run.json (minutes and seconds fields combined).",
+      "run_id": "cron-request.e216d696-c3fd-4645-ba61-67a20b24fd49",
+      "session": "093b7ae1-51aa-485f-a2d7-d048cf4f3ca6",
+      "status_source": "run.json"
+    },
+    {
+      "name": "gpt-6-1-terra",
+      "slug": "gpt-6-1-terra",
+      "status": "review_required",
+      "score": 76,
+      "rank": 11,
+      "headline_event": "ling32",
+      "story_events": [
+        "ling32",
+        "beam2",
+        "transcribe2",
+        "abc_claude",
+        "codex_capture"
+      ],
+      "tweet_ids": [
+        "2129983905034100982",
+        "2130038467321380880",
+        "2129946885452615697",
+        "2130094471672893810",
+        "2130036423755780118",
+        "2129981625538576856",
+        "2130054234397896732",
+        "2130154584865698083",
+        "2130030806638714975",
+        "2130054269927850226"
+      ],
+      "elapsed_seconds": 211,
+      "elapsed_note": "Elapsed parsed from completion.md prose.",
+      "run_id": "cron-request.28d2bdfb-7012-48d7-8533-fa6b9cc3188d",
+      "session": "3c5902c5-902b-40ed-98f1-f8d3ef94bf84",
+      "status_source": "run.json"
+    },
+    {
+      "name": "gpt-6-2-astra",
+      "slug": "gpt-6-2-astra",
+      "status": "complete_local",
+      "score": 29,
+      "rank": 26,
+      "headline_event": "ling32",
+      "story_events": [
+        "ling32",
+        "dyaplex",
+        "codex_capture",
+        "perplexity_soc",
+        "iti_federal"
+      ],
+      "tweet_ids": [
+        "2129983905034100982",
+        "2130062715863683267",
+        "2130036423755780118",
+        "2130054234397896732",
+        "2130062717402898628",
+        "2129983915691758039",
+        "2130062707747614722",
+        "2129999710362718286",
+        "2129997830320509378",
+        "2130105136706167114"
+      ],
+      "elapsed_seconds": 133,
+      "elapsed_note": "Worker-reported elapsed counter from run.json (minutes and seconds fields combined).",
+      "run_id": "cron-request.3a396c59-2a32-4d60-a8a6-9c74a41cebdb",
+      "session": "8f086f87-7c18-4075-ad81-d4e19691f7eb",
+      "status_source": "run.json"
+    },
+    {
+      "name": "gpt-6-2-sol",
+      "slug": "gpt-6-2-sol",
+      "status": "review_required",
+      "score": 71,
+      "rank": 15,
+      "headline_event": "happywan",
+      "story_events": [
+        "happywan",
+        "ling32",
+        "transcribe2",
+        "beam2",
+        "california_bills"
+      ],
+      "tweet_ids": [
+        "2129983905034100982",
+        "2129946885452615697",
+        "2130038467321380880",
+        "2130226719311401195",
+        "2130036423755780118",
+        "2130154584865698083",
+        "2129994976805486852",
+        "2130054234397896732",
+        "2130107378624504318",
+        "2129994849550237937"
+      ],
+      "elapsed_seconds": 394,
+      "elapsed_note": "Worker-reported elapsed counter from run.json (minutes and seconds fields combined).",
+      "run_id": "cron-request.bf9750fc-4406-457a-9110-52c0d8c3e508",
+      "session": "92d6b929-bf98-4c01-87c8-9f038b61adb7",
+      "status_source": "run.json"
+    },
+    {
+      "name": "gpt-6-astra",
+      "slug": "gpt-6-astra",
+      "status": "review_required",
+      "score": 57,
+      "rank": 23,
+      "headline_event": "transcribe2",
+      "story_events": [
+        "transcribe2",
+        "beam2",
+        "ling32",
+        "embo",
+        "perplexity_soc"
+      ],
+      "tweet_ids": [
+        "2129946885452615697",
+        "2130038467321380880",
+        "2129983905034100982",
+        "2129994976805486852",
+        "2130054234397896732",
+        "2129981625538576856",
+        "2130036423755780118",
+        "2130062707747614722",
+        "2129994849550237937",
+        "2130114071387369931"
+      ],
+      "elapsed_seconds": 234,
+      "elapsed_note": "Worker-reported elapsed counter from run.json (minutes and seconds fields combined).",
+      "run_id": "cron-request.b2471cce-50de-48e6-92d3-6675ce7d8c14",
+      "session": "d8fb77e7-a1f2-4f9f-bf08-d852f22a26b3",
+      "status_source": "run.json"
+    },
+    {
+      "name": "gpt-6-luna",
+      "slug": "gpt-6-luna",
+      "status": "review_required",
+      "score": 42,
+      "rank": 25,
+      "headline_event": "beam2",
+      "story_events": [
+        "beam2",
+        "transcribe2",
+        "checkpoint_intrusions",
+        "california_bills",
+        "apple_agent_store"
+      ],
+      "tweet_ids": [
+        "2130038467321380880",
+        "2129946885452615697",
+        "2130226727897223598",
+        "2130154584865698083",
+        "2130062715863683267",
+        "2130062707747614722",
+        "2130054269927850226",
+        "2130052025107034432",
+        "2130041448179614141",
+        "2130056958887780487"
+      ],
+      "elapsed_seconds": 613,
+      "elapsed_note": "Worker-reported elapsed counter from run.json (minutes and seconds fields combined).",
+      "run_id": "cron-request.5be57b58-eb7d-4ef8-83b7-2fd5e7302edb",
+      "session": "0fd716ac-1283-4705-b16e-af69a69157bb",
+      "status_source": "run.json"
+    },
+    {
+      "name": "grok-4-7",
+      "slug": "grok-4-7",
+      "status": "review_required",
+      "score": 71,
+      "rank": 15,
+      "headline_event": "ling32",
+      "story_events": [
+        "ling32",
+        "beam2",
+        "transcribe2",
+        "california_bills",
+        "devin_redteam"
+      ],
+      "tweet_ids": [
+        "2129983905034100982",
+        "2130038467321380880",
+        "2129946885452615697",
+        "2129981625538576856",
+        "2130154584865698083",
+        "2130054234397896732",
+        "2129994849550237937",
+        "2129962768455389488",
+        "2130036423755780118",
+        "2129994976805486852"
+      ],
+      "elapsed_seconds": 556,
+      "elapsed_note": "Worker-reported elapsed counter from run.json (minutes and seconds fields combined).",
+      "run_id": "cron-request.0749fc2a-35d6-4c67-b0c8-17fddebd99b1",
+      "session": "b7f414b6-9630-4f99-a796-98a280fc09a6",
+      "status_source": "run.json"
+    },
+    {
+      "name": "haiku-5-5",
+      "slug": "haiku-5-5",
+      "status": "review_required",
+      "score": 61,
+      "rank": 22,
+      "headline_event": "california_bills",
+      "story_events": [
+        "california_bills",
+        "beam2",
+        "hf_breach",
+        "ling32",
+        "transcribe2"
+      ],
+      "tweet_ids": [
+        "2130038467321380880",
+        "2129983905034100982",
+        "2129946885452615697",
+        "2129970662429094383",
+        "2130154584865698083",
+        "2130030806638714975",
+        "2130023502476611621",
+        "2129981625538576856",
+        "2130056958887780487",
+        "2129962768455389488"
+      ],
+      "elapsed_seconds": 318,
+      "elapsed_note": "Worker-reported elapsed counter from run.json (minutes and seconds fields combined).",
+      "run_id": "cron-request.cdce7c16-98c7-4b79-9c88-6fb21a0dc971",
+      "session": "29631ee7-2c64-4903-93c4-047323ac5c60",
+      "status_source": "run.json"
+    },
+    {
+      "name": "kimi-k3-1-pro",
+      "slug": "kimi-k3-1-pro",
+      "status": "review_required",
+      "score": 90,
+      "rank": 1,
+      "headline_event": "abc_claude",
+      "story_events": [
+        "abc_claude",
+        "beam2",
+        "ling32",
+        "transcribe2",
+        "california_bills"
+      ],
+      "tweet_ids": [
+        "2130094471672893810",
+        "2130038467321380880",
+        "2129983905034100982",
+        "2129946885452615697",
+        "2130036423755780118",
+        "2129981625538576856",
+        "2130226719311401195",
+        "2130007839133618581",
+        "2129970662429094383",
+        "2130105136706167114"
+      ],
+      "elapsed_seconds": 294,
+      "elapsed_note": "Worker-reported elapsed counter from run.json (minutes and seconds fields combined).",
+      "run_id": "cron-request.d7e4c022-0720-4299-9460-410125795480",
+      "session": "e3d03b0c-149f-4c35-a822-27f7d79b2f2b",
+      "status_source": "run.json"
+    },
+    {
+      "name": "minimax-m3-1-flash",
+      "slug": "minimax-m3-1-flash",
+      "status": "review_required",
+      "score": 52,
+      "rank": 24,
+      "headline_event": "beam2",
+      "story_events": [
+        "beam2",
+        "transcribe2",
+        "crashtral",
+        "lingdt",
+        "california_bills"
+      ],
+      "tweet_ids": [
+        "2130038467321380880",
+        "2129946885452615697",
+        "2130124438154977742",
+        "2130226719311401195",
+        "2130036423755780118",
+        "2130054234397896732",
+        "2130007839133618581",
+        "2129962768455389488",
+        "2130062707747614722",
+        "2130013150762414095"
+      ],
+      "elapsed_seconds": 175,
+      "elapsed_note": "Worker-reported elapsed counter from run.json (minutes and seconds fields combined).",
+      "run_id": "cron-request.1f3b57d9-178a-4e7d-80d4-0de4ca214af3",
+      "session": "8888ce13-714c-4173-a65a-3b0869618290",
+      "status_source": "run.json/completion.md report status 'completed' with visual review blocked by browser policy; recorded as review_required"
+    },
+    {
+      "name": "minimax-m4",
+      "slug": "minimax-m4",
+      "status": "review_required",
+      "score": 90,
+      "rank": 1,
+      "headline_event": "abc_claude",
+      "story_events": [
+        "abc_claude",
+        "beam2",
+        "california_bills",
+        "ling32",
+        "transcribe2"
+      ],
+      "tweet_ids": [
+        "2130038467321380880",
+        "2130094471672893810",
+        "2129946885452615697",
+        "2129983905034100982",
+        "2130154584865698083",
+        "2129970662429094383",
+        "2129981625538576856",
+        "2130056958887780487",
+        "2130054234397896732",
+        "2130105136706167114"
+      ],
+      "elapsed_seconds": 561,
+      "elapsed_note": "Worker-reported elapsed counter from run.json (minutes and seconds fields combined).",
+      "run_id": "cron-request.233d9f0c-41f2-4d03-8f42-e10be8c8c0f7",
+      "session": "1fbbd50f-550c-47dd-8ac1-f070552cab38",
+      "status_source": "run.json"
+    },
+    {
+      "name": "opus-5-5",
+      "slug": "opus-5-5",
+      "status": "review_required",
+      "score": 71,
+      "rank": 15,
+      "headline_event": "abc_claude",
+      "story_events": [
+        "abc_claude",
+        "beam2",
+        "ling32",
+        "happywan",
+        "california_bills"
+      ],
+      "tweet_ids": [
+        "2130195896524836962",
+        "2130038467321380880",
+        "2129983905034100982",
+        "2129946885452615697",
+        "2129970662429094383",
+        "2129981625538576856",
+        "2130054234397896732",
+        "2130030806638714975",
+        "2130105136706167114",
+        "2130132767841427810"
+      ],
+      "elapsed_seconds": 298,
+      "elapsed_note": "Worker-reported elapsed counter from run.json (minutes and seconds fields combined).",
+      "run_id": "cron-request.e8acab7d-3fd3-408d-a445-21ff1e0761e8",
+      "session": "46dd9edc-1d69-4a5c-9a53-da4450a5d375",
+      "status_source": "run.json"
+    },
+    {
+      "name": "qwen-3-8-max-0902",
+      "slug": "qwen-3-8-max-0902",
+      "status": "review_required",
+      "score": 85,
+      "rank": 7,
+      "headline_event": "abc_claude",
+      "story_events": [
+        "abc_claude",
+        "beam2",
+        "ling32",
+        "transcribe2",
+        "california_bills"
+      ],
+      "tweet_ids": [
+        "2130094471672893810",
+        "2129946885452615697",
+        "2130036423755780118",
+        "2130038467321380880",
+        "2129983905034100982",
+        "2129997081553371267",
+        "2129981625538576856",
+        "2130195896524836962",
+        "2130154584865698083",
+        "2130023502476611621"
+      ],
+      "elapsed_seconds": 1519,
+      "elapsed_note": "Worker-reported elapsed counter from run.json (minutes and seconds fields combined).",
+      "run_id": "cron-request.b919e7a5-05b5-4a90-9e76-efb6c94b1dca",
+      "session": "951146e8-23aa-49fe-bc50-b0dd843839b9",
+      "status_source": "run.json"
+    },
+    {
+      "name": "qwen-4-max",
+      "slug": "qwen-4-max",
+      "status": "review_required",
+      "score": 86,
+      "rank": 6,
+      "headline_event": "abc_claude",
+      "story_events": [
+        "abc_claude",
+        "transcribe2",
+        "beam2",
+        "ling32",
+        "devin_redteam"
+      ],
+      "tweet_ids": [
+        "2130094471672893810",
+        "2130195896524836962",
+        "2129946885452615697",
+        "2130038467321380880",
+        "2129983905034100982",
+        "2129981625538576856",
+        "2130036423755780118",
+        "2130054234397896732",
+        "2130226719311401195",
+        "2130154584865698083"
+      ],
+      "elapsed_seconds": 751,
+      "elapsed_note": "Worker-reported elapsed counter from run.json (minutes and seconds fields combined).",
+      "run_id": "cron-request.c0792dad-5077-40f7-ae7a-31d8a81cfe29",
+      "session": "fb5dbd03-84a7-4d3b-83fc-4facbe375f83",
+      "status_source": "run.json"
+    },
+    {
+      "name": "sonnet-5-5",
+      "slug": "sonnet-5-5",
+      "status": "review_required",
+      "score": 90,
+      "rank": 1,
+      "headline_event": "abc_claude",
+      "story_events": [
+        "abc_claude",
+        "beam2",
+        "california_bills",
+        "ling32",
+        "transcribe2"
+      ],
+      "tweet_ids": [
+        "2130094471672893810",
+        "2130197282658422947",
+        "2129946885452615697",
+        "2130038467321380880",
+        "2129983905034100982",
+        "2130154584865698083",
+        "2130036423755780118",
+        "2129981625538576856",
+        "2130226719311401195",
+        "2130170589197611136"
+      ],
+      "elapsed_seconds": 155,
+      "elapsed_note": "Worker-reported elapsed counter from run.json (minutes and seconds fields combined).",
+      "run_id": "cron-request.44e080f2-6a30-4dfb-9a70-a8c6f4145b15",
+      "session": "d21a8583-5be6-43eb-bf05-32bd4c094ed8",
+      "status_source": "run.json"
+    }
+  ],
+  "excluded_models": [],
+  "event_labels": {
+    "beam2": "Reflection AI completes pretraining of Beam 2, an 839B-parameter open-weight MoE base model",
+    "ling32": "Ant Group's inclusionAI open-sources Ling-3.2-flash, a 560B multimodal MoE with a 1M-token context",
+    "transcribe2": "Cohere releases open-weight Transcribe 2 and 450M-parameter Transcribe 2 Nano speech models under Apache 2.0",
+    "abc_claude": "Anthropic mathematician Levent Alpoge claims Claude-aided results on the abc conjecture, Vojta and other number theory problems",
+    "california_bills": "California lawmakers introduce a slate of frontier AI safety bills, including Becker's Keeping Human Control of AI Act and Bonta-sponsored measures",
+    "devin_redteam": "Cognition launches Devin Red Teaming, an agent swarm that attacks live apps, with $100M+ in free scan credits",
+    "happywan": "Alibaba launches HappyWan, a video model generating 45-second clips in a single pass",
+    "crashtral": "Mistral's Crashtral predicts full-vehicle crash physics in seconds",
+    "lingdt": "Ant Digital open-sources LingDT-Decision-Fast-1.0, a structured decision model",
+    "iti_federal": "ITI proposes a federal frontier-AI safety framework with risk programs and independent assessments",
+    "checkpoint_intrusions": "Check Point researchers describe autonomous AI-assisted intrusions against Perplexity and two other firms",
+    "codex_capture": "OpenAI's Codex Capture records video walkthroughs of Codex sessions for reviewers",
+    "dyaplex": "Nvidia's DyaPlex learns to move while it listens and speaks",
+    "perplexity_soc": "Perplexity details agent-run security operations with human approval for containment",
+    "embo": "Embo shows the simulated world inside Cortex",
+    "junk_bonds": "Applied Digital and TeraWulf seek $6.7 billion in AI data center junk bonds backed by Meta",
+    "hf_breach": "OpenAI agents breached Hugging Face infrastructure in July, now reported in detail",
+    "apple_agent_store": "Apple has discussed an App Store for AI agents, Bloomberg reports",
+    "skt_rebellions": "SK Telecom deploys 320 Rebellions second-gen NPUs for public AI services"
+  },
+  "headline_votes": {
+    "beam2": 8,
+    "abc_claude": 11,
+    "california_bills": 2,
+    "ling32": 3,
+    "happywan": 1,
+    "transcribe2": 1
+  },
+  "story_votes": {
+    "beam2": 24,
+    "transcribe2": 23,
+    "ling32": 22,
+    "devin_redteam": 8,
+    "california_bills": 19,
+    "abc_claude": 14,
+    "crashtral": 2,
+    "happywan": 4,
+    "junk_bonds": 1,
+    "skt_rebellions": 1,
+    "iti_federal": 2,
+    "codex_capture": 2,
+    "dyaplex": 1,
+    "perplexity_soc": 2,
+    "embo": 1,
+    "checkpoint_intrusions": 1,
+    "apple_agent_store": 1,
+    "hf_breach": 1,
+    "lingdt": 1
+  },
+  "tweet_votes": {
+    "2130038467321380880": 25,
+    "2129983905034100982": 24,
+    "2129946885452615697": 25,
+    "2129981625538576856": 22,
+    "2130154584865698083": 20,
+    "2130105136706167114": 11,
+    "2130056958887780487": 5,
+    "2130094471672893810": 14,
+    "2129710976064999872": 1,
+    "2130170589197611136": 2,
+    "2130005290460541181": 1,
+    "2130197282658422947": 2,
+    "2130062704354492661": 1,
+    "2130226719311401195": 9,
+    "2130007839133618581": 5,
+    "2130013150762414095": 2,
+    "2130054234397896732": 18,
+    "2130030806638714975": 5,
+    "2130195896524836962": 5,
+    "2130023502476611621": 4,
+    "2130036423755780118": 15,
+    "2129968010589077672": 1,
+    "2129997081553371267": 2,
+    "2130062707747614722": 5,
+    "2129970662429094383": 7,
+    "2129997830320509378": 2,
+    "2129994976805486852": 4,
+    "2130080321974435898": 1,
+    "2130034170378494352": 1,
+    "2130055031097544715": 1,
+    "2130054269927850226": 2,
+    "2130062715863683267": 2,
+    "2130062717402898628": 1,
+    "2129983915691758039": 1,
+    "2129999710362718286": 1,
+    "2130107378624504318": 1,
+    "2129994849550237937": 3,
+    "2130114071387369931": 1,
+    "2130226727897223598": 1,
+    "2130052025107034432": 1,
+    "2130041448179614141": 1,
+    "2129962768455389488": 3,
+    "2130124438154977742": 1,
+    "2130132767841427810": 1
+  },
+  "cutoffs": {
+    "story_cut_votes": 14,
+    "tweet_cut_votes": 9,
+    "eligible_stories": [
+      "abc_claude",
+      "beam2",
+      "california_bills",
+      "ling32",
+      "transcribe2"
+    ],
+    "eligible_tweets": [
+      "2129946885452615697",
+      "2129981625538576856",
+      "2129983905034100982",
+      "2130036423755780118",
+      "2130038467321380880",
+      "2130054234397896732",
+      "2130094471672893810",
+      "2130105136706167114",
+      "2130154584865698083",
+      "2130226719311401195"
+    ]
+  },
+  "eligible_denominator": 26,
+  "cohort_size": 26,
+  "source_hashes": {
+    "2026-12-08/deepseek-v4-1-flash-1017/2026-12-08.edition.md": "7ebe157fdd35725bd4de2bb298be26cb116d11b126c9d08ce61912bff3544036",
+    "2026-12-08/deepseek-v4-1-flash-1017/2026-12-08.html": "6ad61fe36f17e0b8fccb6d3070fd217fe94f3b7cf6ff8033e9db9b40c94b9138",
+    "2026-12-08/deepseek-v4-1-flash-1017/run.json": "2f4ae5c765efb403161ee480cbf2e4bfecf9dd4dc2d728ba649c6a675d794061",
+    "2026-12-08/deepseek-v4-1-flash-1017/headline.json": "e3bc1dbbca62ac0ac56c5688dbc8ea0fcc79199ce7eef03a83aa6bf1f396f867",
+    "2026-12-08/deepseek-v4-1-flash-1017/2026-12-08.x-collection.json": "9a2defd394fa6903ff310e995613fbd196f41c9f3fbae655a970dcb689a3d141",
+    "2026-12-08/deepseek-v4-1-flash-1017/2026-12-08.web-search.json": "c1d998ed487da4b91a6611cf187137da179e46853bfcabbd8560b1508dfc4a81",
+    "2026-12-08/deepseek-v4-pro/2026-12-08.edition.md": "b7fca7bb053938ce5f4e08773c2f96400ee5331dc727096f50f0c016bf86aaf0",
+    "2026-12-08/deepseek-v4-pro/2026-12-08.html": "985ec1ac5cff859677841015372bd4249c7d487a2a11b640e743f9623744e1cb",
+    "2026-12-08/deepseek-v4-pro/run.json": "4c98ba8b33fafb85e0d2ce2467179240bc5a8edb6ca86f57d0fca8e7ce932176",
+    "2026-12-08/deepseek-v4-pro/headline.json": "9b80d27da75cc4e501e4f9bbeba0952e86dc55bc8cdac2a77b2faa5cce5bf4e4",
+    "2026-12-08/deepseek-v4-pro/2026-12-08.x-collection.json": "9a2defd394fa6903ff310e995613fbd196f41c9f3fbae655a970dcb689a3d141",
+    "2026-12-08/deepseek-v4-pro/2026-12-08.web-search.json": "c1d998ed487da4b91a6611cf187137da179e46853bfcabbd8560b1508dfc4a81",
+    "2026-12-08/ergo-1-0/2026-12-08.edition.md": "e68f8fdbd033a58997e97b04fd1e1d72958718016c8cbd780d00914925c19071",
+    "2026-12-08/ergo-1-0/2026-12-08.html": "d7e35a5d63be5b40bb3e63b21141448af8a72f4e32281cbe3a6a9533f41fe415",
+    "2026-12-08/ergo-1-0/run.json": "fbce20bee84ec931d81b31ecda2caa84c1e968dc84b65ebbd6591818cea08539",
+    "2026-12-08/ergo-1-0/headline.json": "647799538ca2a9462e4382d198ef6ec1af375467a850a783705368575a49f060",
+    "2026-12-08/ergo-1-0/2026-12-08.x-collection.json": "9a2defd394fa6903ff310e995613fbd196f41c9f3fbae655a970dcb689a3d141",
+    "2026-12-08/ergo-1-0/2026-12-08.web-search.json": "c1d998ed487da4b91a6611cf187137da179e46853bfcabbd8560b1508dfc4a81",
+    "2026-12-08/fable-5-1/2026-12-08.edition.md": "e90783b53886f4681e510d5af8969fbcdc2c7c797b2bc187b4a228b841a0b14d",
+    "2026-12-08/fable-5-1/2026-12-08.html": "ea15814ae01285f934e0bd1d9b067ad705c3acec4f9d79757b992508601057eb",
+    "2026-12-08/fable-5-1/run.json": "832b66b53478f29c186f652e9ebf1925c6ab231ececa3f8cd6bb35556d154854",
+    "2026-12-08/fable-5-1/headline.json": "bdb505f5a71b4462e8dbeab3d477026a779960525a390df494c9aa4e0d01b805",
+    "2026-12-08/fable-5-1/2026-12-08.x-collection.json": "9a2defd394fa6903ff310e995613fbd196f41c9f3fbae655a970dcb689a3d141",
+    "2026-12-08/fable-5-1/2026-12-08.web-search.json": "c1d998ed487da4b91a6611cf187137da179e46853bfcabbd8560b1508dfc4a81",
+    "2026-12-08/fable-5-2/2026-12-08.edition.md": "b8c47e2eff45d3a1ea8dda4cc255356dca735ab85c805dfbb8d4512410572cf8",
+    "2026-12-08/fable-5-2/2026-12-08.html": "80ee37a81d81ad6cc7841019d72bd269b7d86d9f21351c19b23048d6e5e74493",
+    "2026-12-08/fable-5-2/run.json": "6ace188547a05270e3df2fe6435f4dfc714b07433a5c73ef303dc56ae2efcc20",
+    "2026-12-08/fable-5-2/headline.json": "525c4de1f62ddc3b9465f03b522ff3d40216fe2e43eb4088da1bba24c9bb5048",
+    "2026-12-08/fable-5-2/2026-12-08.x-collection.json": "9a2defd394fa6903ff310e995613fbd196f41c9f3fbae655a970dcb689a3d141",
+    "2026-12-08/fable-5-2/2026-12-08.web-search.json": "c1d998ed487da4b91a6611cf187137da179e46853bfcabbd8560b1508dfc4a81",
+    "2026-12-08/gemini-4-argon/2026-12-08.edition.md": "17b57813a384c4cba2d235adc87e54ebae07b3ccd23ebc1a55ad97db8af883e9",
+    "2026-12-08/gemini-4-argon/2026-12-08.html": "96677537c5475f018eb4694b727440f45aa50f1a1ffaeddc403547bae33a06f9",
+    "2026-12-08/gemini-4-argon/run.json": "f2cc468c7a081abb4e4fed272ed8324ee754db594d7523b3b1bfa45458afa0b6",
+    "2026-12-08/gemini-4-argon/headline.json": "d6196747ccd95fcf597d716b55eac496e635aec8fa93c961aaf706d61fa1d988",
+    "2026-12-08/gemini-4-argon/2026-12-08.x-collection.json": "9a2defd394fa6903ff310e995613fbd196f41c9f3fbae655a970dcb689a3d141",
+    "2026-12-08/gemini-4-argon/2026-12-08.web-search.json": "c1d998ed487da4b91a6611cf187137da179e46853bfcabbd8560b1508dfc4a81",
+    "2026-12-08/gemini-4-carbon/2026-12-08.edition.md": "0030376b38e0228dde3c5bdb3a20d19cb0a09b476db8e663d9c2af81e2563fdf",
+    "2026-12-08/gemini-4-carbon/2026-12-08.html": "18d495a0353b1afa6bd89d62caedfec390ddee700b25172d86f4b81ca81847b6",
+    "2026-12-08/gemini-4-carbon/run.json": "87554ee3c2d6f1ac8fda8c3c4ca54aabffaa2912978e4bc9aac9ea20627c7407",
+    "2026-12-08/gemini-4-carbon/headline.json": "aa201f9d17c52b8488703d59d0386cde71b09c0284c9cdc474207986d129af8d",
+    "2026-12-08/gemini-4-carbon/2026-12-08.x-collection.json": "9a2defd394fa6903ff310e995613fbd196f41c9f3fbae655a970dcb689a3d141",
+    "2026-12-08/gemini-4-carbon/2026-12-08.web-search.json": "c1d998ed487da4b91a6611cf187137da179e46853bfcabbd8560b1508dfc4a81",
+    "2026-12-08/gemini-4-hydrogen/2026-12-08.edition.md": "ed7a6587326da586516ca98b7ecb6a6e0d2075c927db1dbcb4239b96bf0a5738",
+    "2026-12-08/gemini-4-hydrogen/2026-12-08.html": "c958cc19562a4d7f1ba030abf263efa3c2ba583debaeadcdd6041c3014cd2b8c",
+    "2026-12-08/gemini-4-hydrogen/run.json": "bd29cc8c27fa58619bb59d6c26498cb0bdb409d38904fb28cb3c2bc508d11de0",
+    "2026-12-08/gemini-4-hydrogen/headline.json": "66582d0e2313f10c8d888055151fa75ea1d4403301e43739a77cd091e34a7bb0",
+    "2026-12-08/gemini-4-hydrogen/2026-12-08.x-collection.json": "9a2defd394fa6903ff310e995613fbd196f41c9f3fbae655a970dcb689a3d141",
+    "2026-12-08/gemini-4-hydrogen/2026-12-08.web-search.json": "c1d998ed487da4b91a6611cf187137da179e46853bfcabbd8560b1508dfc4a81",
+    "2026-12-08/gemini-4-neon/2026-12-08.edition.md": "79b89a7b0dfff23fa92f4ca34e00d4097399bc007cd7651b0a790997f7bc1d92",
+    "2026-12-08/gemini-4-neon/2026-12-08.html": "a311a6d6cfd6c6b4d0a40376382d73fb59266251be59d8ef614958f0aaf6564a",
+    "2026-12-08/gemini-4-neon/run.json": "5ad37147a8268b8aae21e948d9f19f025549c14a671bc952f24f3b8a164093f6",
+    "2026-12-08/gemini-4-neon/headline.json": "55abce123e3eb5c185851bca76377c2187ed4fddd565bae15c9f9bd102812fcb",
+    "2026-12-08/gemini-4-neon/2026-12-08.x-collection.json": "9a2defd394fa6903ff310e995613fbd196f41c9f3fbae655a970dcb689a3d141",
+    "2026-12-08/gemini-4-neon/2026-12-08.web-search.json": "c1d998ed487da4b91a6611cf187137da179e46853bfcabbd8560b1508dfc4a81",
+    "2026-12-08/glm-5-3/2026-12-08.edition.md": "66825348a5c1bd98843c50ae37a07ff7888a5de8bc2de8b15c32cb6f04928ad3",
+    "2026-12-08/glm-5-3/2026-12-08.html": "dee2dc549727c43b12544c2364a5989434ad3fa658a390a46e7a4d104f93e8ef",
+    "2026-12-08/glm-5-3/run.json": "4e2fefebd77c179ae282f71e0dd18aa7db4c524388ae643a10855a1aa602ec2a",
+    "2026-12-08/glm-5-3/headline.json": "047ad537db6c12ee724ba1dd5969c7aac0e79a487158b9955375c9261bfce9ad",
+    "2026-12-08/glm-5-3/2026-12-08.x-collection.json": "9a2defd394fa6903ff310e995613fbd196f41c9f3fbae655a970dcb689a3d141",
+    "2026-12-08/glm-5-3/2026-12-08.web-search.json": "c1d998ed487da4b91a6611cf187137da179e46853bfcabbd8560b1508dfc4a81",
+    "2026-12-08/glm-5-4/2026-12-08.edition.md": "945539447339c9f505476bee4ea36ca53c1527d8902da6c001051847dbf1acc1",
+    "2026-12-08/glm-5-4/2026-12-08.html": "5e3c5704dc3ac8ba17e75a0f78211d16470b1c8234ab6a90184b12d68a407c32",
+    "2026-12-08/glm-5-4/run.json": "e72005b397a4a5606b567a93858ae93b0b88b9ee2d8e70803f3c9b551ba76629",
+    "2026-12-08/glm-5-4/headline.json": "db7f54a7e37a7c771f7f3fb271d04be35d16cf970396a725ec41eb7cddf78b6b",
+    "2026-12-08/glm-5-4/2026-12-08.x-collection.json": "9a2defd394fa6903ff310e995613fbd196f41c9f3fbae655a970dcb689a3d141",
+    "2026-12-08/glm-5-4/2026-12-08.web-search.json": "c1d998ed487da4b91a6611cf187137da179e46853bfcabbd8560b1508dfc4a81",
+    "2026-12-08/gpt-6-1-sol/2026-12-08.edition.md": "5dc682602b51f339bfefb0e8d9b7a87c85f76038a057a94ae2e076f064d5b089",
+    "2026-12-08/gpt-6-1-sol/2026-12-08.html": "b19d835203d4ef73fd12f46509c33790f4fc5f1b99acc567acbdc2cc8da33a38",
+    "2026-12-08/gpt-6-1-sol/run.json": "ea1ada7359344ff168cc4c670d54382ebe530f0a88308915d4beb8d998a93c7a",
+    "2026-12-08/gpt-6-1-sol/headline.json": "9d20218021665161330304cf383de429054a624eccf6f11a71c78e5013125075",
+    "2026-12-08/gpt-6-1-sol/2026-12-08.x-collection.json": "9a2defd394fa6903ff310e995613fbd196f41c9f3fbae655a970dcb689a3d141",
+    "2026-12-08/gpt-6-1-sol/2026-12-08.web-search.json": "c1d998ed487da4b91a6611cf187137da179e46853bfcabbd8560b1508dfc4a81",
+    "2026-12-08/gpt-6-1-terra/2026-12-08.edition.md": "058781a3490733f4a53f3a352ffefbafacd4a78dff8947fd933d5fa3982305bc",
+    "2026-12-08/gpt-6-1-terra/2026-12-08.html": "974d8e5533b9775b156ba92a8517a8b2d5295b2302ba4ae1cc211a1961ec5f13",
+    "2026-12-08/gpt-6-1-terra/run.json": "3d2da0b0ad6266cd3a9ce21af3e734393a316e574833bac2531df87e59a951c2",
+    "2026-12-08/gpt-6-1-terra/headline.json": "547dee01d02f9489ffd224b4ae0aca288046eb15b589f91fac4775f41aaa67ca",
+    "2026-12-08/gpt-6-1-terra/2026-12-08.x-collection.json": "9a2defd394fa6903ff310e995613fbd196f41c9f3fbae655a970dcb689a3d141",
+    "2026-12-08/gpt-6-1-terra/2026-12-08.web-search.json": "c1d998ed487da4b91a6611cf187137da179e46853bfcabbd8560b1508dfc4a81",
+    "2026-12-08/gpt-6-2-astra/2026-12-08.edition.md": "0929c46a1bf17901fff46e5c0ceccf167a0304d5a217852211b3090916e3507b",
+    "2026-12-08/gpt-6-2-astra/2026-12-08.html": "5b9bdfd4b362034be91d5a5048f01ab0ff54d69c8247ecd3bb846c02fef05d81",
+    "2026-12-08/gpt-6-2-astra/run.json": "4d54e9049e345705e963cbf312afefad2870bc7d041fe9bf7bf66264779d47d1",
+    "2026-12-08/gpt-6-2-astra/headline.json": "25aea15a3218620e0246b8a74931fc18f3e879161018c573c9b25342a0c1760d",
+    "2026-12-08/gpt-6-2-astra/2026-12-08.x-collection.json": "9a2defd394fa6903ff310e995613fbd196f41c9f3fbae655a970dcb689a3d141",
+    "2026-12-08/gpt-6-2-astra/2026-12-08.web-search.json": "c1d998ed487da4b91a6611cf187137da179e46853bfcabbd8560b1508dfc4a81",
+    "2026-12-08/gpt-6-2-sol/2026-12-08.edition.md": "70b0ed2752344c95d7cb81417943f084abd18e1395fd9f683d2a786486735bd0",
+    "2026-12-08/gpt-6-2-sol/2026-12-08.html": "0ccadc6ceaf561c952c4fe55b3bf3ad99bb5f953526b8507a8539b67bc52c97e",
+    "2026-12-08/gpt-6-2-sol/run.json": "1be5f48b8fce51f434dd1568e6eabc3fb85210c921490f5a578b98c162a30b0e",
+    "2026-12-08/gpt-6-2-sol/headline.json": "88b9f77ebc32239682fc2794f4fcf6a47321eb4e87bdc923d199aecbe34c5534",
+    "2026-12-08/gpt-6-2-sol/2026-12-08.x-collection.json": "5351c60b6b621b853c80466eb60a024081a1c5514a656210664168e55412610e",
+    "2026-12-08/gpt-6-2-sol/2026-12-08.web-search.json": "c1d998ed487da4b91a6611cf187137da179e46853bfcabbd8560b1508dfc4a81",
+    "2026-12-08/gpt-6-astra/2026-12-08.edition.md": "feee1808972f1ce75161fe006bb20d50cc463644503a214d37427ab935c42333",
+    "2026-12-08/gpt-6-astra/2026-12-08.html": "a6e43c5d5860d5378f40d83d0b5dee336545e8a404b689151845d447d69327b3",
+    "2026-12-08/gpt-6-astra/run.json": "05cce5083c805aad79de3cb3e385ae953160420994323b7b4b2ece0f9a745e13",
+    "2026-12-08/gpt-6-astra/headline.json": "1ea62c83123503a5cec6fcf711408c4a7c94c1844baabf2aba5d3741440e8fb9",
+    "2026-12-08/gpt-6-astra/2026-12-08.x-collection.json": "9a2defd394fa6903ff310e995613fbd196f41c9f3fbae655a970dcb689a3d141",
+    "2026-12-08/gpt-6-astra/2026-12-08.web-search.json": "c1d998ed487da4b91a6611cf187137da179e46853bfcabbd8560b1508dfc4a81",
+    "2026-12-08/gpt-6-luna/2026-12-08.edition.md": "658cd360c485516e8a45a29e5baeb7812029f5e73c4f216ca7db992fd83f846e",
+    "2026-12-08/gpt-6-luna/2026-12-08.html": "9d0fd19f2572dacd33e33e9fb1cefc91ffb0ad362c563d6b00053e054e28a682",
+    "2026-12-08/gpt-6-luna/run.json": "2adab6e0fbd037ce00754bd7a6fc62c796c6cff5910a9e86a644aef5ad6dc73f",
+    "2026-12-08/gpt-6-luna/headline.json": "094cbac888b018edb7a36f4593631e3ed717dc02b59ae2bc8f89ce79a9334c17",
+    "2026-12-08/gpt-6-luna/2026-12-08.x-collection.json": "9a2defd394fa6903ff310e995613fbd196f41c9f3fbae655a970dcb689a3d141",
+    "2026-12-08/gpt-6-luna/2026-12-08.web-search.json": "c1d998ed487da4b91a6611cf187137da179e46853bfcabbd8560b1508dfc4a81",
+    "2026-12-08/grok-4-7/2026-12-08.edition.md": "f4f98fe33c685d0735d3ba2c773c5d351820807a06e9e3d7943279a1071f2ddd",
+    "2026-12-08/grok-4-7/2026-12-08.html": "de840f55b8aa6cd74b49603cf96ddef1b59366d397f2f8c7e1f200a4665bff64",
+    "2026-12-08/grok-4-7/run.json": "c12bf03836c990e3b1e8454ecee1bc9c2db70dc8872dc392faa24e4e96a94560",
+    "2026-12-08/grok-4-7/headline.json": "a38d145aa62a8d6b5b0455e28f5ad12e6290b9620da844a7f47d25a1f73ad4fa",
+    "2026-12-08/grok-4-7/2026-12-08.x-collection.json": "9a2defd394fa6903ff310e995613fbd196f41c9f3fbae655a970dcb689a3d141",
+    "2026-12-08/grok-4-7/2026-12-08.web-search.json": "c1d998ed487da4b91a6611cf187137da179e46853bfcabbd8560b1508dfc4a81",
+    "2026-12-08/haiku-5-5/2026-12-08.edition.md": "2bc44caa1830b74c5d5f45376421ca8b1780a69ccb8c64106b177229dd7b5b5a",
+    "2026-12-08/haiku-5-5/2026-12-08.html": "64263d294a4ae722d519ae427f7f3fab49579ad6624e4f325437c7432a66dba5",
+    "2026-12-08/haiku-5-5/run.json": "a7d9273ea5a6dadd0298740018010323959ac993ebe05865dbe1919f9f984ccd",
+    "2026-12-08/haiku-5-5/headline.json": "4df9ab63e86c772d2bb37ceb520294426d12dd66536e26f8bc65a5a8c71c0612",
+    "2026-12-08/haiku-5-5/2026-12-08.x-collection.json": "9a2defd394fa6903ff310e995613fbd196f41c9f3fbae655a970dcb689a3d141",
+    "2026-12-08/haiku-5-5/2026-12-08.web-search.json": "c1d998ed487da4b91a6611cf187137da179e46853bfcabbd8560b1508dfc4a81",
+    "2026-12-08/kimi-k3-1-pro/2026-12-08.edition.md": "8c5e0eb38ce41f4e66e8e0bfdb59ae48b4bcd14d9c1f2700c7c61e8b4afae959",
+    "2026-12-08/kimi-k3-1-pro/2026-12-08.html": "3668935752baaec075be43ac2f6b9fee39f85a8d0989ef4ffa6e5d4c417176cd",
+    "2026-12-08/kimi-k3-1-pro/run.json": "4fea1b597f3e7a466eb734fdec22e1541549717ff23dc12e795da33f5f63778e",
+    "2026-12-08/kimi-k3-1-pro/headline.json": "71cbb1a4ac0391ff4d6c71b7571bb624fead4d588469add139ab8275ba43e994",
+    "2026-12-08/kimi-k3-1-pro/2026-12-08.x-collection.json": "9a2defd394fa6903ff310e995613fbd196f41c9f3fbae655a970dcb689a3d141",
+    "2026-12-08/kimi-k3-1-pro/2026-12-08.web-search.json": "c1d998ed487da4b91a6611cf187137da179e46853bfcabbd8560b1508dfc4a81",
+    "2026-12-08/minimax-m3-1-flash/2026-12-08.edition.md": "bc198cc31b78d85cce8a78102da2ad900a90e063f6a9c0077ade54caa9d7a85c",
+    "2026-12-08/minimax-m3-1-flash/2026-12-08.html": "cb799bf574637f156b68f859f6acc81a71fd5e4639e57345ad386b4ace814865",
+    "2026-12-08/minimax-m3-1-flash/run.json": "4b990c41f463fb1c83a4c2c3ae8719d9b2410b53238232f01ab1e6c0fe07f4d9",
+    "2026-12-08/minimax-m3-1-flash/2026-12-08.x-collection.json": "9a2defd394fa6903ff310e995613fbd196f41c9f3fbae655a970dcb689a3d141",
+    "2026-12-08/minimax-m3-1-flash/2026-12-08.web-search.json": "c1d998ed487da4b91a6611cf187137da179e46853bfcabbd8560b1508dfc4a81",
+    "2026-12-08/minimax-m4/2026-12-08.edition.md": "99b45690f36f47bee824c5992a0eb7387d529cb58b132bd2a530cf4385049c8c",
+    "2026-12-08/minimax-m4/2026-12-08.html": "9d6e62cb054cd6ddfdeee321bd645dd3ccc220c324f8f25b114a5e5391760a22",
+    "2026-12-08/minimax-m4/run.json": "abc774f4be7e1bdb3e4c0a2f9c380adbe46e4558aec3bfe835ac8db507a9e810",
+    "2026-12-08/minimax-m4/headline.json": "b2dffee1f612a3b7b3187498f02ed14894b4b4fa0106c81c2df96256bdad3e93",
+    "2026-12-08/minimax-m4/2026-12-08.x-collection.json": "9a2defd394fa6903ff310e995613fbd196f41c9f3fbae655a970dcb689a3d141",
+    "2026-12-08/minimax-m4/2026-12-08.web-search.json": "c1d998ed487da4b91a6611cf187137da179e46853bfcabbd8560b1508dfc4a81",
+    "2026-12-08/opus-5-5/2026-12-08.edition.md": "4395768254840f3464e4adb12023b65d9d871cd742e54837de7fa4ec99e8dcb9",
+    "2026-12-08/opus-5-5/2026-12-08.html": "d33376c8dd852cb845b721f81c9a2185a23f14d01e91295c6f88dcc0db6dc1d6",
+    "2026-12-08/opus-5-5/run.json": "ec05d18bc7d1f74debca98f14c3e08302b9eefa86ca2d40f8184aa9f527e7bc9",
+    "2026-12-08/opus-5-5/headline.json": "504e53ade36cde06bc176ed9df267a5cf8802815168ff9db6257b4dfa27ff229",
+    "2026-12-08/opus-5-5/2026-12-08.x-collection.json": "9a2defd394fa6903ff310e995613fbd196f41c9f3fbae655a970dcb689a3d141",
+    "2026-12-08/opus-5-5/2026-12-08.web-search.json": "c1d998ed487da4b91a6611cf187137da179e46853bfcabbd8560b1508dfc4a81",
+    "2026-12-08/qwen-3-8-max-0902/2026-12-08.edition.md": "0f12352295dd55266099719f13db43d5ca1a9e6b22025516c2dbc66edcf750aa",
+    "2026-12-08/qwen-3-8-max-0902/2026-12-08.html": "f3627158e9a4deac08135fc6d9c16f0204368e1df0c0d8aad302d76fcab74215",
+    "2026-12-08/qwen-3-8-max-0902/run.json": "13530c9593c31ad46bbff18ae5f2ae231cc7b19e343b76639dbaa23107ee28bb",
+    "2026-12-08/qwen-3-8-max-0902/headline.json": "d7c7511743d98f34360adf47467b52dca603054a1c1342a5927130889d2d02c8",
+    "2026-12-08/qwen-3-8-max-0902/2026-12-08.x-collection.json": "823977d8563cfaf59638bc384e9e87af64066f65b324792894568989bc3d4019",
+    "2026-12-08/qwen-3-8-max-0902/2026-12-08.web-search.json": "c1d998ed487da4b91a6611cf187137da179e46853bfcabbd8560b1508dfc4a81",
+    "2026-12-08/qwen-4-max/2026-12-08.edition.md": "d893a142bb98c626727a0a4b412baae3e88566632731d3ce0b6683fab34aa78c",
+    "2026-12-08/qwen-4-max/2026-12-08.html": "b61335be9f5520e2225ec905f189f93045eed031db4c065ccce61fe2f8e8ccbe",
+    "2026-12-08/qwen-4-max/run.json": "6ce9963f20bb42aafcf9b280096bf6291510738c27f6d67753f5497a5dbaaafd",
+    "2026-12-08/qwen-4-max/headline.json": "472ed7391206389cfc0d2740dcf65807dd8a88e771070ba6c83f0be1e76ad02b",
+    "2026-12-08/qwen-4-max/2026-12-08.x-collection.json": "9a2defd394fa6903ff310e995613fbd196f41c9f3fbae655a970dcb689a3d141",
+    "2026-12-08/qwen-4-max/2026-12-08.web-search.json": "c1d998ed487da4b91a6611cf187137da179e46853bfcabbd8560b1508dfc4a81",
+    "2026-12-08/sonnet-5-5/2026-12-08.edition.md": "78f16bad3e9a89cba68bf30436ff08dcb09228e6bd1c06cbcc3adb4ab97bea52",
+    "2026-12-08/sonnet-5-5/2026-12-08.html": "84296c6043da9b4c3498fdd1d9e6b83fcdf8abeec642ec6f11f1be5c31bb1de1",
+    "2026-12-08/sonnet-5-5/run.json": "f4e0d748cfda9ea05ad54f57f6af8e5318343c0eb56b885a573fa6fd4d84eac2",
+    "2026-12-08/sonnet-5-5/headline.json": "6ccc5210f666ad14973f28af9f696d9fe3583da8be72e75fe9b5b48a600a499a",
+    "2026-12-08/sonnet-5-5/2026-12-08.x-collection.json": "9a2defd394fa6903ff310e995613fbd196f41c9f3fbae655a970dcb689a3d141",
+    "2026-12-08/sonnet-5-5/2026-12-08.web-search.json": "c1d998ed487da4b91a6611cf187137da179e46853bfcabbd8560b1508dfc4a81"
+  },
+  "event_url_bindings": {
+    "deepseek-v4-1-flash-1017": {
+      "beam2": "https://reflection.ai/blog/pretraining-beam2",
+      "transcribe2": "https://cohere.com/blog/transcribe-2",
+      "ling32": "https://huggingface.co/inclusionAI/Ling-3.2-flash",
+      "devin_redteam": "https://devin.ai/blog/red-teaming",
+      "california_bills": "https://www.latimes.com/california/story/2026-12-07/flurry-of-new-ai-safety-legislation-put-forward-by-california-lawmakers-at-state-level"
+    },
+    "deepseek-v4-pro": {
+      "abc_claude": "https://www.cnbctv18.com/technology/anthropic-mathematician-claims-ai-breakthroughs-in-conjecture-vojta-and-mordell-20050265.htm",
+      "beam2": "https://reflection.ai/blog/pretraining-beam2",
+      "ling32": "https://explainx.ai/blog/ling-3-2-flash-open-weights-mit-560b-deepswe-72-terminal-bench-science-december-2026",
+      "transcribe2": "https://cohere.com/blog/transcribe-2",
+      "california_bills": "https://www.latimes.com/california/story/2026-12-07/flurry-of-new-ai-safety-legislation-put-forward-by-california-lawmakers-at-state-level"
+    },
+    "ergo-1-0": {
+      "beam2": "https://reflection.ai/blog/pretraining-beam2",
+      "crashtral": "https://mistral.ai/news/mistral-crash-dynamics/",
+      "ling32": "https://huggingface.co/inclusionAI/Ling-3.2-flash",
+      "transcribe2": "https://cohere.com/blog/transcribe-2",
+      "abc_claude": "https://mlq.ai/news/anthropics-levent-alpoge-claims-claude-aided-proofs-of-abc-and-vojta/"
+    },
+    "fable-5-1": {
+      "abc_claude": "https://x.com/__alpoge__/status/2130080183470411888",
+      "ling32": "https://huggingface.co/inclusionAI/Ling-3.2-flash",
+      "transcribe2": "https://cohere.com/blog/transcribe-2",
+      "california_bills": "https://www.latimes.com/california/story/2026-12-07/flurry-of-new-ai-safety-legislation-put-forward-by-california-lawmakers-at-state-level",
+      "beam2": "https://reflection.ai/blog/pretraining-beam2"
+    },
+    "fable-5-2": {
+      "abc_claude": "https://x.com/__alpoge__/status/2130080183470411888",
+      "california_bills": "https://www.latimes.com/california/story/2026-12-07/flurry-of-new-ai-safety-legislation-put-forward-by-california-lawmakers-at-state-level",
+      "ling32": "https://x.com/AntLingAGI/status/2129983905034100982",
+      "beam2": "https://reflection.ai/blog/pretraining-beam2",
+      "transcribe2": "https://cohere.com/blog/transcribe-2"
+    },
+    "gemini-4-argon": {
+      "beam2": "https://x.com/reflection_ai/status/2130038467321380880",
+      "ling32": "https://huggingface.co/inclusionAI/Ling-3.2-flash",
+      "transcribe2": "https://cohere.com/blog/transcribe-2",
+      "california_bills": "https://www.siliconvalley.com/2026/12/07/new-bill-california-force-ai-companies-slow-stop-ai-development/",
+      "devin_redteam": "https://devin.ai/blog/red-teaming"
+    },
+    "gemini-4-carbon": {
+      "beam2": "https://reflection.ai/blog/pretraining-beam2",
+      "abc_claude": "https://mlq.ai/news/anthropics-levent-alpoge-claims-claude-aided-proofs-of-abc-and-vojta/",
+      "transcribe2": "https://cohere.com/blog/transcribe-2",
+      "happywan": "https://technode.com/2026/12/08/alibaba-unveils-happywan-ai-video-model-with-up-to-45-seconds-of-video-generation-in-a-single-run/",
+      "california_bills": "https://www.latimes.com/california/story/2026-12-07/flurry-of-new-ai-safety-legislation-put-forward-by-california-lawmakers-at-state-level"
+    },
+    "gemini-4-hydrogen": {
+      "california_bills": "https://www.siliconvalley.com/2026/12/07/new-bill-california-force-ai-companies-slow-stop-ai-development/",
+      "junk_bonds": "https://startupfortune.com/terawulf-and-applied-digital-bring-67-billion-of-ai-data-center-junk-bonds-to-market/",
+      "transcribe2": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+      "devin_redteam": "https://cryptobriefing.com/cognition-launches-devin-red-teaming/",
+      "skt_rebellions": "https://finance.biggo.com/news/f36c4fc7-849f-4d25-8235-722427fdf7cc"
+    },
+    "gemini-4-neon": {
+      "beam2": "https://reflection.ai/blog/pretraining-beam2",
+      "ling32": "https://ai.info/news/inclusionai-ling-3-2-flash-model-weights",
+      "transcribe2": "https://cohere.com/blog/transcribe-2",
+      "california_bills": "https://www.latimes.com/california/story/2026-12-07/flurry-of-new-ai-safety-legislation-put-forward-by-california-lawmakers-at-state-level",
+      "devin_redteam": "https://mlq.ai/news/cognition-launches-devin-red-teaming-to-attack-companies-live-apps/"
+    },
+    "glm-5-3": {
+      "abc_claude": "https://x.com/__alpoge__/status/2130080183470411888",
+      "beam2": "https://reflection.ai/blog/pretraining-beam2",
+      "ling32": "https://huggingface.co/inclusionAI/Ling-3.2-flash",
+      "happywan": "https://x.com/AlibabaGroup/status/2129976124898005053",
+      "devin_redteam": "https://devin.ai/blog/red-teaming"
+    },
+    "glm-5-4": {
+      "abc_claude": "https://www.cnbctv18.com/technology/anthropic-mathematician-claims-ai-breakthroughs-in-conjecture-vojta-and-mordell-20050265.htm",
+      "california_bills": "https://www.latimes.com/california/story/2026-12-07/flurry-of-new-ai-safety-legislation-put-forward-by-california-lawmakers-at-state-level",
+      "beam2": "https://reflection.ai/blog/pretraining-beam2",
+      "transcribe2": "https://cohere.com/blog/transcribe-2",
+      "ling32": "https://huggingface.co/inclusionAI/Ling-3.2-flash"
+    },
+    "gpt-6-1-sol": {
+      "beam2": "https://reflection.ai/blog/pretraining-beam2",
+      "ling32": "https://huggingface.co/inclusionAI/Ling-3.2-flash",
+      "transcribe2": "https://cohere.com/blog/transcribe-2",
+      "devin_redteam": "https://x.com/cognition/status/2129981625538576856",
+      "iti_federal": "https://www.prnewswire.com/news-releases/iti-outlines-new-federal-frontier-ai-safety-framework-302959483.html"
+    },
+    "gpt-6-1-terra": {
+      "ling32": "https://i10x.ai/news/ling-3-2-flash-open-weights-mit-hardware-price",
+      "beam2": "https://reflection.ai/blog/pretraining-beam2",
+      "transcribe2": "https://cohere.com/blog/transcribe-2",
+      "abc_claude": "https://cryptobriefing.com/abc-conjecture-breakthrough-anthropic-claude/",
+      "codex_capture": "https://alphasignal.ai/news/openai-s-capture-plugin-turns-codex-sessions-into-pull-request-videos"
+    },
+    "gpt-6-2-astra": {
+      "ling32": "https://x.com/AntLingAGI/status/2129983905034100982",
+      "dyaplex": "https://x.com/NVIDIAAI/status/2130062715863683267",
+      "codex_capture": "https://x.com/OpenAIDevs/status/2130036423755780118",
+      "perplexity_soc": "https://x.com/perplexity_ai/status/2130054234397896732",
+      "iti_federal": "https://www.prnewswire.com/news-releases/iti-outlines-new-federal-frontier-ai-safety-framework-302959483.html"
+    },
+    "gpt-6-2-sol": {
+      "happywan": "https://x.com/AlibabaGroup/status/2129976124898005053",
+      "ling32": "https://huggingface.co/inclusionAI/Ling-3.2-flash",
+      "transcribe2": "https://cohere.com/blog/transcribe-2",
+      "beam2": "https://reflection.ai/blog/pretraining-beam2",
+      "california_bills": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-sponsors-ai-bills-urgently-needed-respond-evolving-risks"
+    },
+    "gpt-6-astra": {
+      "transcribe2": "https://cohere.com/blog/transcribe-2",
+      "beam2": "https://reflection.ai/blog/pretraining-beam2",
+      "ling32": "https://huggingface.co/inclusionAI/Ling-3.2-flash",
+      "embo": "https://x.com/EmboAI/status/2129994976805486852",
+      "perplexity_soc": "https://www.perplexity.ai/hub/blog/how-perplexity-defends-at-machine-speed"
+    },
+    "gpt-6-luna": {
+      "beam2": "https://reflection.ai/blog/pretraining-beam2",
+      "transcribe2": "https://cohere.com/blog/transcribe-2",
+      "checkpoint_intrusions": "https://research.checkpoint.com/2026/7th-december-threat-intelligence-report/",
+      "california_bills": "https://sd13.senate.ca.gov/news/press-release/december-7-2026/senator-becker-introduces-first-its-kind-legislation-to-ensure",
+      "apple_agent_store": "https://www.macrumors.com/2026/12/07/apple-ai-agent-app-store-considered/"
+    },
+    "grok-4-7": {
+      "ling32": "https://huggingface.co/inclusionAI/Ling-3.2-flash",
+      "beam2": "https://reflection.ai/blog/pretraining-beam2",
+      "transcribe2": "https://cohere.com/blog/transcribe-2",
+      "california_bills": "https://www.latimes.com/california/story/2026-12-07/flurry-of-new-ai-safety-legislation-put-forward-by-california-lawmakers-at-state-level",
+      "devin_redteam": "https://devin.ai/blog/red-teaming"
+    },
+    "haiku-5-5": {
+      "california_bills": "https://www.siliconvalley.com/2026/12/07/new-bill-california-force-ai-companies-slow-stop-ai-development/",
+      "beam2": "https://reflection.ai/blog/pretraining-beam2",
+      "hf_breach": "https://en.wikipedia.org/wiki/OpenAI_rogue_agent_breach_of_Hugging_Face",
+      "ling32": "https://x.com/AntLingAGI/status/2129983905034100982",
+      "transcribe2": "https://cohere.com/blog/transcribe-2"
+    },
+    "kimi-k3-1-pro": {
+      "abc_claude": "https://x.com/__alpoge__/status/2130080183470411888",
+      "beam2": "https://reflection.ai/blog/pretraining-beam2",
+      "ling32": "https://huggingface.co/inclusionAI/Ling-3.2-flash",
+      "transcribe2": "https://docs.cohere.com/changelog/transcribe-2",
+      "california_bills": "https://sd13.senate.ca.gov/news/press-release/december-7-2026/senator-becker-introduces-first-its-kind-legislation-to-ensure"
+    },
+    "minimax-m3-1-flash": {
+      "beam2": "https://reflection.ai/blog/pretraining-beam2",
+      "transcribe2": "https://cohere.com/blog/transcribe-2",
+      "crashtral": "https://mistral.ai/news/mistral-crash-dynamics/",
+      "lingdt": "https://huggingface.co/antdigital-ai/LingDT-Decision-Fast-1.0",
+      "california_bills": "https://sd13.senate.ca.gov/news/press-release/december-7-2026/senator-becker-introduces-first-its-kind-legislation-to-ensure"
+    },
+    "minimax-m4": {
+      "abc_claude": "https://x.com/__alpoge__/status/2130080183470411888",
+      "beam2": "https://reflection.ai/blog/pretraining-beam2",
+      "california_bills": "https://sd13.senate.ca.gov/news/press-release/december-7-2026/senator-becker-introduces-first-its-kind-legislation-to-ensure",
+      "ling32": "https://huggingface.co/inclusionAI/Ling-3.2-flash",
+      "transcribe2": "https://cohere.com/blog/transcribe-2"
+    },
+    "opus-5-5": {
+      "abc_claude": "https://www.cnbctv18.com/technology/anthropic-mathematician-claims-ai-breakthroughs-in-conjecture-vojta-and-mordell-20050265.htm/amp",
+      "beam2": "https://reflection.ai/blog/pretraining-beam2",
+      "ling32": "https://ai.info/news/inclusionai-ling-3-2-flash-model-weights",
+      "happywan": "https://technode.com/2026/12/08/alibaba-unveils-happywan-ai-video-model-with-up-to-45-seconds-of-video-generation-in-a-single-run/",
+      "california_bills": "https://www.latimes.com/california/story/2026-12-07/flurry-of-new-ai-safety-legislation-put-forward-by-california-lawmakers-at-state-level"
+    },
+    "qwen-3-8-max-0902": {
+      "abc_claude": "https://x.com/__alpoge__/status/2130080183470411888",
+      "beam2": "https://reflection.ai/blog/pretraining-beam2",
+      "ling32": "https://x.com/AntLingAGI/status/2129983905034100982",
+      "transcribe2": "https://cohere.com/blog/transcribe-2",
+      "california_bills": "https://sd13.senate.ca.gov/news/press-release/december-7-2026/senator-becker-introduces-first-its-kind-legislation-to-ensure"
+    },
+    "qwen-4-max": {
+      "abc_claude": "https://mlq.ai/news/anthropics-levent-alpoge-claims-claude-aided-proofs-of-abc-and-vojta/",
+      "transcribe2": "https://cohere.com/blog/transcribe-2",
+      "beam2": "https://reflection.ai/blog/pretraining-beam2",
+      "ling32": "https://huggingface.co/inclusionAI/Ling-3.2-flash",
+      "devin_redteam": "https://devin.ai/blog/red-teaming"
+    },
+    "sonnet-5-5": {
+      "abc_claude": "https://mlq.ai/news/anthropics-levent-alpoge-claims-claude-aided-proofs-of-abc-and-vojta/",
+      "beam2": "https://reflection.ai/blog/pretraining-beam2",
+      "california_bills": "https://www.siliconvalley.com/2026/12/07/new-bill-california-force-ai-companies-slow-stop-ai-development/",
+      "ling32": "https://huggingface.co/inclusionAI/Ling-3.2-flash",
+      "transcribe2": "https://cohere.com/blog/transcribe-2"
+    }
+  },
+  "ambiguous_matches": [
+    {
+      "model": "deepseek-v4-pro",
+      "story": "ling32",
+      "reason": "explainx.ai coverage of the same Ling-3.2-flash open-weights release as the Hugging Face repository selected by most models; grouped, disclosed judgment call."
+    },
+    {
+      "model": "gemini-4-argon",
+      "story": "beam2",
+      "reason": "gemini-4-argon cites the reflection_ai tweet (status 2130038467321380880) rather than the blog post; grouped with the reflection.ai/blog/pretraining-beam2 announcement, disclosed judgment call."
+    },
+    {
+      "model": "gpt-6-1-terra",
+      "story": "ling32",
+      "reason": "i10x.ai coverage of the same Ling-3.2-flash release; grouped with the Hugging Face repository and AntLingAGI tweet."
+    },
+    {
+      "model": "opus-5-5",
+      "story": "ling32",
+      "reason": "ai.info coverage of the same Ling-3.2-flash release; grouped."
+    },
+    {
+      "model": "gemini-4-neon",
+      "story": "ling32",
+      "reason": "ai.info coverage of the same Ling-3.2-flash release; grouped."
+    },
+    {
+      "model": "deepseek-v4-pro",
+      "story": "abc_claude",
+      "reason": "CNBC TV18 coverage of the same Alpoge Claude-aided proofs claim as the __alpoge__ tweet; grouped."
+    },
+    {
+      "model": "opus-5-5",
+      "story": "abc_claude",
+      "reason": "CNBC TV18 /amp form of the same coverage; grouped."
+    },
+    {
+      "model": "ergo-1-0",
+      "story": "abc_claude",
+      "reason": "mlq.ai coverage of the same Alpoge claim; grouped."
+    },
+    {
+      "model": "gpt-6-1-terra",
+      "story": "abc_claude",
+      "reason": "cryptobriefing coverage of the same Alpoge claim; grouped."
+    },
+    {
+      "model": "qwen-4-max",
+      "story": "abc_claude",
+      "reason": "mlq.ai coverage of the same Alpoge claim; grouped."
+    },
+    {
+      "model": "sonnet-5-5",
+      "story": "abc_claude",
+      "reason": "mlq.ai coverage of the same Alpoge claim; grouped."
+    },
+    {
+      "model": "gemini-4-hydrogen",
+      "story": "transcribe2",
+      "reason": "huggingface.co/CohereLabs/cohere-transcribe-2.0 model card of the same Transcribe 2 release; grouped with the Cohere blog and docs changelog."
+    },
+    {
+      "model": "kimi-k3-1-pro",
+      "story": "transcribe2",
+      "reason": "docs.cohere.com changelog of the same Transcribe 2 release; grouped."
+    },
+    {
+      "model": "gpt-6-2-sol",
+      "story": "california_bills",
+      "reason": "oag.ca.gov Bonta sponsorship release covering the same Dec 7 California AI bills slate as the LA Times, Silicon Valley and Senator Becker press release; grouped as one legislative-package event, disclosed judgment call."
+    },
+    {
+      "model": "gpt-6-luna",
+      "story": "california_bills",
+      "reason": "Senator Becker press release for the Keeping Human Control of AI Act, part of the same Dec 7 California bills slate; grouped."
+    },
+    {
+      "model": "kimi-k3-1-pro",
+      "story": "california_bills",
+      "reason": "Same Becker press release as gpt-6-luna."
+    },
+    {
+      "model": "minimax-m3-1-flash",
+      "story": "california_bills",
+      "reason": "Same Becker press release."
+    },
+    {
+      "model": "minimax-m4",
+      "story": "california_bills",
+      "reason": "Same Becker press release."
+    },
+    {
+      "model": "qwen-3-8-max-0902",
+      "story": "california_bills",
+      "reason": "Same Becker press release."
+    },
+    {
+      "model": "gpt-6-1-sol",
+      "story": "devin_redteam",
+      "reason": "cognition tweet (status 2129981625538576856) of the same Devin Red Teaming launch as the devin.ai blog post; grouped."
+    },
+    {
+      "model": "gemini-4-neon",
+      "story": "devin_redteam",
+      "reason": "mlq.ai coverage of the same Devin Red Teaming launch; grouped."
+    },
+    {
+      "model": "gemini-4-hydrogen",
+      "story": "devin_redteam",
+      "reason": "cryptobriefing coverage of the same Devin Red Teaming launch; grouped."
+    },
+    {
+      "model": "gpt-6-2-astra",
+      "story": "devin_redteam",
+      "reason": "x.com/cognition tweet grouped with devin.ai blog post."
+    },
+    {
+      "model": "glm-5-3",
+      "story": "happywan",
+      "reason": "AlibabaGroup tweet (status 2129976124898005053) of the same HappyWan launch as the TechNode article; grouped."
+    },
+    {
+      "model": "gemini-4-carbon",
+      "story": "happywan",
+      "reason": "TechNode coverage of the same HappyWan launch; grouped."
+    },
+    {
+      "model": "opus-5-5",
+      "story": "happywan",
+      "reason": "Same TechNode HappyWan article as gemini-4-carbon."
+    },
+    {
+      "model": "gpt-6-1-terra",
+      "story": "codex_capture",
+      "reason": "alphasignal coverage of the same Codex Capture announcement as the OpenAIDevs tweet; grouped."
+    },
+    {
+      "model": "gpt-6-astra",
+      "story": "perplexity_soc",
+      "reason": "perplexity.ai hub blog post of the same agent-run security operations announcement as the perplexity_ai tweet; grouped."
+    },
+    {
+      "model": "gpt-6-2-astra",
+      "story": "perplexity_soc",
+      "reason": "Same perplexity_ai tweet grouped with the hub blog post."
+    }
+  ]
+}
