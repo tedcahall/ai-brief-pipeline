@@ -1,6 +1,6 @@
 # API Prices — Models in the AI Brief Comparison
 
-**Rate-card date: Tuesday, December 8, 2026 · 26 models · All prices in US dollars per 1 million tokens.**
+**Rate-card date: Wednesday, December 9, 2026 · 28 models · All prices in US dollars per 1 million tokens.**
 
 A readable reference to the saved API pricing used for our model comparisons. Prices describe token categories—not the cost of a finished briefing. For measured run costs, see [token-costs](../token-costs/).
 
@@ -16,6 +16,10 @@ Models are listed alphabetically by their full versioned report IDs. Each distin
 | [amazon-ergo](https://aws.amazon.com/bedrock/pricing/#Amazon_Ergo) | Flex / US CRIS | $1.1 | $3.3 | $0.033 | $1.375 (30m) | 2026-12-02 |
 | [amazon-ergo](https://aws.amazon.com/bedrock/pricing/#Amazon_Ergo) | Batch / Global CRIS | $1 | $3 | $0.03 | $1.25 (30m) | 2026-12-02 |
 | [amazon-ergo](https://aws.amazon.com/bedrock/pricing/#Amazon_Ergo) | Batch / US CRIS | $1.1 | $3.3 | $0.033 | $1.375 (30m) | 2026-12-02 |
+| [beam-1-0](https://openrouter.ai/api/v1/models/reflection/beam-1.0-501b-a23b/endpoints) | OpenRouter / Nebius | $0.25 | $1 | $0.05 | Not separately published | 2026-12-09 |
+| [beam-1-0](https://openrouter.ai/api/v1/models/reflection/beam-1.0-501b-a23b/endpoints) | OpenRouter / CoreWeave | $0.3 | $1 | $0.04 | Not separately published | 2026-12-09 |
+| [beam-1-0](https://openrouter.ai/api/v1/models/reflection/beam-1.0-501b-a23b/endpoints) | OpenRouter / DigitalOcean | $0.4 | $1.2 | $0.04 | Not separately published | 2026-12-09 |
+| [beam-1-0](https://openrouter.ai/api/v1/models/reflection/beam-1.0-501b-a23b/endpoints) | OpenRouter / Together | $0.4 | $1.2 | $0.04 | Not separately published | 2026-12-09 |
 | [deepseek-v4-1-flash-1017](https://api-docs.deepseek.com/quick_start/pricing/) | Peak | $0.3 | $1.2 | $0.006 | — | 2026-10-29 |
 | [deepseek-v4-1-flash-1017](https://api-docs.deepseek.com/quick_start/pricing/) | Off-peak | $0.15 | $0.6 | $0.003 | — | 2026-10-29 |
 | [deepseek-v4-pro](https://api-docs.deepseek.com/quick_start/pricing/) | Peak | $1.32 | $3.96 | $0.044 | — | 2026-10-29 |
@@ -44,6 +48,9 @@ Models are listed alphabetically by their full versioned report IDs. Each distin
 | [grok-4-7](https://docs.x.ai/developers/pricing) | Standard long | $4 | $12 | $1 | — | 2026-10-29 |
 | [haiku-5-5](https://platform.claude.com/docs/en/about-claude/pricing) | Standard short | $0.1 | $0.5 | $0.01 | $0.125 (5m); $0.2 (1h) | 2026-11-08 |
 | [haiku-5-5](https://platform.claude.com/docs/en/about-claude/pricing) | Standard long | $0.5 | $2.5 | $0.05 | $0.625 (5m); $1 (1h) | 2026-11-08 |
+| [inkling-2-small](https://openrouter.ai/api/v1/models/thinkingmachines/inkling-2-small/endpoints) | OpenRouter / Cloudflare | $0.15 | $0.5 | $0.03 | Not separately published | 2026-12-09 |
+| [inkling-2-small](https://openrouter.ai/api/v1/models/thinkingmachines/inkling-2-small/endpoints) | OpenRouter / Fireworks | $0.3 | $1 | $0.03 | Not separately published | 2026-12-09 |
+| [inkling-2-small](https://openrouter.ai/api/v1/models/thinkingmachines/inkling-2-small/endpoints) | OpenRouter / Together | $0.3 | $1 | $0.03 | Not separately published | 2026-12-09 |
 | [kimi-k3-1-pro](https://www.kimi.ai/resources/kimi-k3-1-pro-pricing) | Standard flat | $2 | $10 | $0.2 | $2 (5m); $4 (1h) | 2026-10-29 |
 | [minimax-m3-1-flash](https://www.minimax.io/blog/minimax-m31f) | Direct flat | $0.15 | $0.6 | $0.015 | — | 2026-10-29 |
 | [minimax-m4](https://platform.minimax.io/docs/pricing/overview) | Standard | $0.80 | $3.10 | $0.05 | Not separately published | 2026-12-03 |
@@ -60,6 +67,12 @@ Models are listed alphabetically by their full versioned report IDs. Each distin
 Amazon Ergo added from AWS official pricing. Benchmark results will be published separately; no benchmark result is implied by this pricing entry.
 
 ## Selecting the right rate
+
+- **inkling-2-small:** Use actual serving provider per call. If unknown retain all provider estimates and use maximum calculated cost as disclosed conservative estimate, not observed billing. Recorded charges remain separate. Cache-write pricing is unpublished, not zero.
+
+
+- **beam-1-0:** Select actual serving provider per call. If unknown retain estimates for all four allowed providers, use maximum calculated total as conservative upper estimate, never listed headline price or cheapest provider. Cache-heavy calls can change which provider is most expensive. Recorded charges are separate. Cache-write pricing is unpublished, not zero.
+
 
 - **OpenAI (older models):** Standard short applies to requests with up to 272,000 prompt tokens; Standard long applies above that threshold. The saved card lists Batch/Flex at 0.5×, Fast at 2×, and regional/FedRAMP uplift at 1.1×; these modifiers are not applied in the table.
 - **GPT-6.2 Astra and Sol:** Standard short/long uses the same 272,000-input-token threshold. Batch is 0.5× and Fast 2× Standard. Flex is not listed for these exact models. Ultrafast is 3× through February 28, 2027, then 6× starting March 1, 2027 (Pacific time). Eligible background windows are 30% below Standard for 2 hours and 40% below for 8 hours. Regional and FedRAMP uplifts are each listed as 10%. These modifiers are not applied to the Standard table.
@@ -86,14 +99,17 @@ GPT-6.2 Astra and GPT-6.2 Sol are separate new entries; GPT-6 Astra and GPT-6.1 
 
 ## Freshness and provenance
 
-GLM-5.4 remains a Ted-authorized manual addition using GLM-5.3 proxy rates; today's daily verification covers it as a preserved override, not a verified provider price. The official Z.AI rate card continues to list GLM-5.4 at $1.4 input / $0.26 cached input / $4.4 output per million tokens, identical to the authorized proxy rates; the override is preserved unchanged pending Ted's explicit replacement. Current snapshot: `2026-12-05T081431842141Z/api-pricing.json`; SHA-256: `1c05f5e54f2cf3391087fb7b13c882f35021e7d11592ad47571fb9dee8885d1f` (Argon deprecation condition encoded in the published tier condition; all numeric rates unchanged).
+**Beam and Inkling addition:** Verified provider-specific rates from saved official OpenRouter endpoint responses. Full 29-entry internal card: `2026-12-09T073131846871Z/api-pricing.json`; SHA-256: `56854a1d2146334cd677fd01bbe90f40c0eca9e3f32eb1d15e0a0ec79f5a411d`. All prior model entries are preserved. This targeted addition does not advance the prior daily full-source verification below.
+
+
+GLM-5.4 remains a Ted-authorized manual addition using GLM-5.3 proxy rates; today's daily verification covers it as a preserved override, not a verified provider price. The official Z.AI rate card continues to list GLM-5.4 at $1.4 input / $0.26 cached input / $4.4 output per million tokens, identical to the authorized proxy rates; the override is preserved unchanged pending Ted's explicit replacement. Prior daily-verified snapshot: `2026-12-05T081431842141Z/api-pricing.json`; SHA-256: `1c05f5e54f2cf3391087fb7b13c882f35021e7d11592ad47571fb9dee8885d1f` (Argon deprecation condition encoded in the published tier condition; all numeric rates unchanged).
 
 This document reflects the saved pricing JSON. The daily verification for Tuesday, December 8, 2026 (08:08 UTC) checked all 27 models (26 verified at their official sources plus the preserved GLM-5.4 override) across 19 freshly captured official sources. All numeric rates and applicability conditions were unchanged, so no new bundle was published and the verified card remains the December 5, 2026 snapshot.
 
 - **Daily check:** `2026-12-08T08:08:14.775772+00:00`; status: `unchanged`; 27 models (26 verified, 1 preserved GLM-5.4 override), 19 sources; no numeric rate or condition changes observed; published card unchanged. Prior checks: `2026-12-07T08:06:51.245386+00:00` (unchanged), `2026-12-06T08:07:47.411024+00:00` (unchanged), `2026-12-05T08:14:31.842097+00:00` (changed, condition-only: Gemini 4 Argon deprecation and Carbon auto-routing encoded in the tier condition), `2026-12-04T08:07:32.063353+00:00` (unchanged; Argon deprecation observed), `2026-12-03T15:24:19Z` (unchanged), `2026-12-03T00:25:38Z` (Amazon Ergo added), `2026-12-02T08:04:46.689686+00:00` (unchanged), `2026-12-01T08:02:38.073497+00:00` (changed: Gemini 4 Argon and Gemini 4 Carbon moved from introductory $2/$10/$0.10 to Standard $4/$20/$0.20 per million tokens, implicit caching only, effective December 1, 2026), `2026-11-30T08:05:45.607130+00:00` (unchanged), `2026-11-29T08:03:00.053415+00:00` (unchanged), `2026-11-28T08:02:09.145803+00:00` (condition-only change recording the Carbon introductory end date, matching Argon on `2026-11-21`).
 - **Qwen4 source:** `https://openrouter.ai/api/v1/models/qwen/qwen4-max/endpoints`, re-verified `2026-12-08T08:03:43Z` at $1.425/$4.275/$0.07125/$1.78125 per million tokens.
-- **Current verified snapshot:** `2026-12-05T081431842141Z/api-pricing.json`.
-- **Current verified SHA-256:** `1c05f5e54f2cf3391087fb7b13c882f35021e7d11592ad47571fb9dee8885d1f`.
+- **Prior daily-verified snapshot:** `2026-12-05T081431842141Z/api-pricing.json`.
+- **Prior daily-verified SHA-256:** `1c05f5e54f2cf3391087fb7b13c882f35021e7d11592ad47571fb9dee8885d1f`.
 - **Gemini rates stable post-transition:** the official Google pricing page (captured `2026-12-08T08:03:16Z`) continues to bill Gemini 4 Argon and Gemini 4 Carbon at Standard $4/$20/$0.20 per million tokens; the introductory $2/$10/$0.10 tiers remain only in history.
 
 Model-name links in the table point to the pricing sources recorded in the JSON. Historical run-cost reports retain their original pricing basis; this reference does not retroactively reprice them.

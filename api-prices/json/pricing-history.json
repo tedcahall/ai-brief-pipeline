@@ -1246,18 +1246,306 @@
     "sha256": "1c05f5e54f2cf3391087fb7b13c882f35021e7d11592ad47571fb9dee8885d1f"
    },
    "note": "MiniMax M4 added under explicit user authorization (Telegram 17357). Official MiniMax platform pricing table: $0.80 input / $3.10 output / $0.05 prompt-caching read per 1M tokens; OpenRouter Minimax endpoint publishes identical rates and no separate cache-write price (unknown, not zero)."
+  },
+  {
+   "model": "beam-1-0",
+   "tier": "OpenRouter / Nebius",
+   "first_recorded": "2026-12-09",
+   "last_price_change_observed": null,
+   "updated": "2026-12-09",
+   "rates": {
+    "input_uncached": 0.25,
+    "output": 1.0,
+    "cache_read": 0.05,
+    "cache_write_by_ttl": {}
+   },
+   "changes": [],
+   "first_recorded_evidence": {
+    "snapshot": "2026-12-09T073131846871Z/api-pricing.json",
+    "sha256": "56854a1d2146334cd677fd01bbe90f40c0eca9e3f32eb1d15e0a0ec79f5a411d"
+   },
+   "latest_snapshot_evidence": {
+    "snapshot": "2026-12-09T073131846871Z/api-pricing.json",
+    "sha256": "56854a1d2146334cd677fd01bbe90f40c0eca9e3f32eb1d15e0a0ec79f5a411d"
+   },
+   "condition": {
+    "provider_route": "nebius/fp4",
+    "cache_read_mode": "implicit",
+    "max_context_tokens": 1048576
+   },
+   "source": {
+    "url": "https://openrouter.ai/api/v1/models/reflection/beam-1.0-501b-a23b/endpoints",
+    "retrieved_at": "2026-12-09T07:26:19.062150+00:00",
+    "snapshot": "sources/beam_openrouter.json",
+    "snapshot_truncated": false,
+    "kind": "provider-api",
+    "rate_unit_tokens": 1
+   },
+   "unsupported": {
+    "cache_write": "No separate cache-write price or TTL published by the official OpenRouter endpoint API for these routes; unverified, not zero."
+   },
+   "selection_rule": "Select actual serving provider per call. If unknown retain estimates for all four allowed providers, use maximum calculated total as conservative upper estimate, never listed headline price or cheapest provider. Cache-heavy calls can change which provider is most expensive. Recorded charges are separate.",
+   "model_ref": "openrouter_beam/reflection/beam-1.0-501b-a23b",
+   "canonical_model_id": "reflection/beam-1.0-501b-a23b-20261016"
+  },
+  {
+   "model": "beam-1-0",
+   "tier": "OpenRouter / CoreWeave",
+   "first_recorded": "2026-12-09",
+   "last_price_change_observed": null,
+   "updated": "2026-12-09",
+   "rates": {
+    "input_uncached": 0.3,
+    "output": 1.0,
+    "cache_read": 0.04,
+    "cache_write_by_ttl": {}
+   },
+   "changes": [],
+   "first_recorded_evidence": {
+    "snapshot": "2026-12-09T073131846871Z/api-pricing.json",
+    "sha256": "56854a1d2146334cd677fd01bbe90f40c0eca9e3f32eb1d15e0a0ec79f5a411d"
+   },
+   "latest_snapshot_evidence": {
+    "snapshot": "2026-12-09T073131846871Z/api-pricing.json",
+    "sha256": "56854a1d2146334cd677fd01bbe90f40c0eca9e3f32eb1d15e0a0ec79f5a411d"
+   },
+   "condition": {
+    "provider_route": "coreweave/nvfp4",
+    "cache_read_mode": "implicit",
+    "max_context_tokens": 1048576
+   },
+   "source": {
+    "url": "https://openrouter.ai/api/v1/models/reflection/beam-1.0-501b-a23b/endpoints",
+    "retrieved_at": "2026-12-09T07:26:19.062150+00:00",
+    "snapshot": "sources/beam_openrouter.json",
+    "snapshot_truncated": false,
+    "kind": "provider-api",
+    "rate_unit_tokens": 1
+   },
+   "unsupported": {
+    "cache_write": "No separate cache-write price or TTL published by the official OpenRouter endpoint API for these routes; unverified, not zero."
+   },
+   "selection_rule": "Select actual serving provider per call. If unknown retain estimates for all four allowed providers, use maximum calculated total as conservative upper estimate, never listed headline price or cheapest provider. Cache-heavy calls can change which provider is most expensive. Recorded charges are separate.",
+   "model_ref": "openrouter_beam/reflection/beam-1.0-501b-a23b",
+   "canonical_model_id": "reflection/beam-1.0-501b-a23b-20261016"
+  },
+  {
+   "model": "beam-1-0",
+   "tier": "OpenRouter / DigitalOcean",
+   "first_recorded": "2026-12-09",
+   "last_price_change_observed": null,
+   "updated": "2026-12-09",
+   "rates": {
+    "input_uncached": 0.4,
+    "output": 1.2,
+    "cache_read": 0.04,
+    "cache_write_by_ttl": {}
+   },
+   "changes": [],
+   "first_recorded_evidence": {
+    "snapshot": "2026-12-09T073131846871Z/api-pricing.json",
+    "sha256": "56854a1d2146334cd677fd01bbe90f40c0eca9e3f32eb1d15e0a0ec79f5a411d"
+   },
+   "latest_snapshot_evidence": {
+    "snapshot": "2026-12-09T073131846871Z/api-pricing.json",
+    "sha256": "56854a1d2146334cd677fd01bbe90f40c0eca9e3f32eb1d15e0a0ec79f5a411d"
+   },
+   "condition": {
+    "provider_route": "digitalocean",
+    "cache_read_mode": "implicit",
+    "max_context_tokens": 1048576
+   },
+   "source": {
+    "url": "https://openrouter.ai/api/v1/models/reflection/beam-1.0-501b-a23b/endpoints",
+    "retrieved_at": "2026-12-09T07:26:19.062150+00:00",
+    "snapshot": "sources/beam_openrouter.json",
+    "snapshot_truncated": false,
+    "kind": "provider-api",
+    "rate_unit_tokens": 1
+   },
+   "unsupported": {
+    "cache_write": "No separate cache-write price or TTL published by the official OpenRouter endpoint API for these routes; unverified, not zero."
+   },
+   "selection_rule": "Select actual serving provider per call. If unknown retain estimates for all four allowed providers, use maximum calculated total as conservative upper estimate, never listed headline price or cheapest provider. Cache-heavy calls can change which provider is most expensive. Recorded charges are separate.",
+   "model_ref": "openrouter_beam/reflection/beam-1.0-501b-a23b",
+   "canonical_model_id": "reflection/beam-1.0-501b-a23b-20261016"
+  },
+  {
+   "model": "beam-1-0",
+   "tier": "OpenRouter / Together",
+   "first_recorded": "2026-12-09",
+   "last_price_change_observed": null,
+   "updated": "2026-12-09",
+   "rates": {
+    "input_uncached": 0.4,
+    "output": 1.2,
+    "cache_read": 0.04,
+    "cache_write_by_ttl": {}
+   },
+   "changes": [],
+   "first_recorded_evidence": {
+    "snapshot": "2026-12-09T073131846871Z/api-pricing.json",
+    "sha256": "56854a1d2146334cd677fd01bbe90f40c0eca9e3f32eb1d15e0a0ec79f5a411d"
+   },
+   "latest_snapshot_evidence": {
+    "snapshot": "2026-12-09T073131846871Z/api-pricing.json",
+    "sha256": "56854a1d2146334cd677fd01bbe90f40c0eca9e3f32eb1d15e0a0ec79f5a411d"
+   },
+   "condition": {
+    "provider_route": "together",
+    "cache_read_mode": "implicit",
+    "max_context_tokens": 1048576
+   },
+   "source": {
+    "url": "https://openrouter.ai/api/v1/models/reflection/beam-1.0-501b-a23b/endpoints",
+    "retrieved_at": "2026-12-09T07:26:19.062150+00:00",
+    "snapshot": "sources/beam_openrouter.json",
+    "snapshot_truncated": false,
+    "kind": "provider-api",
+    "rate_unit_tokens": 1
+   },
+   "unsupported": {
+    "cache_write": "No separate cache-write price or TTL published by the official OpenRouter endpoint API for these routes; unverified, not zero."
+   },
+   "selection_rule": "Select actual serving provider per call. If unknown retain estimates for all four allowed providers, use maximum calculated total as conservative upper estimate, never listed headline price or cheapest provider. Cache-heavy calls can change which provider is most expensive. Recorded charges are separate.",
+   "model_ref": "openrouter_beam/reflection/beam-1.0-501b-a23b",
+   "canonical_model_id": "reflection/beam-1.0-501b-a23b-20261016"
+  },
+  {
+   "model": "inkling-2-small",
+   "tier": "OpenRouter / Cloudflare",
+   "first_recorded": "2026-12-09",
+   "last_price_change_observed": null,
+   "updated": "2026-12-09",
+   "rates": {
+    "input_uncached": 0.15,
+    "output": 0.5,
+    "cache_read": 0.03,
+    "cache_write_by_ttl": {}
+   },
+   "changes": [],
+   "first_recorded_evidence": {
+    "snapshot": "2026-12-09T073131846871Z/api-pricing.json",
+    "sha256": "56854a1d2146334cd677fd01bbe90f40c0eca9e3f32eb1d15e0a0ec79f5a411d"
+   },
+   "latest_snapshot_evidence": {
+    "snapshot": "2026-12-09T073131846871Z/api-pricing.json",
+    "sha256": "56854a1d2146334cd677fd01bbe90f40c0eca9e3f32eb1d15e0a0ec79f5a411d"
+   },
+   "condition": {
+    "provider_route": "cloudflare",
+    "cache_read_mode": "implicit",
+    "max_context_tokens": 1048576
+   },
+   "source": {
+    "url": "https://openrouter.ai/api/v1/models/thinkingmachines/inkling-2-small/endpoints",
+    "retrieved_at": "2026-12-09T07:31:31.846871+00:00",
+    "snapshot": "sources/inkling_openrouter.json",
+    "snapshot_truncated": false,
+    "kind": "provider-api",
+    "rate_unit_tokens": 1
+   },
+   "unsupported": {
+    "cache_write": "No separate cache-write price or TTL published in the official OpenRouter endpoint API for these routes; unverified, not zero."
+   },
+   "selection_rule": "Use actual serving provider per call. If unknown retain all provider estimates and use maximum calculated cost as disclosed conservative estimate, not observed billing. Recorded charges remain separate.",
+   "model_ref": "openrouter_inkling/thinkingmachines/inkling-2-small",
+   "canonical_model_id": "thinkingmachines/inkling-2-small-20261107"
+  },
+  {
+   "model": "inkling-2-small",
+   "tier": "OpenRouter / Fireworks",
+   "first_recorded": "2026-12-09",
+   "last_price_change_observed": null,
+   "updated": "2026-12-09",
+   "rates": {
+    "input_uncached": 0.3,
+    "output": 1.0,
+    "cache_read": 0.03,
+    "cache_write_by_ttl": {}
+   },
+   "changes": [],
+   "first_recorded_evidence": {
+    "snapshot": "2026-12-09T073131846871Z/api-pricing.json",
+    "sha256": "56854a1d2146334cd677fd01bbe90f40c0eca9e3f32eb1d15e0a0ec79f5a411d"
+   },
+   "latest_snapshot_evidence": {
+    "snapshot": "2026-12-09T073131846871Z/api-pricing.json",
+    "sha256": "56854a1d2146334cd677fd01bbe90f40c0eca9e3f32eb1d15e0a0ec79f5a411d"
+   },
+   "condition": {
+    "provider_route": "fireworks",
+    "cache_read_mode": "implicit",
+    "max_context_tokens": 1048576
+   },
+   "source": {
+    "url": "https://openrouter.ai/api/v1/models/thinkingmachines/inkling-2-small/endpoints",
+    "retrieved_at": "2026-12-09T07:31:31.846871+00:00",
+    "snapshot": "sources/inkling_openrouter.json",
+    "snapshot_truncated": false,
+    "kind": "provider-api",
+    "rate_unit_tokens": 1
+   },
+   "unsupported": {
+    "cache_write": "No separate cache-write price or TTL published in the official OpenRouter endpoint API for these routes; unverified, not zero."
+   },
+   "selection_rule": "Use actual serving provider per call. If unknown retain all provider estimates and use maximum calculated cost as disclosed conservative estimate, not observed billing. Recorded charges remain separate.",
+   "model_ref": "openrouter_inkling/thinkingmachines/inkling-2-small",
+   "canonical_model_id": "thinkingmachines/inkling-2-small-20261107"
+  },
+  {
+   "model": "inkling-2-small",
+   "tier": "OpenRouter / Together",
+   "first_recorded": "2026-12-09",
+   "last_price_change_observed": null,
+   "updated": "2026-12-09",
+   "rates": {
+    "input_uncached": 0.3,
+    "output": 1.0,
+    "cache_read": 0.03,
+    "cache_write_by_ttl": {}
+   },
+   "changes": [],
+   "first_recorded_evidence": {
+    "snapshot": "2026-12-09T073131846871Z/api-pricing.json",
+    "sha256": "56854a1d2146334cd677fd01bbe90f40c0eca9e3f32eb1d15e0a0ec79f5a411d"
+   },
+   "latest_snapshot_evidence": {
+    "snapshot": "2026-12-09T073131846871Z/api-pricing.json",
+    "sha256": "56854a1d2146334cd677fd01bbe90f40c0eca9e3f32eb1d15e0a0ec79f5a411d"
+   },
+   "condition": {
+    "provider_route": "together",
+    "cache_read_mode": "implicit",
+    "max_context_tokens": 1048576
+   },
+   "source": {
+    "url": "https://openrouter.ai/api/v1/models/thinkingmachines/inkling-2-small/endpoints",
+    "retrieved_at": "2026-12-09T07:31:31.846871+00:00",
+    "snapshot": "sources/inkling_openrouter.json",
+    "snapshot_truncated": false,
+    "kind": "provider-api",
+    "rate_unit_tokens": 1
+   },
+   "unsupported": {
+    "cache_write": "No separate cache-write price or TTL published in the official OpenRouter endpoint API for these routes; unverified, not zero."
+   },
+   "selection_rule": "Use actual serving provider per call. If unknown retain all provider estimates and use maximum calculated cost as disclosed conservative estimate, not observed billing. Recorded charges remain separate.",
+   "model_ref": "openrouter_inkling/thinkingmachines/inkling-2-small",
+   "canonical_model_id": "thinkingmachines/inkling-2-small-20261107"
   }
  ],
  "last_model_addition": {
   "models": [
-   "minimax-m4"
+   "beam-1-0",
+   "inkling-2-small"
   ],
-  "checked_at": "2026-12-04T00:02:33.706301+00:00",
-  "source": "https://platform.minimax.io/docs/pricing/overview",
-  "snapshot_evidence": {
-   "snapshot": "2026-12-04T000248383336Z/api-pricing.json",
-   "sha256": "a6091357f41cccb85827f904b3238aff9672746a2a2fa5cfa43f45ec56d99614"
-  }
+  "date": "2026-12-09",
+  "evidence": {
+   "snapshot": "2026-12-09T073131846871Z/api-pricing.json",
+   "sha256": "56854a1d2146334cd677fd01bbe90f40c0eca9e3f32eb1d15e0a0ec79f5a411d"
+  },
+  "note": "New provider-specific entries; prior rows and daily verification unchanged."
  },
  "last_manual_addition": {
   "model": "glm-5-4",
