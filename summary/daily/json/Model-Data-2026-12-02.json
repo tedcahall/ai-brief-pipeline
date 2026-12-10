@@ -360,6 +360,7 @@
       },
       "missing": {},
       "provenance": {
+        "cost_correction": "Canonical pricing identity resolved from saved usage audit; no telemetry or run selection changed.",
         "cost_method": "historical selected API-equivalent estimate, upper bound when ranged",
         "elapsed_note": "Worker-reported elapsed counter from run.json.",
         "verbosity": {
@@ -908,7 +909,7 @@
     },
     {
       "path": "token-costs/json/Usage-and-Cost-2026-12-02.audit.json",
-      "sha256": "3ab5aae5f060c807d2704dca79a80d8e506d2c83240e40651d7593541faf14fb"
+      "sha256": "a2638bebb620dc8bf00f2da33157150c8caa18c2277b7419cfb2f96dcc7e2202"
     }
   ],
   "status": "accepted"

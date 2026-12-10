@@ -63,7 +63,7 @@
     "2026-11-29": "4c8b79b8055bc4f5dc85f98f738b6ed617565e99bdff5d988667c755de86888a",
     "2026-11-30": "5253bfe2449804c709ee1100ff6d9b628a2f5ce924b2011980049d4e2d0be870",
     "2026-12-01": "7f2b1b2f1b1a4d527a3aed87bbe60cb47ca53d846466cc3cbf7bb3c8a70377e5",
-    "2026-12-02": "85fc67161802a9eff3d3376d68cb3cce4fd76c31da6cf5f60825300b54f62cfc"
+    "2026-12-02": "002aae97f036d2bc746e3a2020ea0c17c69ad2991646c6b6adcd4f8ec28ef988"
   },
   "judging_status": "complete",
   "metrics": {
@@ -6257,6 +6257,11 @@
       "input_hash": "c4d84a766b90222b874b87a24adfae9c5ffb8e2b49004d6a63ef060954fd9591",
       "previous_sha256": "510c2660fa9b811b11856e4e2af4ff7a9bf33e4659caa224f4836183e5d58a5c",
       "reason": "source-completion"
+    },
+    {
+      "input_hash": "1a0471b17f09f30394738bf0e88e677f8bf0defe38cb400418535f5b3335da7e",
+      "previous_sha256": "2c6401f62bb9f6f7ef4ef93fb6001f14a2702907584f6fbae2a6feb966e8f19c",
+      "reason": "GLM-5.4 saved-cost correction: resolve duplicate identity, propagate numeric costs and ECPTS"
     }
   ],
   "schema_version": 1,

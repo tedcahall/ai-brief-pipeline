@@ -8,7 +8,7 @@
 | gpt-6-astra | 1,790,254 | $3.27 | 116,863 | 8,751 | 1,664,640 | 0 | 05:31:45 | 21 |
 | beam-1-0 | 2,016,022 | $0.13 | 57,392 | 16,438 | 1,942,192 | 0 | 07:35:05 | 49 |
 | gpt-6-1-terra | 2,249,921 | $0.24 | 93,051 | 8,518 | 2,148,352 | 0 | 05:43:52 | 31 |
-| glm-5-4 | 2,380,361 | $1.35 (handoff-card estimate) | 124,651 | 18,014 | 2,237,696 | 0 | 07:12:45 | 30 |
+| glm-5-4 | 2,380,361 | $0.84 | 124,651 | 18,014 | 2,237,696 | 0 | 07:12:45 | 30 |
 | gemini-4-neon | 2,431,387 | $1.58 | 180,933 | 46,919 | 2,203,535 | 0 | 07:04:45 | 25 |
 | sonnet-5-5 | 2,784,057 | $1.08 | 52 | 22,202 | 2,611,871 | 149,932 | 06:42:00 | 26 |
 | gpt-6-1-sol | 3,315,273 | $0.79 | 156,065 | 15,912 | 3,143,296 | 0 | 05:36:30 | 28 |
@@ -89,7 +89,7 @@ Qwen 3.8 Max 0902 uses the higher regional estimate (Singapore/International vs 
 GPT-6.2 Astra and GPT-6.2 Sol are priced from the verified snapshot (canonical keys gpt-6.2-astra and gpt-6.2-sol), with Standard short tiers at or below 272,000 prompt tokens per request and Standard long above; 30m/12h cache-write distinctions are preserved and neither predecessor pricing is substituted.
 Gemini 4 Neon is priced from the verified snapshot (canonical key gemini-4-neon): Standard $3 input / $15 output including thinking / $0.15 implicit cache read per million tokens. Explicit caching is unsupported; the empty cache-write map is not a zero price. No Batch/Flex/Priority rates are substituted for Standard usage.
 Gemini 4 Argon and Gemini 4 Carbon use the current Standard rates effective December 1, 2026 from the verified snapshot (introductory rates ended November 30, 2026). Both resolve to a single Standard value this date. Argon is deprecated from December 15, 2026 with automatic routing to Carbon at Carbon rates; this run pre-dates that change.
-GLM-5.4: the collector reports an ambiguous pricing identity because the card carries both a stale glm-5.4 key and the pinned glm-5-4 OpenRouter entry, so this finalizer computed the estimate directly from the Ted-approved pinned handoff basis ($1.40 input / $4.40 output / $0.26 implicit cache read per million tokens; no separate cache-write rate, zero cache-write tokens recorded): 124,651 x 1.40 + 18,014 x 4.40 + 2,237,696 x 0.26 per million tokens = $0.8356, exactly matching the recorded OpenRouter charge of $0.8356. The method and inputs are disclosed here and in the audit.
+GLM-5.4 correction: canonical pricing resolved; saved token usage gives $0.8356. Input $1.40, output $4.40, cached input $0.26 per million tokens; zero cache-write tokens. Source: https://docs.z.ai/guides/overview/pricing . Raw historical collector evidence is preserved; corrected selected-row JSON drives summaries. This is a retrospective estimate using the currently verified rate card, not a claim that a new source check occurred on the run date.
 Amazon Ergo 1.0 (ergo-1-0) is priced from the Ted-approved OpenRouter Amazon Bedrock basis (Global $1 input / $3 output / $0.03 implicit cache read; US $1.10 / $3.30 / $0.033 per million tokens), with 278,785 cache-write tokens priced at Amazon's official published 30m cache-write rates ($1.25/M Global, $1.375/M US) per Ted's confirmation. The serving tier is not determinable from usage, so the API-equivalent estimate is a two-bound range ($0.9844 Global to $1.0829 US); the conservative upper bound is displayed and the recorded OpenRouter charge of $0.9844 matches the Global bound. The separate web-search charge ($0.01/request when billed) is not applied without billed usage.
 Reflection Beam 1.0 (beam-1-0) is priced from the verified 2026-12-09 card (key beam-1-0) across its four serving-provider tiers (Nebius $0.25/$1/$0.05; CoreWeave $0.30/$1/$0.04; DigitalOcean and Together $0.40/$1.20/$0.04 per million tokens). The serving provider is not determinable from usage, so the disclosed conservative estimate is the maximum calculated cost ($0.1323), not observed billing; the recorded OpenRouter charge is $0.1113. Cache-write is unpublished, not zero; zero cache-write tokens were recorded.
 Inkling 2 Small (inkling-2-small) is priced from the verified 2026-12-09 card (key inkling-2-small) across its serving-provider tiers (Cloudflare $0.15/$0.50/$0.03; Together and Fireworks $0.30/$1.00/$0.03 per million tokens). The serving provider is not determinable from usage, so the disclosed conservative estimate is the maximum calculated cost ($0.1958); the recorded OpenRouter charge is $0.1621. Cache-write is unpublished, not zero; zero cache-write tokens were recorded.
@@ -101,12 +101,11 @@ Inkling 2 Small (inkling-2-small) is priced from the verified 2026-12-09 card (k
 Primary tables contain the exact coordinator-attempted run for each of the 28 final HTML editions, bound by terminal-record session ID, not latest-by-name. The final-edition token usage table is sorted by total tokens, fewest to most, with alphabetical ties and unavailable totals last.
 The 28 collected final runs bind one-to-one to the coordinator-selected final editions. Pricing matches the unique model identity independently of routing prefixes and authentication profiles. Execution transport determines billing separately. Hydrogen and Neon Standard rates include thinking; Haiku tiers are resolved per request including cache tokens. Ergo, Beam and Inkling tier selection is not determinable from usage; bounds are disclosed rather than assuming the cheapest served tier.
 Collector generated: 2026-12-10T07:42:20-05:00. Pricing source: pricing/2026-12-09T133500000000Z/api-pricing.json, as of 2026-12-09; earlier-date fallback: True. Pricing verification: {'status': 'passed', 'files_checked': 22, 'mismatched': [], 'verification_checks': 'passed'}. These are historical saved rates, not independently refreshed current rates.
-Available-telemetry API-equivalent subtotal (all 28 final editions; single-tier estimates, the disclosed GLM-5.4 handoff-card estimate, and tier-indeterminate models at their disclosed upper bounds): $52.12. Recorded OpenRouter charges for the final editions: $9.79. Pricing snapshot age at report date: 1 day(s). Hash verification checks saved-file integrity; the separate daily check verifies source rates.
+Available-telemetry API-equivalent subtotal (all 28 final editions; single-tier estimates, the disclosed GLM-5.4 handoff-card estimate, and tier-indeterminate models at their disclosed upper bounds): $52.12 Recorded OpenRouter charges for the final editions: $9.79. Pricing snapshot age at report date: 1 day(s). Hash verification checks saved-file integrity; the separate daily check verifies source rates.
 
 ## Collector diagnostics
 
 - Amazon Ergo 1.0 (2026-12-10T07:17:58-05:00): tier not determinable from usage (OpenRouter / amazon-bedrock/global / OpenRouter / amazon-bedrock/us)
-- GLM-5.4 (2026-12-10T07:12:45-05:00): no unique route-independent pricing identity for openrouter_eich/z-ai/glm-5.4@openrouter_eich:manual
 - Gemini 4 Argon (2026-12-10T06:06:11-05:00): tier not determinable from usage (Standard)
 - Gemini 4 Carbon (2026-12-10T06:26:44-05:00): tier not determinable from usage (Standard)
 - Inkling 2 Small (2026-12-10T07:27:06-05:00): tier not determinable from usage (OpenRouter / Cloudflare / OpenRouter / Fireworks / OpenRouter / Together)
@@ -119,7 +118,6 @@ Available-telemetry API-equivalent subtotal (all 28 final editions; single-tier 
 Pricing JSON: `/home/openclaw/.openclaw/workspace/briefs/model-tests/pricing/2026-12-09T133500000000Z/api-pricing.json`. Each model references a source ID with URL, retrieval timestamp and saved source snapshot.
 
 - gemini-4-carbon: [gemini-4-carbon](https://aistudio.google.com/docs/pricing)
-- glm-5-4: [glm-5-4 (handoff)](None)
 - gemini-4-argon: [gemini-4-argon](https://aistudio.google.com/docs/pricing)
 - opus-5-5: [claude-opus-5-5](https://platform.claude.com/docs/en/models/opus-5-5/overview)
 - fable-5-1: [claude-fable-5-1](https://platform.claude.com/docs/en/about-claude/pricing)
@@ -153,3 +151,5 @@ Pricing JSON: `/home/openclaw/.openclaw/workspace/briefs/model-tests/pricing/202
 - Companion selection/totals audit: `Usage-and-Cost-2026-12-10.audit.json`.
 - Collection reads usage/metadata only. No runs, retries, newsletter sends or production changes.
 
+
+Correction: selected-row JSON, displayed API costs and totals now agree. Available regional bounds use the conservative high estimate; unavailable values are not zero. Original collector evidence is retained in the audit source and the GLM correction record.

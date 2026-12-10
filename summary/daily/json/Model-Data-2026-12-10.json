@@ -423,20 +423,18 @@
         "run_id": "cron-request.8bf76f92-457c-4174-b664-46ba514820ac"
       },
       "metrics": {
-        "api_cost": null,
+        "api_cost": "0.8356",
         "consensus_score": "82",
-        "ecpts": null,
+        "ecpts": "35.10391911142889670936467200",
         "elapsed_seconds": "274",
         "pulse_judge_score": "3.2",
         "pulse_words": "99",
         "story_words": "307",
         "total_tokens": "2380361"
       },
-      "missing": {
-        "api_cost": "measurement unavailable in accepted source",
-        "ecpts": "measurement unavailable in accepted source"
-      },
+      "missing": {},
       "provenance": {
+        "cost_correction": "Canonical pricing identity resolved from saved usage audit; no telemetry or run selection changed.",
         "cost_method": "historical selected API-equivalent estimate, upper bound when ranged",
         "elapsed_note": "Worker-reported elapsed counter from run.json (minutes and seconds fields combined).",
         "verbosity": {
@@ -1059,7 +1057,7 @@
     },
     {
       "path": "token-costs/json/Usage-and-Cost-2026-12-10.audit.json",
-      "sha256": "79bce31ad3a2f46915b0b5d4f45867340dd5635a304cea16dd6dc0141ea846ff"
+      "sha256": "3a15c135c19985f3c04fca2d334b41ff3128a01e508a7f0bdc1c7805dfb02670"
     }
   ],
   "status": "accepted"

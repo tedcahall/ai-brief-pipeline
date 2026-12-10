@@ -1,6 +1,6 @@
 {
   "as_of": "2026-12-05",
-  "base_measurement_hash": "ebbce1df57973396c44aac31a80cdffc3a881573c10dbc30c44be7499ef93749",
+  "base_measurement_hash": "ea40cf0cf8ead891f13f8906e70b9303436e95464afbf5626fa8a182d27077db",
   "calculation_version": 1,
   "dates": [
     "2026-12-05",
@@ -17,10 +17,10 @@
     "2026-11-29": "4c8b79b8055bc4f5dc85f98f738b6ed617565e99bdff5d988667c755de86888a",
     "2026-11-30": "5253bfe2449804c709ee1100ff6d9b628a2f5ce924b2011980049d4e2d0be870",
     "2026-12-01": "7f2b1b2f1b1a4d527a3aed87bbe60cb47ca53d846466cc3cbf7bb3c8a70377e5",
-    "2026-12-02": "85fc67161802a9eff3d3376d68cb3cce4fd76c31da6cf5f60825300b54f62cfc",
-    "2026-12-03": "7f64b5915ad1e14d9551ab6d008e80097b7f4c8742da4bbacdaebdec81a0bb63",
-    "2026-12-04": "937ff4b310788d7472bd7a496bac5c02b5b46cb002059fda970252ea44328164",
-    "2026-12-05": "7ffb8b4c1cbad8136b90aaa8aef7a7ef78b156d4f7fa22ab39c83e20e94d1151"
+    "2026-12-02": "002aae97f036d2bc746e3a2020ea0c17c69ad2991646c6b6adcd4f8ec28ef988",
+    "2026-12-03": "9d4ffbbe2d4cb038e4e2fe6fb7c4c0d9c9592ed775b48abc29c95c48c1fd624c",
+    "2026-12-04": "99c9606ea404ee63816439ab8f7d69a65d6c467be26e426b5f3f2080546c7864",
+    "2026-12-05": "98184dad65e52d0f40b2af1333304295f2b770ab6ec417e837b326e182cbb89e"
   },
   "judging_status": "complete",
   "metrics": {
@@ -181,16 +181,16 @@
         "sd": null
       },
       "glm-5-4": {
-        "avg": "1.00115",
+        "avg": "0.86325",
         "days": {
           "2026-12-02": "0.7929",
           "2026-12-03": "1.2094",
-          "2026-12-04": null,
-          "2026-12-05": null
+          "2026-12-04": "0.61",
+          "2026-12-05": "0.8407"
         },
         "high": "1.2094",
-        "low": "0.7929",
-        "n": 2,
+        "low": "0.61",
+        "n": 4,
         "sd": null
       },
       "gpt-6-1-sol": {
@@ -991,16 +991,16 @@
         "sd": null
       },
       "glm-5-4": {
-        "avg": "34.22768977880464455886913067",
+        "avg": "35.15035812544860479138165746",
         "days": {
           "2026-12-02": "35.32424439797312167596142623",
           "2026-12-03": "33.54498422880930006534809231",
-          "2026-12-04": null,
-          "2026-12-05": null
+          "2026-12-04": "37.23015007412461846725303136",
+          "2026-12-05": "36.00252493026036416209230042"
         },
-        "high": "35.32424439797312167596142623",
+        "high": "37.23015007412461846725303136",
         "low": "33.54498422880930006534809231",
-        "n": 2,
+        "n": 4,
         "sd": null
       },
       "gpt-6-1-sol": {
@@ -3360,6 +3360,11 @@
       "input_hash": "8cd655eae4629c382a1cfc8ed8b8982dcdd7864cb8f953b55652e762a3b63996",
       "previous_sha256": "e537f1f85ed49ddb883ceedc1bf20336ee23b6629eed5e38d3a53a2ecd3d0335",
       "reason": "source-completion"
+    },
+    {
+      "input_hash": "207036dacce81a99e2799efbc438f9a8527331794e235b5a96b56ce6fbc652ed",
+      "previous_sha256": "187749ef23941f908c149e4d2052214d54faf35b603df550b2b9c18d8fe21d67",
+      "reason": "GLM-5.4 saved-cost correction: resolve duplicate identity, propagate numeric costs and ECPTS"
     }
   ],
   "schema_version": 1,

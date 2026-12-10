@@ -810,26 +810,25 @@
       },
       "cron_usage_check": "exact",
       "model_ref": "openrouter_eich/z-ai/glm-5.4",
-      "pricing_key": null,
-      "pricing_source_url": null,
-      "api_equivalent_usd": null,
+      "pricing_key": "glm-5-4",
+      "pricing_source_url": "https://openrouter.ai/api/v1/models/z-ai/glm-5.4/endpoints",
+      "api_equivalent_usd": 1.2394,
       "api_equivalent_range_usd": null,
-      "tiers_used": {},
+      "tiers_used": {
+        "OpenRouter / Z.AI": 37
+      },
       "openrouter_billed_usd": 1.2394,
       "openrouter_billed_calls": "37/37",
-      "gaps": [
-        "no unique route-independent pricing identity for openrouter_eich/z-ai/glm-5.4"
-      ],
+      "gaps": [],
       "model_ref_source": "run.json expected_model",
       "pricing_match": {
         "identity": "glm-5.4",
         "method": "route-independent-model-id",
-        "status": "ambiguous",
+        "status": "matched",
         "candidates": [
-          "glm-5.4",
           "glm-5-4"
         ],
-        "key": null
+        "key": "glm-5-4"
       }
     },
     {
@@ -1477,9 +1476,9 @@
     "cache_read": 156722276,
     "cache_write": 1419656
   },
-  "api_estimate_total": 52.761300000000006,
+  "api_estimate_total": 52.7613,
   "glm54_estimate": {
-    "method": "finalizer-computed from pinned handoff card pricing/2026-12-02T114658368042Z key glm-5-4",
+    "method": "Resolved canonical rate card; exact saved token counters",
     "rates_usd_per_million": {
       "input": 1.4,
       "output": 4.4,
@@ -1530,5 +1529,70 @@
     "gemini-4-hydrogen": "127df323-bcf4-4a20-aa5a-bd618e7b261f",
     "qwen-3-8-max-0902": "7e16feca-5181-4e04-a237-b152473d43c5",
     "minimax-m4": "11236b83-535e-42ea-9e1f-3f17b36abc27"
+  },
+  "glm54_cost_correction": {
+    "original_row": {
+      "display_name": "glm-5-4",
+      "job": "GLM-5.4",
+      "job_id": "a4612b77-67ce-421e-986d-b495ed39d511",
+      "slug": "glm-5-4",
+      "role": "comparison",
+      "run_at": "2026-12-06T07:32:17-05:00",
+      "duration_s": 263,
+      "status": "ok",
+      "completion_status": "succeeded",
+      "session_id": "72635253-a7ad-45c0-a01a-c205d06ed45e",
+      "provider": "openrouter_eich",
+      "model": "z-ai/glm-5.4",
+      "route": "openrouter",
+      "billing": "billed",
+      "source": "openclaw-agent.sqlite transcript_events (per assistant message)",
+      "api_calls": 37,
+      "usage": {
+        "input_uncached": 150802,
+        "output": 20403,
+        "cache_read": 3609600,
+        "cache_write": 0
+      },
+      "reasoning_tokens": 4510,
+      "cron_usage": {
+        "input_uncached": 150802,
+        "output": 20403,
+        "cache_read": 3609600,
+        "cache_write": 0
+      },
+      "cron_usage_check": "exact",
+      "model_ref": "openrouter_eich/z-ai/glm-5.4",
+      "pricing_key": null,
+      "pricing_source_url": null,
+      "api_equivalent_usd": null,
+      "api_equivalent_range_usd": null,
+      "tiers_used": {},
+      "openrouter_billed_usd": 1.2394,
+      "openrouter_billed_calls": "37/37",
+      "gaps": [
+        "no unique route-independent pricing identity for openrouter_eich/z-ai/glm-5.4"
+      ],
+      "model_ref_source": "run.json expected_model",
+      "pricing_match": {
+        "identity": "glm-5.4",
+        "method": "route-independent-model-id",
+        "status": "ambiguous",
+        "candidates": [
+          "glm-5.4",
+          "glm-5-4"
+        ],
+        "key": null
+      }
+    },
+    "pricing_file": "/home/openclaw/.openclaw/workspace/briefs/model-tests/pricing/2026-12-10T223504100602Z/api-pricing.json",
+    "pricing_verification": {
+      "status": "passed",
+      "files_checked": 24,
+      "mismatched": [],
+      "verification_checks": "passed"
+    },
+    "method": "Exact saved counters; canonical identity resolves duplicate legacy alias; descriptive metadata does not create price tiers. Retrospective estimate at the currently verified rates; original historical source evidence preserved.",
+    "unrounded_usd": "1.239392"
   }
 }

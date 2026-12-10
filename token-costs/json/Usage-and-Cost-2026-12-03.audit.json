@@ -146,20 +146,15 @@
       "cron_usage_check": "exact",
       "model_ref": "openrouter_eich/z-ai/glm-5.4",
       "pricing_key": "glm-5-4",
-      "pricing_source_url": null,
-      "api_equivalent_usd": null,
-      "api_equivalent_range_usd": {
-        "low": 1.2094,
-        "high": 1.2094
-      },
+      "pricing_source_url": "https://openrouter.ai/api/v1/models/z-ai/glm-5.4/endpoints",
+      "api_equivalent_usd": 1.2094,
+      "api_equivalent_range_usd": null,
       "tiers_used": {
         "OpenRouter / Z.AI": 35
       },
       "openrouter_billed_usd": 1.2094,
       "openrouter_billed_calls": "35/35",
-      "gaps": [
-        "tier not determinable from usage (OpenRouter / Z.AI)"
-      ],
+      "gaps": [],
       "model_ref_source": "run.json expected_model",
       "pricing_match": {
         "identity": "glm-5.4",
@@ -1489,5 +1484,74 @@
     "reason": "User-authorized Ergo AWS cache-write applicability and consistent inclusion of valid regional estimates in totals",
     "pricing_snapshot": "/home/openclaw/.openclaw/workspace/briefs/model-tests/pricing/2026-12-03T152419042376Z/api-pricing.json",
     "pricing_sha256": "194421c0e298a072dc77078e3cd2db440aa5bba52cb85f7276baf98209830d77"
+  },
+  "glm54_cost_correction": {
+    "original_row": {
+      "display_name": "glm-5-4",
+      "job": "GLM-5.4",
+      "job_id": "a4612b77-67ce-421e-986d-b495ed39d511",
+      "slug": "glm-5-4",
+      "role": "comparison",
+      "run_at": "2026-12-03T07:47:29-05:00",
+      "duration_s": 445,
+      "status": "ok",
+      "completion_status": "succeeded",
+      "session_id": "fab8eb2e-6cc1-41fe-9e34-ec24b8bb4357",
+      "provider": "openrouter_eich",
+      "model": "z-ai/glm-5.4",
+      "route": "openrouter",
+      "billing": "billed",
+      "source": "openclaw-agent.sqlite transcript_events (per assistant message)",
+      "api_calls": 35,
+      "usage": {
+        "input_uncached": 166259,
+        "output": 19913,
+        "cache_read": 3419136,
+        "cache_write": 0
+      },
+      "reasoning_tokens": 4958,
+      "cron_usage": {
+        "input_uncached": 166259,
+        "output": 19913,
+        "cache_read": 3419136,
+        "cache_write": 0
+      },
+      "cron_usage_check": "exact",
+      "model_ref": "openrouter_eich/z-ai/glm-5.4",
+      "pricing_key": "glm-5-4",
+      "pricing_source_url": null,
+      "api_equivalent_usd": null,
+      "api_equivalent_range_usd": {
+        "low": 1.2094,
+        "high": 1.2094
+      },
+      "tiers_used": {
+        "OpenRouter / Z.AI": 35
+      },
+      "openrouter_billed_usd": 1.2094,
+      "openrouter_billed_calls": "35/35",
+      "gaps": [
+        "tier not determinable from usage (OpenRouter / Z.AI)"
+      ],
+      "model_ref_source": "run.json expected_model",
+      "pricing_match": {
+        "identity": "glm-5.4",
+        "method": "route-independent-model-id",
+        "status": "matched",
+        "candidates": [
+          "glm-5-4"
+        ],
+        "key": "glm-5-4"
+      }
+    },
+    "pricing_file": "/home/openclaw/.openclaw/workspace/briefs/model-tests/pricing/2026-12-10T223504100602Z/api-pricing.json",
+    "pricing_verification": {
+      "status": "passed",
+      "files_checked": 24,
+      "mismatched": [],
+      "verification_checks": "passed"
+    },
+    "method": "Exact saved counters; canonical identity resolves duplicate legacy alias; descriptive metadata does not create price tiers. Retrospective estimate at the currently verified rates; original historical source evidence preserved.",
+    "unrounded_usd": "1.20935516"
   }
 }

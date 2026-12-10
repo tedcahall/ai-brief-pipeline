@@ -12,13 +12,13 @@
 | glm-5-3 | 2,655,715 | $0.92 | 114,964 | 23,503 | 2,517,248 | 0 | 07:54:42 | 42 |
 | gpt-6-1-sol | 2,823,977 | $0.70 | 153,451 | 12,990 | 2,657,536 | 0 | 05:36:32 | 26 |
 | gemini-4-neon | 2,924,748 | $3.08 | 725,062 | 38,582 | 2,161,104 | 0 | 07:37:45 | 23 |
-| glm-5-4 | 3,605,308 | $1.21 (upper estimate) | 166,259 | 19,913 | 3,419,136 | 0 | 07:47:29 | 35 |
+| glm-5-4 | 3,605,308 | $1.21 | 166,259 | 19,913 | 3,419,136 | 0 | 07:47:29 | 35 |
 | deepseek-v4-pro | 4,374,482 | $0.23 | 113,101 | 33,797 | 4,227,584 | 0 | 05:59:07 | 61 |
 | gpt-6-2-sol | 4,400,625 | $1.34 | 385,235 | 17,054 | 3,998,336 | 0 | 07:29:31 | 44 |
 | deepseek-v4-1-flash-1017 | 4,456,528 | $0.05 | 109,140 | 34,812 | 4,312,576 | 0 | 06:46:04 | 49 |
 | grok-4-7 | 4,620,455 | $3.51 | 210,985 | 73,598 | 4,335,872 | 0 | 07:42:10 | 36 |
 | fable-5-2 | 4,963,079 | $5.74 | 68 | 35,726 | 4,716,595 | 210,690 | 05:46:33 | 34 |
-| gemini-4-argon | 5,204,579 | $3.24 (upper estimate) | 303,507 | 52,676 | 4,848,396 | 0 | 06:08:25 | 39 |
+| gemini-4-argon | 5,204,579 | $3.24 | 303,507 | 52,676 | 4,848,396 | 0 | 06:08:25 | 39 |
 | sonnet-5-5 | 5,281,024 | $1.66 | 76 | 33,653 | 5,042,842 | 204,453 | 06:52:02 | 38 |
 | fable-5-1 | 5,289,506 | $9.91 | 866 | 56,627 | 4,940,394 | 291,619 | 05:31:40 | 28 |
 | minimax-m3-1-flash | 5,760,690 | $0.12 | 153,685 | 26,077 | 5,580,928 | 0 | 06:14:12 | 44 |
@@ -26,9 +26,9 @@
 | opus-5-5 | 6,098,145 | $3.38 | 82 | 36,489 | 5,877,228 | 184,346 | 05:52:52 | 41 |
 | qwen-3-8-max-0902 | 6,494,817 | $2.36 | 202,221 | 65,908 | 6,226,688 | 0 | 07:09:56 | 59 |
 | gpt-6-luna | 8,646,886 | $0.14 | 256,227 | 58,115 | 8,332,544 | 0 | 05:47:25 | 57 |
-| ergo-1-0 | 8,859,068 | $0.96 (upper estimate) | 180 | 91,255 | 8,492,475 | 275,158 | 07:55:24 | 45 |
+| ergo-1-0 | 8,859,068 | $0.96 | 180 | 91,255 | 8,492,475 | 275,158 | 07:55:24 | 45 |
 | qwen-4-max | 9,807,464 | $1.33 | 251,664 | 69,208 | 9,486,592 | 0 | 07:10:24 | 63 |
-| gemini-4-carbon | 11,921,328 | $5.45 (upper estimate) | 381,352 | 81,571 | 11,458,405 | 0 | 06:46:04 | 50 |
+| gemini-4-carbon | 11,921,328 | $5.45 | 381,352 | 81,571 | 11,458,405 | 0 | 06:46:04 | 50 |
 
 Each of the 25 final HTML editions binds one-to-one to its coordinator terminal-record session. Full batch: all 25 cohort models succeeded this date. Two first attempts (glm-5-3 at 06:28 ET and grok-4-7 at 06:18 ET) were interrupted by a gateway restart before any session started; they produced no editions and no telemetry and are listed as failed attempts in the audit. deepseek-v4-pro binds by session although its run.json omits the run-level session key (the collector labels its telemetry row extra for that reason only); the coordinator terminal record and session ID match exactly.
 
@@ -85,7 +85,6 @@ Amazon Ergo 1.0 uses [Amazon published list rates](https://aws.amazon.com/bedroc
 qwen-4-max is priced from the collector-selected snapshot pricing/2026-12-01T080238073594Z/api-pricing.json (canonical key qwen4-max) per million tokens. Cache-write TTL is unspecified by the source and is not claimed as a verified 5m/1h schedule. Qwen 3.8 regional upper-estimate rules are not applied to Qwen4-Max.
 GPT-6.2 Astra and GPT-6.2 Sol are priced from the same verified snapshot (canonical keys gpt-6.2-astra and gpt-6.2-sol), with Standard short tiers at or below 272,000 prompt tokens per request and Standard long above; 30m/12h cache-write distinctions are preserved and neither predecessor pricing is substituted.
 Gemini 4 Neon is priced from the same verified snapshot (canonical key gemini-4-neon): Standard $3 input / $15 output including thinking / $0.15 implicit cache read per million tokens. Explicit caching is unsupported; the empty cache-write map is not a zero price. No Batch/Flex/Priority rates are substituted for Standard usage.
-GLM-5.4 is priced from the Ted-approved OpenRouter Z.AI handoff card (pricing/2026-12-02T114658368042Z/api-pricing.json, SHA-256 pinned and verified at collection): $1.40 input / $4.40 output / $0.26 implicit cache read per million tokens, no published context price tiers and no separate cache-write rate (the empty map is unverified, not zero). Its cost is displayed as the collector range (low = high, single tier); the recorded OpenRouter charge for this run matches the estimate exactly.
 Pricing for this date uses the fully verified 2026-12-01 base card overlaid with two pinned single-model handoff cards (glm-5-4 and ergo-1-0); the 2026-12-03T002538442197Z card is a partial two-model capture and was not used as the base. The overlay verification basis is recorded in pricing_verification.handoff_overlays in the raw collection.
 Gemini 4 Argon and Gemini 4 Carbon introductory rates ended November 30, 2026; this date uses the December 1 current Standard rates from the verified snapshot. Argon and Carbon tier selection is not determinable from usage this date and uses the upper Standard estimate where the collector reports a range.
 
@@ -101,7 +100,7 @@ API-equivalent total for all 25 final editions: $52.89, using the same selected 
 ## Collector diagnostics
 
 - GLM-5.3 (2026-12-03T06:28:13-05:00): run has no session (failed before start)
-- GLM-5.4 (2026-12-03T07:47:29-05:00): tier not determinable from usage (OpenRouter / Z.AI)
+GLM-5.4 correction: canonical pricing resolved; saved token usage gives $1.2094. Input $1.40, output $4.40, cached input $0.26 per million tokens; zero cache-write tokens. Source: https://docs.z.ai/guides/overview/pricing . Raw historical collector evidence is preserved; corrected selected-row JSON drives summaries. This is a retrospective estimate using the currently verified rate card, not a claim that a new source check occurred on the run date.
 - GPT-6 Luna (2026-12-03T05:47:25-05:00): per-call sum differs from cron run usage
 - Gemini 4 Argon (2026-12-03T06:08:25-05:00): tier not determinable from usage (Standard)
 - Gemini 4 Carbon (2026-12-03T06:46:04-05:00): tier not determinable from usage (Standard)
@@ -115,7 +114,6 @@ Pricing JSON: `/home/openclaw/.openclaw/workspace/briefs/model-tests/pricing/202
 
 - gemini-4-neon: [gemini-4-neon](https://aistudio.google.com/docs/pricing)
 - gemini-4-argon: [gemini-4-argon](https://aistudio.google.com/docs/pricing)
-- glm-5-4: [glm-5-4](None)
 - gemini-4-carbon: [gemini-4-carbon](https://aistudio.google.com/docs/pricing)
 - opus-5-5: [claude-opus-5-5](https://platform.claude.com/docs/en/models/opus-5-5/overview)
 - kimi-k3-1-pro: [kimi-k3.1-pro](https://www.kimi.ai/resources/kimi-k3-1-pro-pricing)
@@ -145,3 +143,5 @@ Pricing JSON: `/home/openclaw/.openclaw/workspace/briefs/model-tests/pricing/202
 - Companion selection/totals audit: `Usage-and-Cost-2026-12-03.audit.json`.
 - Collection reads usage/metadata only. No runs, retries, newsletter sends or production changes.
 
+
+Correction: selected-row JSON, displayed API costs and totals now agree. Available regional bounds use the conservative high estimate; unavailable values are not zero. Original collector evidence is retained in the audit source and the GLM correction record.

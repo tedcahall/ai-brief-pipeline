@@ -10,7 +10,7 @@
 | gpt-6-1-terra | 2,670,809 | $0.32 | 146,066 | 10,183 | 2,514,560 | 0 | 05:41:49 | 34 |
 | gemini-4-neon | 2,911,634 | $1.68 | 219,172 | 41,833 | 2,650,629 | 0 | 07:19:54 | 26 |
 | gpt-6-1-sol | 3,255,443 | $0.78 | 158,632 | 15,723 | 3,081,088 | 0 | 05:34:23 | 28 |
-| glm-5-4 | 3,850,265 | $1.27 (handoff-card estimate) | 141,021 | 26,492 | 3,682,752 | 0 | 07:29:52 | 41 |
+| glm-5-4 | 3,850,265 | $1.27 | 141,021 | 26,492 | 3,682,752 | 0 | 07:29:52 | 41 |
 | gpt-6-2-sol | 3,921,215 | $1.27 | 365,717 | 18,730 | 3,536,768 | 0 | 07:11:15 | 41 |
 | haiku-5-5 | 4,363,430 | $0.38 | 72 | 48,919 | 4,140,459 | 173,980 | 07:07:33 | 36 |
 | deepseek-v4-1-flash-1017 | 4,788,215 | $0.05 | 134,446 | 29,257 | 4,624,512 | 0 | 06:55:56 | 53 |
@@ -86,7 +86,7 @@ Qwen 3.8 Max 0902 and Qwen4 Max use the higher tier estimate for displayed cost 
 qwen-4-max is priced from the collector-selected snapshot pricing/2026-12-05T081431842141Z/api-pricing.json (canonical key qwen4-max) per million tokens. Cache-write TTL is unspecified by the source and is not claimed as a verified 5m/1h schedule. Qwen 3.8 regional upper-estimate rules are not applied to Qwen4-Max.
 GPT-6.2 Astra and GPT-6.2 Sol are priced from the same verified snapshot (canonical keys gpt-6.2-astra and gpt-6.2-sol), with Standard short tiers at or below 272,000 prompt tokens per request and Standard long above; 30m/12h cache-write distinctions are preserved and neither predecessor pricing is substituted.
 Gemini 4 Neon is priced from the same verified snapshot (canonical key gemini-4-neon): Standard $3 input / $15 output including thinking / $0.15 implicit cache read per million tokens. Explicit caching is unsupported; the empty cache-write map is not a zero price. No Batch/Flex/Priority rates are substituted for Standard usage.
-GLM-5.4: the collector reports no unique route-independent pricing identity for openrouter_eich/z-ai/glm-5.4, so this finalizer computed the estimate directly from the Ted-approved pinned handoff card (pricing/2026-12-02T114658368042Z, key glm-5-4: $1.40 input / $4.40 output / $0.26 implicit cache read per million tokens; no separate cache-write rate, and this run recorded zero cache-write tokens): 141,021 x 1.40 + 26,492 x 4.40 + 3,682,752 x 0.26 per million tokens = $1.2715, matching the recorded OpenRouter charge exactly. The method and inputs are disclosed here and in the audit.
+GLM-5.4 correction: canonical pricing resolved; saved token usage gives $1.2715. Input $1.40, output $4.40, cached input $0.26 per million tokens; zero cache-write tokens. Source: https://docs.z.ai/guides/overview/pricing . Raw historical collector evidence is preserved; corrected selected-row JSON drives summaries. This is a retrospective estimate using the currently verified rate card, not a claim that a new source check occurred on the run date.
 Amazon Ergo 1.0 (ergo-1-0) is priced from the Ted-approved OpenRouter Amazon Bedrock handoff basis (Global $1 input / $3 output / $0.03 implicit cache read; US $1.10 / $3.30 / $0.033 per million tokens), with cache writes priced at Amazon's official published 30m cache-write rates ($1.25/M Global, $1.375/M US) per Ted's confirmation. This run recorded 277,279 cache-write tokens. The serving tier is not determinable from usage, so the API-equivalent estimate is a two-bound range ($0.7938 Global to $0.8732 US); the conservative upper bound is displayed and the recorded OpenRouter charge of $0.7938 matches the Global bound. The separate web-search charge ($0.01/request when billed) is not applied without billed usage.
 Gemini 4 Argon and Gemini 4 Carbon introductory rates ended November 30, 2026; this date uses the December 1 current Standard rates from the verified snapshot. Argon and Carbon tier selection is not determinable from usage this date and uses the upper Standard estimate where the collector reports a range.
 
@@ -102,7 +102,6 @@ Available-telemetry API-equivalent subtotal (models with single-tier estimates p
 ## Collector diagnostics
 
 - Amazon Ergo 1.0 (2026-12-07T07:40:38-05:00): tier not determinable from usage (OpenRouter / amazon-bedrock/global / OpenRouter / amazon-bedrock/us)
-- GLM-5.4 (2026-12-07T07:29:52-05:00): no unique route-independent pricing identity for openrouter_eich/z-ai/glm-5.4
 - GPT-6 Luna (2026-12-07T05:47:17-05:00): per-call sum differs from cron run usage
 - Gemini 4 Argon (2026-12-07T06:09:26-05:00): tier not determinable from usage (Standard)
 - Gemini 4 Carbon (2026-12-07T06:31:12-05:00): tier not determinable from usage (Standard)
@@ -115,7 +114,6 @@ Pricing JSON: `/home/openclaw/.openclaw/workspace/briefs/model-tests/pricing/202
 
 - grok-4-7: [grok-4.7](https://docs.x.ai/developers/pricing)
 - gemini-4-carbon: [gemini-4-carbon](https://aistudio.google.com/docs/pricing)
-- glm-5-4: [None](None)
 - gemini-4-argon: [gemini-4-argon](https://aistudio.google.com/docs/pricing)
 - gemini-4-hydrogen: [gemini-4-hydrogen](https://aistudio.google.com/docs/pricing)
 - gemini-4-neon: [gemini-4-neon](https://aistudio.google.com/docs/pricing)
@@ -146,3 +144,5 @@ Pricing JSON: `/home/openclaw/.openclaw/workspace/briefs/model-tests/pricing/202
 - Companion selection/totals audit: `Usage-and-Cost-2026-12-07.audit.json`.
 - Collection reads usage/metadata only. No runs, retries, newsletter sends or production changes.
 
+
+Correction: selected-row JSON, displayed API costs and totals now agree. Available regional bounds use the conservative high estimate; unavailable values are not zero. Original collector evidence is retained in the audit source and the GLM correction record.
