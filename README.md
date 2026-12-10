@@ -11,7 +11,7 @@ The aim is to demonstrate the trade-offs of each of the non-deterministic steps 
 
 **Seven-calendar-day statistics | 2026-12-04 through 2026-12-10 | Minimum 4 observed days per metric**
 
-Judging update pending. Judging rows retain 2026-12-09. Other rows are current.
+Judging as of 2026-12-10; status: complete.
 
 ### 🏆 Leaders
 
@@ -19,8 +19,8 @@ Judging update pending. Judging rows retain 2026-12-09. Other rows are current.
 |---|---|---:|---:|---:|---:|---:|
 | Ed Selection | Gemini 4 Neon | **77.4/100** | 64.4/100 | 39.6/100 | 77.4/100 | 7 |
 | Selection SD | Gemini 4 Hydrogen | **7.9** | 13.2 | 7.9 | 21.4 | 7 |
-| Editorial Score | GPT-6.2 Astra | **3.47/5** | 2.99/5 | 2.44/5 | 3.47/5 | 7 |
-| Ed Score SD | Gemini 4 Carbon | **0.2** | 0.3 | 0.2 | 0.6 | 7 |
+| Editorial Score | GPT-6.2 Astra | **3.60/5** | 3.00/5 | 2.41/5 | 3.60/5 | 7 |
+| Ed Score SD | Kimi K3.1 Pro | **0.2** | 0.3 | 0.2 | 0.6 | 7 |
 | Lowest Cost | DeepSeek V4.1 Flash | **$0.05** | $2.09 | $0.05 | $10.15 | 7 |
 | Run Time | Gemini 4 Hydrogen | **3m 31s** | 9m 19s | 3m 31s | 26m 58s | 7 |
 | Token Usage | GPT-6.2 Astra | **877,187** | 5,414,394 | 877,187 | 12,831,569 | 7 |
@@ -35,7 +35,7 @@ Judging update pending. Judging rows retain 2026-12-09. Other rows are current.
 |---|---|---:|---:|---:|---:|---:|
 | Ed Selection | GPT-6.2 Astra | **39.6/100** | 64.4/100 | 39.6/100 | 77.4/100 | 7 |
 | Selection SD | GPT-6 Astra | **21.4** | 13.2 | 7.9 | 21.4 | 7 |
-| Editorial Score | GPT-6 Astra | **2.44/5** | 2.99/5 | 2.44/5 | 3.47/5 | 7 |
+| Editorial Score | Gemini 4 Argon | **2.41/5** | 3.00/5 | 2.41/5 | 3.60/5 | 7 |
 | Ed Score SD | DeepSeek V4 Pro | **0.6** | 0.3 | 0.2 | 0.6 | 7 |
 | Highest Cost | Fable 5.1 | **$10.15** | $2.09 | $0.05 | $10.15 | 7 |
 | Run Time | Qwen 3.8 Max 0902 | **26m 58s** | 9m 19s | 3m 31s | 26m 58s | 7 |
