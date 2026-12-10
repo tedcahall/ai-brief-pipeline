@@ -3,13 +3,13 @@
  "status": "published",
  "updated_semantics": "First recorded or most recent observed numeric rate change per model/tier; not provider effective date.",
  "last_daily_verification": {
-  "checked_at": "2026-12-08T08:08:14.775772+00:00",
+  "checked_at": "2026-12-10T08:14:26.433493+00:00",
   "status": "unchanged",
   "changed_models": [],
-  "base": "/home/openclaw/.openclaw/workspace/briefs/model-tests/pricing/2026-12-05T081431842141Z",
-  "models_checked": 27,
-  "sources_checked": 19,
-  "note": "Tuesday, December 8, 2026 daily check: 26 models verified at their official sources plus the preserved GLM-5.4 override; all numeric rates and applicability conditions unchanged, so no new bundle was published and the published card remains 2026-12-05T081431842141Z. The official Z.AI rate card again lists GLM-5.4 at $1.4/$0.26/$4.4 per million tokens, identical to the Ted-authorized proxy; the override remains preserved pending Ted's explicit replacement."
+  "base": "/home/openclaw/.openclaw/workspace/briefs/model-tests/pricing/2026-12-09T133500000000Z",
+  "models_checked": 29,
+  "sources_checked": 21,
+  "note": "Thursday, December 10, 2026 daily check: 28 models verified at their official sources plus the preserved GLM-5.4 override; all numeric rates and applicability conditions unchanged, so no new bundle was published and the published card remains 2026-12-09T133500000000Z (byte-identical to the Ted-approved 2026-12-09T073131846871Z card, SHA-256 56854a1d2146334cd677fd01bbe90f40c0eca9e3f32eb1d15e0a0ec79f5a411d). The official Z.AI rate card again lists GLM-5.4 at $1.4/$0.26/$4.4 per million tokens, identical to the Ted-authorized proxy; the override remains preserved pending Ted's explicit replacement."
  },
  "rows": [
   {
