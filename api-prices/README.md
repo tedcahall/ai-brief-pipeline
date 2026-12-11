@@ -1,6 +1,6 @@
 # API Prices — Models in the AI Brief Comparison
 
-**Rate-card date: Thursday, December 10, 2026 (GLM-5.4 official-source correction bundle) · 29 pricing entries; GLM-5.4 official prices verified; all 29 entries re-verified Friday, December 11, 2026 · All prices in US dollars per 1 million tokens.**
+**Rate-card date: Friday, December 11, 2026 · 29 models · All prices in US dollars per 1 million tokens.**
 
 A readable reference to the saved API pricing used for our model comparisons. Prices describe token categories—not the cost of a finished briefing. For measured run costs, see [token-costs](../token-costs/).
 
@@ -40,6 +40,8 @@ Models are listed alphabetically by their full versioned report IDs. Each distin
 | [gpt-6-2-astra](https://developers.openai.com/api/docs/pricing) | Standard long | $16 | $60 | $0.8 | $20 (30m); $40 (12h) | 2026-11-17 |
 | [gpt-6-2-sol](https://developers.openai.com/api/docs/pricing) | Standard short | $2 | $10 | $0.1 | $2.5 (30m); $5 (12h) | 2026-11-17 |
 | [gpt-6-2-sol](https://developers.openai.com/api/docs/pricing) | Standard long | $4 | $15 | $0.2 | $5 (30m); $10 (12h) | 2026-11-17 |
+| [gpt-6-3-astra](https://developers.openai.com/api/docs/pricing.md) | Standard short | $8 | $40 | $0.4 | $20 (12h); $10 (30m) | 2026-12-11 |
+| [gpt-6-3-astra](https://developers.openai.com/api/docs/pricing.md) | Standard long | $16 | $60 | $0.8 | $40 (12h); $20 (30m) | 2026-12-11 |
 | [gpt-6-astra](https://developers.openai.com/api/docs/pricing) | Standard short | $10 | $50 | $1 | $12.5 (30m); $25 (12h) | 2026-10-29 |
 | [gpt-6-astra](https://developers.openai.com/api/docs/pricing) | Standard long | $20 | $75 | $2 | $25 (30m); $50 (12h) | 2026-10-29 |
 | [gpt-6-luna](https://developers.openai.com/api/docs/pricing) | Standard short | $0.1 | $0.5 | $0.01 | $0.125 (30m); $0.25 (12h) | 2026-10-29 |
@@ -119,3 +121,15 @@ Model-name links in the table point to the pricing sources recorded in the JSON.
 On each successful daily pricing refresh, regenerate this table from the approved rate card and current model cohort, retaining explicitly approved pricing additions such as Gemini 4 Carbon, GPT-6.2 Astra and GPT-6.2 Sol even before their comparison jobs are configured. Preserve all applicable tiers, cache durations, source links, and verification metadata. If verification fails, retain the last verified table and disclose the stale status rather than advancing its date.
 
 MiniMax M4: verified against the [official pricing page](https://platform.minimax.io/docs/pricing/overview) linked in the [launch post](https://x.com/MiniMax_AI/status/2128508504067436763). Cache-write pricing is not separately published; it is not assumed zero. Prior model prices and source verification timestamps are unchanged. Pricing inclusion does not imply a benchmark run.
+
+
+### OpenAI / gpt-6-3-astra
+
+Source: https://developers.openai.com/api/docs/pricing.md. Snapshot: `2026-12-11T211735913958Z/api-pricing.json`; SHA-256: `699358a4d4d4c7a69cf26237a70de95e67f58e0a3d69ee0732ac7c17ef8ddc90`. Targeted addition, not a full daily freshness check.
+
+Standard API-equivalent baseline. Short context applies to requests with at most 272000 input tokens; long context above 272000. No regional, FedRAMP or Private Inference premium assumed. Batch and Fast excluded from this Standard baseline.
+
+- Standard short: {"prompt_tokens_lte": 272000}
+- Standard long: {"prompt_tokens_gt": 272000}
+- ultrafast: No GPT-6.3 Astra entry published in the Ultrafast table.
+- flex: GPT-6.3 Astra does not support Flex processing.
