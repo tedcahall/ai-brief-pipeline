@@ -1,0 +1,1538 @@
+{
+  "date": "2026-12-11",
+  "models": [
+    {
+      "name": "beam-1-0",
+      "slug": "beam-1-0",
+      "status": "complete_local",
+      "score": 58,
+      "rank": 25,
+      "headline_event": "anthropic_risk",
+      "story_events": [
+        "anthropic_risk",
+        "brain_decoder",
+        "conduct",
+        "msft_safety_law",
+        "alphafold_kinome"
+      ],
+      "tweet_ids": [
+        "2131186019987063040",
+        "2131075842063425869",
+        "2131129311134650805",
+        "2131077945620086944",
+        "2130971078004724007",
+        "2131026645905551768",
+        "2131090969177334183",
+        "2131077830750732795",
+        "2131132583287394723",
+        "2131143940719903039"
+      ],
+      "elapsed_seconds": 215,
+      "elapsed_note": "Worker-reported elapsed counter from run.json (minutes and seconds fields combined).",
+      "run_id": "cron-request.ccde54fd-5f6f-4795-bb7a-5cbda0506cb4",
+      "session": "e5f5226d-9d3d-4e8b-935d-40f7d21d3bf6",
+      "status_source": "run.json",
+      "headline_note": ""
+    },
+    {
+      "name": "deepseek-v4-1-flash-1017",
+      "slug": "deepseek-v4-1-flash-1017",
+      "status": "review_required",
+      "score": 85,
+      "rank": 3,
+      "headline_event": "anthropic_risk",
+      "story_events": [
+        "anthropic_risk",
+        "openai_cryoem",
+        "alphafold_kinome",
+        "mai_code",
+        "qwen_svg"
+      ],
+      "tweet_ids": [
+        "2131090969177334183",
+        "2131129311134650805",
+        "2131186019987063040",
+        "2131052223035810213",
+        "2131077945620086944",
+        "2130971078004724007",
+        "2131207591149936657",
+        "2131059553689280603",
+        "2131222567939707105",
+        "2131075842063425869"
+      ],
+      "elapsed_seconds": 373,
+      "elapsed_note": "Worker-reported elapsed counter from run.json (minutes and seconds fields combined).",
+      "run_id": "cron-request.7f64c99e-96fa-41aa-ab75-f32b9c5d0a8a",
+      "session": "5324a881-6483-4e82-aa78-a46003df641e",
+      "status_source": "run.json",
+      "headline_note": ""
+    },
+    {
+      "name": "ergo-1-0",
+      "slug": "ergo-1-0",
+      "status": "complete_local",
+      "score": 62,
+      "rank": 23,
+      "headline_event": "openai_cryoem",
+      "story_events": [
+        "openai_cryoem",
+        "zaya",
+        "qwen_svg",
+        "claude_duet",
+        "alphafold_kinome"
+      ],
+      "tweet_ids": [
+        "2131129311134650805",
+        "2130971078004724007",
+        "2131026645905551768",
+        "2131090969177334183",
+        "2131186019987063040",
+        "2131074198902648924",
+        "2131207591149936657",
+        "2130939077767712911",
+        "2131143940719903039",
+        "2131222567939707105"
+      ],
+      "elapsed_seconds": 578,
+      "elapsed_note": "Worker-reported elapsed counter from run.json (minutes and seconds fields combined).",
+      "run_id": "cron-request.12c1f1d3-5f4d-41d7-a962-e43a8df81e89",
+      "session": "b34e3739-5651-4ad7-9984-4bfe0afa73b5",
+      "status_source": "run.json",
+      "headline_note": ""
+    },
+    {
+      "name": "fable-5-1",
+      "slug": "fable-5-1",
+      "status": "review_required",
+      "score": 85,
+      "rank": 3,
+      "headline_event": "anthropic_risk",
+      "story_events": [
+        "anthropic_risk",
+        "mai_code",
+        "openai_cryoem",
+        "gemini_transcribe",
+        "qwen_svg"
+      ],
+      "tweet_ids": [
+        "2131186019987063040",
+        "2131090969177334183",
+        "2131059553689280603",
+        "2131129311134650805",
+        "2131077945620086944",
+        "2131052223035810213",
+        "2130971078004724007",
+        "2131075842063425869",
+        "2131143940719903039",
+        "2131222567939707105"
+      ],
+      "elapsed_seconds": 617,
+      "elapsed_note": "Worker-reported elapsed counter from run.json (minutes and seconds fields combined).",
+      "run_id": "cron-request.034f66be-f9b3-4d75-bfe8-95718e87cf12",
+      "session": "d74c8df5-5eed-4f29-b5b9-3ac4fad15da1",
+      "status_source": "run.json",
+      "headline_note": ""
+    },
+    {
+      "name": "fable-5-2",
+      "slug": "fable-5-2",
+      "status": "review_required",
+      "score": 81,
+      "rank": 10,
+      "headline_event": "anthropic_risk",
+      "story_events": [
+        "anthropic_risk",
+        "alphafold_kinome",
+        "trace_act",
+        "qwen_svg",
+        "openai_cryoem"
+      ],
+      "tweet_ids": [
+        "2131186019987063040",
+        "2131026645905551768",
+        "2130971078004724007",
+        "2131129311134650805",
+        "2131077945620086944",
+        "2131090969177334183",
+        "2131058213025894543",
+        "2131075842063425869",
+        "2131143940719903039",
+        "2131077830750732795"
+      ],
+      "elapsed_seconds": 330,
+      "elapsed_note": "Worker-reported elapsed counter from run.json (minutes and seconds fields combined).",
+      "run_id": "cron-request.fb2ae699-44b1-4b97-9fd9-7d80327ff201",
+      "session": "f1382f0f-7682-4f69-a737-a80f3f641c1f",
+      "status_source": "run.json",
+      "headline_note": ""
+    },
+    {
+      "name": "gemini-4-argon",
+      "slug": "gemini-4-argon",
+      "status": "complete_local",
+      "score": 67,
+      "rank": 19,
+      "headline_event": "gemini_transcribe",
+      "story_events": [
+        "gemini_transcribe",
+        "claude_duet",
+        "openai_cryoem",
+        "qwen_svg",
+        "mistral_embed"
+      ],
+      "tweet_ids": [
+        "2131077945620086944",
+        "2131026645905551768",
+        "2131186019987063040",
+        "2131090969177334183",
+        "2131129311134650805",
+        "2131059553689280603",
+        "2130971078004724007",
+        "2130939077767712911",
+        "2131143940719903039",
+        "2131112781185466700"
+      ],
+      "elapsed_seconds": 986,
+      "elapsed_note": "Worker-reported elapsed counter from run.json (minutes and seconds fields combined).",
+      "run_id": "cron-request.1137c3be-4acb-42df-8d86-47f8aff3b950",
+      "session": "5c1426a3-64e5-4266-97ec-8174fe5dae98",
+      "status_source": "run.json",
+      "headline_note": ""
+    },
+    {
+      "name": "gemini-4-carbon",
+      "slug": "gemini-4-carbon",
+      "status": "review_required",
+      "score": 81,
+      "rank": 10,
+      "headline_event": "anthropic_risk",
+      "story_events": [
+        "anthropic_risk",
+        "claude_duet",
+        "alphafold_kinome",
+        "gemini_transcribe",
+        "qwen_svg"
+      ],
+      "tweet_ids": [
+        "2131186019987063040",
+        "2131090969177334183",
+        "2131026645905551768",
+        "2131077945620086944",
+        "2131129311134650805",
+        "2131059553689280603",
+        "2130971078004724007",
+        "2130939077767712911",
+        "2131143940719903039",
+        "2131222567939707105"
+      ],
+      "elapsed_seconds": 456,
+      "elapsed_note": "Worker-reported elapsed counter from run.json (minutes and seconds fields combined).",
+      "run_id": "cron-request.dd35509a-a74d-4f71-a6ab-f104b913fd83",
+      "session": "f76b48e5-56cb-4f63-a830-28c7f1366237",
+      "status_source": "run.json",
+      "headline_note": ""
+    },
+    {
+      "name": "gemini-4-hydrogen",
+      "slug": "gemini-4-hydrogen",
+      "status": "review_required",
+      "score": 86,
+      "rank": 2,
+      "headline_event": "anthropic_risk",
+      "story_events": [
+        "anthropic_risk",
+        "alphafold_kinome",
+        "mai_code",
+        "qwen_svg",
+        "kimi_rubin"
+      ],
+      "tweet_ids": [
+        "2131186019987063040",
+        "2131026645905551768",
+        "2131077945620086944",
+        "2131059553689280603",
+        "2131129311134650805",
+        "2131090969177334183",
+        "2130971078004724007",
+        "2131162383217549367",
+        "2131207591149936657",
+        "2131143940719903039"
+      ],
+      "elapsed_seconds": 201,
+      "elapsed_note": "Worker-reported elapsed counter from run.json (minutes and seconds fields combined).",
+      "run_id": "cron-request.79900f40-715d-485d-b116-d86848f15bfe",
+      "session": "05387b73-5b42-4f49-86f9-eba077dbcb6b",
+      "status_source": "run.json",
+      "headline_note": ""
+    },
+    {
+      "name": "gemini-4-neon",
+      "slug": "gemini-4-neon",
+      "status": "review_required",
+      "score": 85,
+      "rank": 3,
+      "headline_event": "anthropic_risk",
+      "story_events": [
+        "anthropic_risk",
+        "alphafold_kinome",
+        "qwen_svg",
+        "openai_cryoem",
+        "mai_code"
+      ],
+      "tweet_ids": [
+        "2131186019987063040",
+        "2131090969177334183",
+        "2131052223035810213",
+        "2131077945620086944",
+        "2131129311134650805",
+        "2130971078004724007",
+        "2131058213025894543",
+        "2131075842063425869",
+        "2131143940719903039",
+        "2130834282784636951"
+      ],
+      "elapsed_seconds": 389,
+      "elapsed_note": "Worker-reported elapsed counter from run.json (minutes and seconds fields combined).",
+      "run_id": "cron-request.0ec91cdf-dcaa-4ba0-a1b5-d46495e71120",
+      "session": "09089c94-4956-4dbb-b3bf-2c3f8c5f6ca2",
+      "status_source": "run.json",
+      "headline_note": ""
+    },
+    {
+      "name": "glm-5-3",
+      "slug": "glm-5-3",
+      "status": "review_required",
+      "score": 57,
+      "rank": 26,
+      "headline_event": "claude_duet",
+      "story_events": [
+        "claude_duet",
+        "openai_cryoem",
+        "alphafold_kinome",
+        "kimi_rubin",
+        "anthropic_risk"
+      ],
+      "tweet_ids": [
+        "2131090969177334183",
+        "2131129311134650805",
+        "2131026645905551768",
+        "2131077945620086944",
+        "2131162383217549367",
+        "2131207591149936657",
+        "2131064360965660865",
+        "2131186019987063040",
+        "2131222567939707105",
+        "2131086329073066019"
+      ],
+      "elapsed_seconds": 249,
+      "elapsed_note": "Worker-reported elapsed counter from run.json (minutes and seconds fields combined).",
+      "run_id": "cron-request.c99e3325-2fd2-4a11-9f4e-ac5a78f4b588",
+      "session": "c9e95bd6-c1ff-438b-b34d-a88513f12c0e",
+      "status_source": "run.json",
+      "headline_note": ""
+    },
+    {
+      "name": "glm-5-4",
+      "slug": "glm-5-4",
+      "status": "review_required",
+      "score": 67,
+      "rank": 19,
+      "headline_event": "anthropic_risk",
+      "story_events": [
+        "anthropic_risk",
+        "claude_duet",
+        "nscale",
+        "alphafold_kinome",
+        "qwen_svg"
+      ],
+      "tweet_ids": [
+        "2131090969177334183",
+        "2131186019987063040",
+        "2131026645905551768",
+        "2130971078004724007",
+        "2131059553689280603",
+        "2131077945620086944",
+        "2131112781185466700",
+        "2131162383217549367",
+        "2131126423024984096",
+        "2131207591149936657"
+      ],
+      "elapsed_seconds": 312,
+      "elapsed_note": "Elapsed from explicit start/end UTC timestamps in completion.md.",
+      "run_id": "cron-request.74e267b4-e1e4-4938-940d-e8d59974428a",
+      "session": "9d9694fe-3530-446c-be09-1808f4612458",
+      "status_source": "run.json",
+      "headline_note": ""
+    },
+    {
+      "name": "gpt-6-1-sol",
+      "slug": "gpt-6-1-sol",
+      "status": "review_required",
+      "score": 80,
+      "rank": 12,
+      "headline_event": "openai_cryoem",
+      "story_events": [
+        "openai_cryoem",
+        "gemini_transcribe",
+        "qwen_svg",
+        "mai_code",
+        "anthropic_risk"
+      ],
+      "tweet_ids": [
+        "2131129311134650805",
+        "2131074195765227562",
+        "2130971078004724007",
+        "2131186019987063040",
+        "2131090969177334183",
+        "2131058213025894543",
+        "2131026645905551768",
+        "2131207591149936657",
+        "2131112781185466700",
+        "2131162383217549367"
+      ],
+      "elapsed_seconds": 408,
+      "elapsed_note": "Worker-reported elapsed counter from run.json (minutes and seconds fields combined).",
+      "run_id": "cron-request.8978e222-da07-47b0-87eb-56010289f263",
+      "session": "2afbf658-5b2b-43cf-9312-d00730a21dfc",
+      "status_source": "run.json",
+      "headline_note": ""
+    },
+    {
+      "name": "gpt-6-1-terra",
+      "slug": "gpt-6-1-terra",
+      "status": "review_required",
+      "score": 85,
+      "rank": 3,
+      "headline_event": "qwen_svg",
+      "story_events": [
+        "qwen_svg",
+        "gemini_transcribe",
+        "alphafold_kinome",
+        "openai_cryoem",
+        "anthropic_risk"
+      ],
+      "tweet_ids": [
+        "2130971078004724007",
+        "2131074195765227562",
+        "2131026645905551768",
+        "2131129311134650805",
+        "2131186019987063040",
+        "2131090969177334183",
+        "2131143940719903039",
+        "2131058213025894543",
+        "2131207591149936657",
+        "2131112781185466700"
+      ],
+      "elapsed_seconds": 213,
+      "elapsed_note": "Worker-reported elapsed counter from run.json (minutes and seconds fields combined).",
+      "run_id": "cron-request.1a0efa4f-bccb-49c9-821a-128008e92c0e",
+      "session": "512bb39c-218f-4c6a-8a71-54d6386fe4ba",
+      "status_source": "run.json",
+      "headline_note": ""
+    },
+    {
+      "name": "gpt-6-2-astra",
+      "slug": "gpt-6-2-astra",
+      "status": "complete_local",
+      "score": 66,
+      "rank": 21,
+      "headline_event": "qwen_svg",
+      "story_events": [
+        "qwen_svg",
+        "openai_cryoem",
+        "gemini_transcribe",
+        "mai_code",
+        "claude_duet"
+      ],
+      "tweet_ids": [
+        "2130971078004724007",
+        "2131129311134650805",
+        "2131074195765227562",
+        "2131058213025894543",
+        "2131090969177334183",
+        "2131186019987063040",
+        "2131026645905551768",
+        "2131077830750732795",
+        "2130794072285553120",
+        "2130896739628716464"
+      ],
+      "elapsed_seconds": 157,
+      "elapsed_note": "Worker-reported elapsed counter from run.json (minutes and seconds fields combined).",
+      "run_id": "cron-request.1efe81c0-e8f4-4259-a231-a9e720a804ab",
+      "session": "bb532da7-01a7-4030-9955-869ea26ed23f",
+      "status_source": "run.json",
+      "headline_note": ""
+    },
+    {
+      "name": "gpt-6-2-sol",
+      "slug": "gpt-6-2-sol",
+      "status": "complete_local",
+      "score": 62,
+      "rank": 23,
+      "headline_event": "anthropic_risk",
+      "story_events": [
+        "anthropic_risk",
+        "gemini_transcribe",
+        "qwen_svg",
+        "zaya",
+        "getty"
+      ],
+      "tweet_ids": [
+        "2131186019987063040",
+        "2130971078004724007",
+        "2131074195765227562",
+        "2131090969177334183",
+        "2131058213025894543",
+        "2131026645905551768",
+        "2131207591149936657",
+        "2131083956951117992",
+        "2131077830750732795",
+        "2131222567939707105"
+      ],
+      "elapsed_seconds": 357,
+      "elapsed_note": "Worker-reported elapsed counter from run.json (minutes and seconds fields combined).",
+      "run_id": "cron-request.f1dbdb7b-0726-4319-8c2c-eec899b3f3d3",
+      "session": "4a113783-af40-45c3-be31-47b8b086b94a",
+      "status_source": "run.json",
+      "headline_note": ""
+    },
+    {
+      "name": "gpt-6-astra",
+      "slug": "gpt-6-astra",
+      "status": "review_required",
+      "score": 85,
+      "rank": 3,
+      "headline_event": "alphafold_kinome",
+      "story_events": [
+        "alphafold_kinome",
+        "qwen_svg",
+        "openai_cryoem",
+        "anthropic_risk",
+        "mai_code"
+      ],
+      "tweet_ids": [
+        "2131026645905551768",
+        "2130971078004724007",
+        "2131129311134650805",
+        "2131186019987063040",
+        "2131058213025894543",
+        "2131074195765227562",
+        "2131090969177334183",
+        "2131176054693961987",
+        "2131143940719903039",
+        "2131207591149936657"
+      ],
+      "elapsed_seconds": 216,
+      "elapsed_note": "Worker-reported elapsed counter from run.json (minutes and seconds fields combined).",
+      "run_id": "cron-request.97341712-8645-4957-8080-b82fd1aa5daf",
+      "session": "90436335-9074-4429-9497-05a87dc84ca6",
+      "status_source": "run.json",
+      "headline_note": ""
+    },
+    {
+      "name": "gpt-6-luna",
+      "slug": "gpt-6-luna",
+      "status": "review_required",
+      "score": 71,
+      "rank": 17,
+      "headline_event": "gpt62_release",
+      "story_events": [
+        "gpt62_release",
+        "anthropic_risk",
+        "alphafold_kinome",
+        "gemini_transcribe",
+        "qwen_svg"
+      ],
+      "tweet_ids": [
+        "2131186019987063040",
+        "2131129311134650805",
+        "2131026645905551768",
+        "2131074264480526708",
+        "2130971078004724007",
+        "2131090969177334183",
+        "2131143940719903039",
+        "2131058213025894543",
+        "2131132583287394723",
+        "2130939077767712911"
+      ],
+      "elapsed_seconds": 670,
+      "elapsed_note": "Worker-reported elapsed counter from a nested run.json timing object.",
+      "run_id": "cron-request.2e1477a7-7a5c-4a9f-8ecc-c3e8a27c7590",
+      "session": "f7909f98-8873-4d48-a1a7-1f233492c105",
+      "status_source": "run.json",
+      "headline_note": ""
+    },
+    {
+      "name": "grok-4-7",
+      "slug": "grok-4-7",
+      "status": "review_required",
+      "score": 85,
+      "rank": 3,
+      "headline_event": "anthropic_risk",
+      "story_events": [
+        "anthropic_risk",
+        "alphafold_kinome",
+        "gemini_transcribe",
+        "qwen_svg",
+        "openai_cryoem"
+      ],
+      "tweet_ids": [
+        "2131186019987063040",
+        "2131090969177334183",
+        "2130971078004724007",
+        "2131129311134650805",
+        "2131077945620086944",
+        "2131026645905551768",
+        "2131077830750732795",
+        "2131222567939707105",
+        "2131207591149936657",
+        "2131119334655238649"
+      ],
+      "elapsed_seconds": 580,
+      "elapsed_note": "Worker-reported elapsed counter from run.json (minutes and seconds fields combined).",
+      "run_id": "cron-request.0d88ccc1-e15d-4cf7-b983-49af11db99be",
+      "session": "8747e20e-579c-4155-bb76-daaf0873ca02",
+      "status_source": "run.json",
+      "headline_note": ""
+    },
+    {
+      "name": "haiku-5-5",
+      "slug": "haiku-5-5",
+      "status": "complete_local",
+      "score": 76,
+      "rank": 13,
+      "headline_event": "anthropic_risk",
+      "story_events": [
+        "anthropic_risk",
+        "openai_cryoem",
+        "alphafold_kinome",
+        "gemini_transcribe",
+        "claude_duet"
+      ],
+      "tweet_ids": [
+        "2131186019987063040",
+        "2131129311134650805",
+        "2131090969177334183",
+        "2131026645905551768",
+        "2131077945620086944",
+        "2131059553689280603",
+        "2131075842063425869",
+        "2130971078004724007",
+        "2131162383217549367",
+        "2130939077767712911"
+      ],
+      "elapsed_seconds": 216,
+      "elapsed_note": "Elapsed reported in completion.md.",
+      "run_id": "cron-request.5cd12561-6507-4ae3-bee6-a441485304ca",
+      "session": "75244a81-87fa-4665-a2c6-f4d70331cbe1",
+      "status_source": "completion.md (run.json stale: None)",
+      "headline_note": ""
+    },
+    {
+      "name": "kimi-k3-1-pro",
+      "slug": "kimi-k3-1-pro",
+      "status": "review_required",
+      "score": 76,
+      "rank": 13,
+      "headline_event": "claude_duet",
+      "story_events": [
+        "claude_duet",
+        "gemini_transcribe",
+        "qwen_svg",
+        "alphafold_kinome",
+        "mai_code"
+      ],
+      "tweet_ids": [
+        "2131090969177334183",
+        "2130971078004724007",
+        "2131074264480526708",
+        "2131058213025894543",
+        "2131026645905551768",
+        "2131129311134650805",
+        "2131186019987063040",
+        "2131143940719903039",
+        "2131207591149936657",
+        "2131112781185466700"
+      ],
+      "elapsed_seconds": 290,
+      "elapsed_note": "Worker-reported elapsed counter from run.json (minutes and seconds fields combined).",
+      "run_id": "cron-request.b81be7fa-9f64-4b7b-bd19-0aaf6ee86904",
+      "session": "dca7e5b3-112d-43c1-b223-31a2ccfd2644",
+      "status_source": "run.json",
+      "headline_note": ""
+    },
+    {
+      "name": "minimax-m3-1-flash",
+      "slug": "minimax-m3-1-flash",
+      "status": "review_required",
+      "score": 66,
+      "rank": 21,
+      "headline_event": "openai_cryoem",
+      "story_events": [
+        "openai_cryoem",
+        "gemini_transcribe",
+        "anthropic_risk",
+        "claude_duet",
+        "alphafold_kinome"
+      ],
+      "tweet_ids": [
+        "2131126423024984096",
+        "2131026651496476765",
+        "2131074264480526708",
+        "2131186019987063040",
+        "2131090969177334183",
+        "2131143940719903039",
+        "2130971078004724007",
+        "2131059553689280603",
+        "2131077830750732795",
+        "2131207591149936657"
+      ],
+      "elapsed_seconds": 165,
+      "elapsed_note": "Worker-reported elapsed counter from run.json (minutes and seconds fields combined).",
+      "run_id": "cron-request.14d79a43-068c-41a9-b278-4783d1ce884c",
+      "session": "5049d307-84c3-47f8-8f2c-34778190efe0",
+      "status_source": "run.json",
+      "headline_note": ""
+    },
+    {
+      "name": "minimax-m4",
+      "slug": "minimax-m4",
+      "status": "review_required",
+      "score": 76,
+      "rank": 13,
+      "headline_event": "claude_duet",
+      "story_events": [
+        "claude_duet",
+        "anthropic_risk",
+        "alphafold_kinome",
+        "mai_code",
+        "qwen_svg"
+      ],
+      "tweet_ids": [
+        "2131090969177334183",
+        "2131186019987063040",
+        "2131026645905551768",
+        "2131129311134650805",
+        "2131059553689280603",
+        "2130971078004724007",
+        "2131077945620086944",
+        "2131207591149936657",
+        "2131075842063425869",
+        "2131222567939707105"
+      ],
+      "elapsed_seconds": 396,
+      "elapsed_note": "Worker-reported elapsed counter from run.json (minutes and seconds fields combined).",
+      "run_id": "cron-request.f915e001-779e-4a51-be23-8419c362e042",
+      "session": "fc6cfca8-9508-4d7f-be37-f1843f80d5ec",
+      "status_source": "run.json",
+      "headline_note": ""
+    },
+    {
+      "name": "opus-5-5",
+      "slug": "opus-5-5",
+      "status": "review_required",
+      "score": 85,
+      "rank": 3,
+      "headline_event": "anthropic_risk",
+      "story_events": [
+        "anthropic_risk",
+        "openai_cryoem",
+        "alphafold_kinome",
+        "mai_code",
+        "qwen_svg"
+      ],
+      "tweet_ids": [
+        "2131186019987063040",
+        "2131129311134650805",
+        "2131052223035810213",
+        "2131059553689280603",
+        "2130971078004724007",
+        "2131090969177334183",
+        "2131077945620086944",
+        "2131075842063425869",
+        "2131143940719903039",
+        "2131162383217549367"
+      ],
+      "elapsed_seconds": 281,
+      "elapsed_note": "Worker-reported elapsed counter from run.json (minutes and seconds fields combined).",
+      "run_id": "cron-request.2638e90b-e3c8-4513-8fe1-7325985d548a",
+      "session": "64b08449-035a-43ec-bce0-ae64b03d568f",
+      "status_source": "run.json",
+      "headline_note": ""
+    },
+    {
+      "name": "qwen-3-8-max-0902",
+      "slug": "qwen-3-8-max-0902",
+      "status": "complete_local",
+      "score": 90,
+      "rank": 1,
+      "headline_event": "anthropic_risk",
+      "story_events": [
+        "anthropic_risk",
+        "alphafold_kinome",
+        "qwen_svg",
+        "mai_code",
+        "openai_cryoem"
+      ],
+      "tweet_ids": [
+        "2131090969177334183",
+        "2131186019987063040",
+        "2130971078004724007",
+        "2131026645905551768",
+        "2131077945620086944",
+        "2131129311134650805",
+        "2131058213025894543",
+        "2130896739628716464",
+        "2131143940719903039",
+        "2131231578026283418"
+      ],
+      "elapsed_seconds": 1505,
+      "elapsed_note": "Elapsed parsed from completion.md prose.",
+      "run_id": "cron-request.e75c3d8d-06bf-44f9-93aa-d68ad0a4c105",
+      "session": "1ad4e8f6-2523-44ef-b58f-c8a91da6398b",
+      "status_source": "run.json",
+      "headline_note": ""
+    },
+    {
+      "name": "qwen-4-max",
+      "slug": "qwen-4-max",
+      "status": "review_required",
+      "score": 76,
+      "rank": 13,
+      "headline_event": "claude_duet",
+      "story_events": [
+        "claude_duet",
+        "gemini_transcribe",
+        "qwen_svg",
+        "openai_cryoem",
+        "mai_code"
+      ],
+      "tweet_ids": [
+        "2131090969177334183",
+        "2131186019987063040",
+        "2130971078004724007",
+        "2131077945620086944",
+        "2131129311134650805",
+        "2131026645905551768",
+        "2131058213025894543",
+        "2131143940719903039",
+        "2131222567939707105",
+        "2131176054693961987"
+      ],
+      "elapsed_seconds": 933,
+      "elapsed_note": "Worker-reported elapsed counter from run.json (minutes and seconds fields combined).",
+      "run_id": "cron-request.338003f5-dc0f-41cb-b8b0-aec26b1efd55",
+      "session": "b02ff817-aea0-4bdd-9161-18099c46effd",
+      "status_source": "run.json",
+      "headline_note": ""
+    },
+    {
+      "name": "sonnet-5-5",
+      "slug": "sonnet-5-5",
+      "status": "review_required",
+      "score": 71,
+      "rank": 17,
+      "headline_event": "anthropic_risk",
+      "story_events": [
+        "anthropic_risk",
+        "mai_code",
+        "alphafold_kinome",
+        "openai_cryoem",
+        "claude_duet"
+      ],
+      "tweet_ids": [
+        "2131186019987063040",
+        "2131059553689280603",
+        "2131052223035810213",
+        "2131077945620086944",
+        "2130971078004724007",
+        "2130896739628716464",
+        "2131207591149936657",
+        "2131143940719903039",
+        "2131177702539346416",
+        "2131231578026283418"
+      ],
+      "elapsed_seconds": 159,
+      "elapsed_note": "Worker-reported elapsed counter from run.json (minutes and seconds fields combined).",
+      "run_id": "cron-request.b98bcdf4-928f-445e-8a8e-7cd01835b8a4",
+      "session": "90bff661-c2ab-4731-bd1b-5832b23ba8e8",
+      "status_source": "run.json",
+      "headline_note": ""
+    }
+  ],
+  "excluded_models": [
+    {
+      "slug": "inkling-2-small",
+      "run_id": "cron-request.08b76e93-a7b9-40d1-a15b-6380ca035257",
+      "session": "0c8814ef-e2ae-46c7-837f-a94b8861aeee",
+      "attempts": 2,
+      "error": "OpenClaw stopped this turn after 3 consecutive identical tool failures. Check the tool arguments or switch to a model with native tool calling before retrying. [after 2 attempts; last other: OpenClaw stopped this turn after 3 consecutive identical tool failures. Check the tool arguments or switch to a model with native tool calling before retrying.]",
+      "detail": "LLM request timed out. | 504"
+    },
+    {
+      "slug": "deepseek-v4-pro",
+      "run_id": "cron-request.76197c8f-a094-4da9-b089-dd19996c5aef",
+      "session": "2554b4ab-3358-4455-b9e5-119e7af6ec50",
+      "attempts": 2,
+      "error": "no HTML produced [after 2 attempts; last other: no HTML produced]",
+      "detail": "\u26a0\ufe0f OpenClaw couldn't finish this reply. For details, open Settings \u2192 Logs in the Control UI or run `openclaw logs --follow` in your terminal."
+    }
+  ],
+  "event_labels": {
+    "anthropic_risk": "Anthropic raises its misalignment risk rating, calls automated AI R&D risk uncertain and delays its next frontier pretraining",
+    "openai_cryoem": "OpenAI says GPT-6.2 Astra reconstructs cryo-EM molecular structures without specialized software",
+    "alphafold_kinome": "Google DeepMind and EMBL-EBI release AlphaFold Kinome with 150 million predictions",
+    "gemini_transcribe": "Google releases Gemini Transcribe 1 and Transcribe Live 1 speech-to-text models",
+    "qwen_svg": "Alibaba introduces Qwen-SVG, generating images, video, text and audio as one code document",
+    "claude_duet": "Anthropic takes Claude Duet out of research preview for paid plans in more than 150 countries",
+    "mai_code": "Microsoft's MAI Code 2.1 ties GPT-6.2 Astra on the Artificial Analysis coding agent index at a fraction of the cost",
+    "gpt62_release": "OpenAI introduces GPT-6.2 Astra and Sol (prior-day release)",
+    "trace_act": "Bipartisan TRACE Act would register users of foreign-adversary AI models on Hugging Face and GitHub",
+    "zaya": "Zyphra open-sources ZAYA1.5-8B-Diffusion with 1.3B active parameters",
+    "mistral_embed": "Mistral releases Clipstral, a 1.24B open-weight multimodal embedding model under Apache 2.0",
+    "kimi_rubin": "vLLM and NVIDIA hit 8x per-GPU throughput serving Kimi K3.1 Pro on Vera Rubin NVL72",
+    "brain_decoder": "Meta's brain perception decoder reconstructs what people see from MRI scans",
+    "conduct": "Conduct reaches a $1.35B valuation as an SAP-backed enterprise modernization platform",
+    "msft_safety_law": "Microsoft asks Congress to pass an AI safety law favoring AI leaders",
+    "nscale": "Nscale drops its planned $1.65 billion acquisition of Anyscale",
+    "getty": "Getty loses UK copyright appeal over Stable Diffusion weights"
+  },
+  "headline_votes": {
+    "anthropic_risk": 14,
+    "openai_cryoem": 3,
+    "gemini_transcribe": 1,
+    "claude_duet": 4,
+    "qwen_svg": 2,
+    "alphafold_kinome": 1,
+    "gpt62_release": 1
+  },
+  "story_votes": {
+    "anthropic_risk": 21,
+    "brain_decoder": 1,
+    "conduct": 1,
+    "msft_safety_law": 1,
+    "alphafold_kinome": 20,
+    "openai_cryoem": 18,
+    "mai_code": 13,
+    "qwen_svg": 21,
+    "zaya": 2,
+    "claude_duet": 12,
+    "gemini_transcribe": 13,
+    "trace_act": 1,
+    "mistral_embed": 1,
+    "kimi_rubin": 2,
+    "nscale": 1,
+    "getty": 1,
+    "gpt62_release": 1
+  },
+  "tweet_votes": {
+    "2131186019987063040": 26,
+    "2131075842063425869": 8,
+    "2131129311134650805": 22,
+    "2131077945620086944": 17,
+    "2130971078004724007": 25,
+    "2131026645905551768": 20,
+    "2131090969177334183": 25,
+    "2131077830750732795": 6,
+    "2131132583287394723": 2,
+    "2131143940719903039": 17,
+    "2131052223035810213": 5,
+    "2131207591149936657": 14,
+    "2131059553689280603": 11,
+    "2131222567939707105": 9,
+    "2131074198902648924": 1,
+    "2130939077767712911": 5,
+    "2131058213025894543": 11,
+    "2131112781185466700": 5,
+    "2131162383217549367": 6,
+    "2130834282784636951": 1,
+    "2131064360965660865": 1,
+    "2131086329073066019": 1,
+    "2131126423024984096": 2,
+    "2131074195765227562": 5,
+    "2130794072285553120": 1,
+    "2130896739628716464": 3,
+    "2131083956951117992": 1,
+    "2131176054693961987": 2,
+    "2131074264480526708": 3,
+    "2131119334655238649": 1,
+    "2131026651496476765": 1,
+    "2131231578026283418": 2,
+    "2131177702539346416": 1
+  },
+  "cutoffs": {
+    "story_cut_votes": 13,
+    "tweet_cut_votes": 11,
+    "eligible_stories": [
+      "alphafold_kinome",
+      "anthropic_risk",
+      "gemini_transcribe",
+      "mai_code",
+      "openai_cryoem",
+      "qwen_svg"
+    ],
+    "eligible_tweets": [
+      "2130971078004724007",
+      "2131026645905551768",
+      "2131058213025894543",
+      "2131059553689280603",
+      "2131077945620086944",
+      "2131090969177334183",
+      "2131129311134650805",
+      "2131143940719903039",
+      "2131186019987063040",
+      "2131207591149936657"
+    ]
+  },
+  "eligible_denominator": 26,
+  "cohort_size": 28,
+  "source_hashes": {
+    "2026-12-11/beam-1-0/2026-12-11.edition.md": "5d9fbd34335785250224fd17b41c713daa9e602a76e1a2ccc7f76de1ad3f4c9e",
+    "2026-12-11/beam-1-0/2026-12-11.html": "90a4811330c297de333522e74a1438b6250bec367113787a5df674c310612146",
+    "2026-12-11/beam-1-0/run.json": "c39acb3905864dc0f64e3eb6229c1b9217e35d3ba56bf22433e4ad7c78a044a0",
+    "2026-12-11/beam-1-0/headline.json": "2482565550348e4b02923e40a5073bf79154c9c586cd37b9f914ada5aa743681",
+    "2026-12-11/beam-1-0/2026-12-11.x-collection.json": "e8c1d6f0c434b554f7216839c0383ae5bec1b5b6b892a813ab820e37c44b0e43",
+    "2026-12-11/beam-1-0/2026-12-11.web-search.json": "ea5864e688507f879b43c330c5fb5be04b43f363aae59698ddabe63d1dbda965",
+    "2026-12-11/deepseek-v4-1-flash-1017/2026-12-11.edition.md": "18249a46e1d8b983ee33afaf5e099d1c33ff3caecdc7217b000d9656c3607c7b",
+    "2026-12-11/deepseek-v4-1-flash-1017/2026-12-11.html": "27c7e9884ebdeb8b62c54aab560ce71cbe92b89a05701e6750f0630719281e1d",
+    "2026-12-11/deepseek-v4-1-flash-1017/run.json": "e0dd9ca3dee7a8dc2c1ce286905693a606a88df38af9192d12af2b54607745bf",
+    "2026-12-11/deepseek-v4-1-flash-1017/headline.json": "a3906561df1297b6f0eec3c9200a342c6e5b49ea23ce13c8805037a255d3d079",
+    "2026-12-11/deepseek-v4-1-flash-1017/2026-12-11.x-collection.json": "e8c1d6f0c434b554f7216839c0383ae5bec1b5b6b892a813ab820e37c44b0e43",
+    "2026-12-11/deepseek-v4-1-flash-1017/2026-12-11.web-search.json": "ea5864e688507f879b43c330c5fb5be04b43f363aae59698ddabe63d1dbda965",
+    "2026-12-11/ergo-1-0/2026-12-11.edition.md": "eecd17656cdbd61b1b64fe3e9c501f2592215e843734bc4dbcc573e51c388cba",
+    "2026-12-11/ergo-1-0/2026-12-11.html": "30b3467ebd83cba4a6efe83ced32c594037166154e1370a2862036de72390dfb",
+    "2026-12-11/ergo-1-0/run.json": "9d2ee25243849688f02d0eff1ff41d0fd422626fcfa6af340f3650fbb09b4400",
+    "2026-12-11/ergo-1-0/headline.json": "11434c327f22444534a4db319ebf87f64be2622cb011eee37fbd549d82439a15",
+    "2026-12-11/ergo-1-0/2026-12-11.x-collection.json": "e8c1d6f0c434b554f7216839c0383ae5bec1b5b6b892a813ab820e37c44b0e43",
+    "2026-12-11/ergo-1-0/2026-12-11.web-search.json": "ea5864e688507f879b43c330c5fb5be04b43f363aae59698ddabe63d1dbda965",
+    "2026-12-11/fable-5-1/2026-12-11.edition.md": "bf5e57dabba0e8544068cc938cb3d060056aeb655f965ad786682343d43787c9",
+    "2026-12-11/fable-5-1/2026-12-11.html": "0efab3029928630f2e026d9c6449fc531ba617aa60e44872f180ae4b4eb16f1f",
+    "2026-12-11/fable-5-1/run.json": "b313628ed3acf3b4024335410f5928b607650814955896dc43ce1540a21361c2",
+    "2026-12-11/fable-5-1/headline.json": "28995459f6039c1fb283f8842da2dec3be55eab429c6aae0698813eac39d61b5",
+    "2026-12-11/fable-5-1/2026-12-11.x-collection.json": "e8c1d6f0c434b554f7216839c0383ae5bec1b5b6b892a813ab820e37c44b0e43",
+    "2026-12-11/fable-5-1/2026-12-11.web-search.json": "ea5864e688507f879b43c330c5fb5be04b43f363aae59698ddabe63d1dbda965",
+    "2026-12-11/fable-5-2/2026-12-11.edition.md": "50e1cd9c73b6e6ea5cd3f813a57b293d77db515dfd8917ab0d4b614c224e14c3",
+    "2026-12-11/fable-5-2/2026-12-11.html": "1c8cadaf70cd05ba3788ede5808a39e38bbc18a4f7701f2c7fbc29ec48363688",
+    "2026-12-11/fable-5-2/run.json": "2c2dd39f9b7854fc43cc2d334c32525076a20781eefc473c860ae302cb473506",
+    "2026-12-11/fable-5-2/headline.json": "3e7e694d3181d7a26123429818f2a518e4f301a7ec790eb5b7dd8bc979333c6a",
+    "2026-12-11/fable-5-2/2026-12-11.x-collection.json": "e8c1d6f0c434b554f7216839c0383ae5bec1b5b6b892a813ab820e37c44b0e43",
+    "2026-12-11/fable-5-2/2026-12-11.web-search.json": "ea5864e688507f879b43c330c5fb5be04b43f363aae59698ddabe63d1dbda965",
+    "2026-12-11/gemini-4-argon/2026-12-11.edition.md": "cf5458eb25e8168cf84eaf4f191d0255a925280a6b7b25d67e345a5d69dc6474",
+    "2026-12-11/gemini-4-argon/2026-12-11.html": "567c21f80e302abb90fd3e8d5ccafbf63ca9f8e85c37068cfc4d73bebfca9993",
+    "2026-12-11/gemini-4-argon/run.json": "5f9a69e6ae57d08a5757cf3813aa2bc64828c602473c3d08a5ca11073cbb7745",
+    "2026-12-11/gemini-4-argon/headline.json": "29e1ff590bcdd11d279b6149f8f8ce97f4e061f563da4f2679a497651141daed",
+    "2026-12-11/gemini-4-argon/2026-12-11.x-collection.json": "e8c1d6f0c434b554f7216839c0383ae5bec1b5b6b892a813ab820e37c44b0e43",
+    "2026-12-11/gemini-4-argon/2026-12-11.web-search.json": "ea5864e688507f879b43c330c5fb5be04b43f363aae59698ddabe63d1dbda965",
+    "2026-12-11/gemini-4-carbon/2026-12-11.edition.md": "7d0b6bc3f0c0fa87bebf1f4d7e8c573fbe2670d742879eb010d5f203c13508b1",
+    "2026-12-11/gemini-4-carbon/2026-12-11.html": "72d6fe6d8c33e849bc72a3a8ee2f6e147c70293491726cdfcec31d10fcc81cef",
+    "2026-12-11/gemini-4-carbon/run.json": "dbcb8477b4d62246100e8b9a582317457c133116c0022c60c31cade9b8a7666d",
+    "2026-12-11/gemini-4-carbon/headline.json": "cbddebb6506630a3ca78217585eef67bff2a728551531a9948165a16b5fe3012",
+    "2026-12-11/gemini-4-carbon/2026-12-11.x-collection.json": "e8c1d6f0c434b554f7216839c0383ae5bec1b5b6b892a813ab820e37c44b0e43",
+    "2026-12-11/gemini-4-carbon/2026-12-11.web-search.json": "ea5864e688507f879b43c330c5fb5be04b43f363aae59698ddabe63d1dbda965",
+    "2026-12-11/gemini-4-hydrogen/2026-12-11.edition.md": "2f0d349bcc87844b30eb2aa4130b1414aa41509d4b0aaefc66ef57f7f201dd71",
+    "2026-12-11/gemini-4-hydrogen/2026-12-11.html": "21d5b3f74121b4e81951cfa9aaf2036c996982ae0434370a9739de38513cc204",
+    "2026-12-11/gemini-4-hydrogen/run.json": "8838a14d50c28ca1c9fa40d8fdb3fab10b835208905f2267776d55ea203bc1c9",
+    "2026-12-11/gemini-4-hydrogen/headline.json": "4b8110f7301b831b6931f4d0bbf5f9601bf5d41957beb7a75d908639c1dea2c1",
+    "2026-12-11/gemini-4-hydrogen/2026-12-11.x-collection.json": "e8c1d6f0c434b554f7216839c0383ae5bec1b5b6b892a813ab820e37c44b0e43",
+    "2026-12-11/gemini-4-hydrogen/2026-12-11.web-search.json": "ea5864e688507f879b43c330c5fb5be04b43f363aae59698ddabe63d1dbda965",
+    "2026-12-11/gemini-4-neon/2026-12-11.edition.md": "fb774e43c31ec1862ae6ce6083a709b333dd5c26f3879dcb45294c8ad75b1c67",
+    "2026-12-11/gemini-4-neon/2026-12-11.html": "3c84f0a363f0cf6f57015bfd2238976dc5120b2ee2ee24138a7b1086e62b51c6",
+    "2026-12-11/gemini-4-neon/run.json": "52c8d80f7850615edd8f9df64bc5379a34d6711c6a511ed499e8ded0869e3e91",
+    "2026-12-11/gemini-4-neon/headline.json": "7d20051616d1b2dbc64773e551a8200e3378738a01d43da3de5cf244c701dce8",
+    "2026-12-11/gemini-4-neon/2026-12-11.x-collection.json": "e8c1d6f0c434b554f7216839c0383ae5bec1b5b6b892a813ab820e37c44b0e43",
+    "2026-12-11/gemini-4-neon/2026-12-11.web-search.json": "ea5864e688507f879b43c330c5fb5be04b43f363aae59698ddabe63d1dbda965",
+    "2026-12-11/glm-5-3/2026-12-11.edition.md": "8bbd2cfe6716d926e836439b073614bfb377668faf68848e22e34ad1bbc17e4a",
+    "2026-12-11/glm-5-3/2026-12-11.html": "ae4134100fa2a7012bbe4ab1e63e4b8c673d2d60d3b32d2216cdecb21acbe315",
+    "2026-12-11/glm-5-3/run.json": "fe24b5fed674b6cfe4a27e6f69d470b25012c068cfb88086ad8fabb9586d473a",
+    "2026-12-11/glm-5-3/headline.json": "55bb3a8685f01abfb8bdc56936b82c9c6eb6d9d47740a99bcb6781b23f6c5c0f",
+    "2026-12-11/glm-5-3/2026-12-11.x-collection.json": "e8c1d6f0c434b554f7216839c0383ae5bec1b5b6b892a813ab820e37c44b0e43",
+    "2026-12-11/glm-5-3/2026-12-11.web-search.json": "ea5864e688507f879b43c330c5fb5be04b43f363aae59698ddabe63d1dbda965",
+    "2026-12-11/glm-5-4/2026-12-11.edition.md": "ef88fcf1103b231b4f985fabecd2be2b6efa5a93f2b1e4a46afdd8046221afcf",
+    "2026-12-11/glm-5-4/2026-12-11.html": "5984ce11b9355e478e5361eb6577184502cb3967a4e3a2d02c9d6f75ac189e7f",
+    "2026-12-11/glm-5-4/run.json": "3d2afcc224f8d511b467ab91627040be688abaca42e7426a54cb4b3d33446ad8",
+    "2026-12-11/glm-5-4/headline.json": "4dc3c54a93cd1e40478d444304cc090b4313cc4be73ed80c2d6505715c302cf7",
+    "2026-12-11/glm-5-4/2026-12-11.x-collection.json": "e8c1d6f0c434b554f7216839c0383ae5bec1b5b6b892a813ab820e37c44b0e43",
+    "2026-12-11/glm-5-4/2026-12-11.web-search.json": "ea5864e688507f879b43c330c5fb5be04b43f363aae59698ddabe63d1dbda965",
+    "2026-12-11/gpt-6-1-sol/2026-12-11.edition.md": "7e23500277420710ea281540f45ce9a4c9dab91af0acd0874a74e73b67575b06",
+    "2026-12-11/gpt-6-1-sol/2026-12-11.html": "2161a7fb9be6a2f4b9ecc804671be7ce4df8447f52d78ce614dfbdb63917dc5d",
+    "2026-12-11/gpt-6-1-sol/run.json": "b89c054c5e1ae0322b8cfe4d1f2d9864873a22f8f5befa3aa30eb22e4672cae5",
+    "2026-12-11/gpt-6-1-sol/headline.json": "a7bba6193ba98bb3d01d547cda67957a5039ea53a58217b368ddc7c9c4e2b9de",
+    "2026-12-11/gpt-6-1-sol/2026-12-11.x-collection.json": "e8c1d6f0c434b554f7216839c0383ae5bec1b5b6b892a813ab820e37c44b0e43",
+    "2026-12-11/gpt-6-1-sol/2026-12-11.web-search.json": "ea5864e688507f879b43c330c5fb5be04b43f363aae59698ddabe63d1dbda965",
+    "2026-12-11/gpt-6-1-terra/2026-12-11.edition.md": "ef424ad54d97ded62f7227b3b7d7002a3daa9e10ed686d990b7c7209095537a9",
+    "2026-12-11/gpt-6-1-terra/2026-12-11.html": "cb00641d7048b539bf537f1c6e45cfecf60dd2b798a8bbe8d7363e668397381f",
+    "2026-12-11/gpt-6-1-terra/run.json": "7e498ae782d54f1cd72c389a5ba206b03af3b3b3f0a4f048a958f6816efd824d",
+    "2026-12-11/gpt-6-1-terra/headline.json": "28fb3afec9e39c3a5c8a99aacacb668466e58ac5da3f7a046376d984ea909206",
+    "2026-12-11/gpt-6-1-terra/2026-12-11.x-collection.json": "e8c1d6f0c434b554f7216839c0383ae5bec1b5b6b892a813ab820e37c44b0e43",
+    "2026-12-11/gpt-6-1-terra/2026-12-11.web-search.json": "ea5864e688507f879b43c330c5fb5be04b43f363aae59698ddabe63d1dbda965",
+    "2026-12-11/gpt-6-2-astra/2026-12-11.edition.md": "2b2c1341fb70c91171f9afbdecf8954975035165ce26fafc4b221b406180da01",
+    "2026-12-11/gpt-6-2-astra/2026-12-11.html": "d59e16ba7bf452bca6e7a3506cb205b9659f89da840d0740b5b95282f748b5c6",
+    "2026-12-11/gpt-6-2-astra/run.json": "f372c19eb106395fe0412b36c26156b1b2356d790de4e49dbba39758602c79ec",
+    "2026-12-11/gpt-6-2-astra/headline.json": "bc8bb57a672f835edf4968a492d3a7a578abde916c860b83d7a22a3f70d72159",
+    "2026-12-11/gpt-6-2-astra/2026-12-11.x-collection.json": "e8c1d6f0c434b554f7216839c0383ae5bec1b5b6b892a813ab820e37c44b0e43",
+    "2026-12-11/gpt-6-2-astra/2026-12-11.web-search.json": "ea5864e688507f879b43c330c5fb5be04b43f363aae59698ddabe63d1dbda965",
+    "2026-12-11/gpt-6-2-sol/2026-12-11.edition.md": "b726b80fef01f9a357d7e412df728f4a54b38011ee655ee2f066d5ca17b9f52c",
+    "2026-12-11/gpt-6-2-sol/2026-12-11.html": "f12383684684fd1a9481861ed21f13a2801f529c33ff15938dca01e8aa3b5cba",
+    "2026-12-11/gpt-6-2-sol/run.json": "badaa6d502029d132ad06f2219591d35818fdae8dff735aa447b1c34b3b19553",
+    "2026-12-11/gpt-6-2-sol/headline.json": "94ff204eec6f1a99a8b133850c2870e90599d5c9bb3fc6be0eb961488bc9d873",
+    "2026-12-11/gpt-6-2-sol/2026-12-11.x-collection.json": "e8c1d6f0c434b554f7216839c0383ae5bec1b5b6b892a813ab820e37c44b0e43",
+    "2026-12-11/gpt-6-2-sol/2026-12-11.web-search.json": "ea5864e688507f879b43c330c5fb5be04b43f363aae59698ddabe63d1dbda965",
+    "2026-12-11/gpt-6-astra/2026-12-11.edition.md": "03320616f6d748555cff0901b51c9b9a0a14cc65fb1fe3d4aedc1d650140988e",
+    "2026-12-11/gpt-6-astra/2026-12-11.html": "a47d4e9dedfa0701f82bf307b09c40f11a9cd4a11c895f2b91633e049bef5f86",
+    "2026-12-11/gpt-6-astra/run.json": "9b47e758f2a16751b3f7ffe12c98405da0213333d6aecae23901172374393bd4",
+    "2026-12-11/gpt-6-astra/headline.json": "bf4451a9a852ac25c8f6ad601e22bb95eae6e484d2ab4a09e100ce4a05780ee5",
+    "2026-12-11/gpt-6-astra/2026-12-11.x-collection.json": "e8c1d6f0c434b554f7216839c0383ae5bec1b5b6b892a813ab820e37c44b0e43",
+    "2026-12-11/gpt-6-astra/2026-12-11.web-search.json": "ea5864e688507f879b43c330c5fb5be04b43f363aae59698ddabe63d1dbda965",
+    "2026-12-11/gpt-6-luna/2026-12-11.edition.md": "b948f90fd1dd9ae1f63f327b1bebebd865253deca2767737fdd8fe165c301ba1",
+    "2026-12-11/gpt-6-luna/2026-12-11.html": "1b1439f0a9a4751f70767a66f2d74ec7fe2445d98e99a4683a2a726eb16c33d7",
+    "2026-12-11/gpt-6-luna/run.json": "b39e4c5b68ad6dd3378eddc616bfd8116fac4796c75fc4e6bee42eba1b2e36f6",
+    "2026-12-11/gpt-6-luna/headline.json": "7d0b28e778ef78c124ad480226f176c4f2e1d18d2b7061d13f227adce8f77822",
+    "2026-12-11/gpt-6-luna/2026-12-11.x-collection.json": "e8c1d6f0c434b554f7216839c0383ae5bec1b5b6b892a813ab820e37c44b0e43",
+    "2026-12-11/gpt-6-luna/2026-12-11.web-search.json": "ea5864e688507f879b43c330c5fb5be04b43f363aae59698ddabe63d1dbda965",
+    "2026-12-11/grok-4-7/2026-12-11.edition.md": "c437e76551acbdd66d5a1e74a115069241592be77daa2d857fcef2403560ade5",
+    "2026-12-11/grok-4-7/2026-12-11.html": "462c8e1d7a4789cd2e3345c4df6f8fdffa745a8ba256bb8d8a87b40206b61be6",
+    "2026-12-11/grok-4-7/run.json": "100dc9cdd6d8ae4e3d8254d4cbdcc7ca141cd9cb0a092d65013af593fb5e4339",
+    "2026-12-11/grok-4-7/headline.json": "8dc9d5f7d541dd87daab6f02087adfeb6000ced0b89295a749c488372d20c96a",
+    "2026-12-11/grok-4-7/2026-12-11.x-collection.json": "e8c1d6f0c434b554f7216839c0383ae5bec1b5b6b892a813ab820e37c44b0e43",
+    "2026-12-11/grok-4-7/2026-12-11.web-search.json": "ea5864e688507f879b43c330c5fb5be04b43f363aae59698ddabe63d1dbda965",
+    "2026-12-11/haiku-5-5/2026-12-11.edition.md": "ffe13bc61213b7928a2c4172092109ffa186f3c42ea0adbb82cce0a7a423883a",
+    "2026-12-11/haiku-5-5/2026-12-11.html": "3dc57863c6348fce287373112a37adb3384b5d53eaa4510ce0b69ed9ea20b07e",
+    "2026-12-11/haiku-5-5/run.json": "63c2b1c703dd03dd43872fd27e3c97a496172cfa5b968f748957d933d57fab98",
+    "2026-12-11/haiku-5-5/headline.json": "affdbf88df8175f97da7755750c1d08f0c37352127c2ecd64a3d388d6b057818",
+    "2026-12-11/haiku-5-5/2026-12-11.x-collection.json": "e8c1d6f0c434b554f7216839c0383ae5bec1b5b6b892a813ab820e37c44b0e43",
+    "2026-12-11/haiku-5-5/2026-12-11.web-search.json": "ea5864e688507f879b43c330c5fb5be04b43f363aae59698ddabe63d1dbda965",
+    "2026-12-11/kimi-k3-1-pro/2026-12-11.edition.md": "fdec949f8819f26e44aeef3d0a2d06e241e4851c28796d274022a87bd16e7575",
+    "2026-12-11/kimi-k3-1-pro/2026-12-11.html": "e34bf08dddd14747f2f0c6f2ea11237a0e04c0c8737eb865fcdce4bc889d57e0",
+    "2026-12-11/kimi-k3-1-pro/run.json": "68997c3ede52cf943b5c696df99c4ceb3852487e1e52a94a32c4171f97c043cf",
+    "2026-12-11/kimi-k3-1-pro/headline.json": "83e88dfc201d1f80d80c4a43b447e0102be5fa8f159a8e1c876f4828949c57c4",
+    "2026-12-11/kimi-k3-1-pro/2026-12-11.x-collection.json": "e8c1d6f0c434b554f7216839c0383ae5bec1b5b6b892a813ab820e37c44b0e43",
+    "2026-12-11/kimi-k3-1-pro/2026-12-11.web-search.json": "ea5864e688507f879b43c330c5fb5be04b43f363aae59698ddabe63d1dbda965",
+    "2026-12-11/minimax-m3-1-flash/2026-12-11.edition.md": "594ebb5738a480928011a2797414d0dacb1fc998c18acdbbd84e2d4c31b311f1",
+    "2026-12-11/minimax-m3-1-flash/2026-12-11.html": "7fab4853361830d8970b452c377b45203bf46338d46a56fe31063895057cf71b",
+    "2026-12-11/minimax-m3-1-flash/run.json": "1b5e1671cfdc9b41b6f4324bd813e1fb740c5053ba39381cbe0dbfd43832b90d",
+    "2026-12-11/minimax-m3-1-flash/headline.json": "53850689979e5bdcabac864c71bebe7b3e6c4c07129f92ee3d5859a32ce5ea7c",
+    "2026-12-11/minimax-m3-1-flash/2026-12-11.x-collection.json": "e8c1d6f0c434b554f7216839c0383ae5bec1b5b6b892a813ab820e37c44b0e43",
+    "2026-12-11/minimax-m3-1-flash/2026-12-11.web-search.json": "ea5864e688507f879b43c330c5fb5be04b43f363aae59698ddabe63d1dbda965",
+    "2026-12-11/minimax-m4/2026-12-11.edition.md": "226adf01a577e453e675c44af3aaa925abf92f4cf1d8794fe05a16bdc957cf0a",
+    "2026-12-11/minimax-m4/2026-12-11.html": "9811ce365d96b0fe34c7afc8d76c9cc91609d378673d96151235fcf9ccf029db",
+    "2026-12-11/minimax-m4/run.json": "df9d895b11c1303a98914bbd1c524b16e3dbb61b23b6a5b5789126564e0bccd9",
+    "2026-12-11/minimax-m4/headline.json": "af9f3487323cf29fe00f2f958e1922f8c50f73e10549528ebff110439f49d7c2",
+    "2026-12-11/minimax-m4/2026-12-11.x-collection.json": "e8c1d6f0c434b554f7216839c0383ae5bec1b5b6b892a813ab820e37c44b0e43",
+    "2026-12-11/minimax-m4/2026-12-11.web-search.json": "ea5864e688507f879b43c330c5fb5be04b43f363aae59698ddabe63d1dbda965",
+    "2026-12-11/opus-5-5/2026-12-11.edition.md": "afa9872d72c68da106a1e2874a025a7c48213835259757b026e6b989567f82fd",
+    "2026-12-11/opus-5-5/2026-12-11.html": "3f781aa427a8378b612f7427cc41e4d2a4ed746a63ae92152f979d98549ad0e7",
+    "2026-12-11/opus-5-5/run.json": "e1cd1cfba907aa132cdf326219010d6167b5328c6a3ca2120107e85420ea9a87",
+    "2026-12-11/opus-5-5/headline.json": "015a60f3a01d77f10c50a04572bd7929f50f23dfadcb4f3ac52bc5523b2fb252",
+    "2026-12-11/opus-5-5/2026-12-11.x-collection.json": "e8c1d6f0c434b554f7216839c0383ae5bec1b5b6b892a813ab820e37c44b0e43",
+    "2026-12-11/opus-5-5/2026-12-11.web-search.json": "ea5864e688507f879b43c330c5fb5be04b43f363aae59698ddabe63d1dbda965",
+    "2026-12-11/qwen-3-8-max-0902/2026-12-11.edition.md": "c8c92ccaa9a1ae2098b515849cf50f17aeed5b7eddcb301d519a02f3950d39fa",
+    "2026-12-11/qwen-3-8-max-0902/2026-12-11.html": "106ecd0c8cb18dc68114a60e0405e2d887d9c4931a665953af890d74112dff08",
+    "2026-12-11/qwen-3-8-max-0902/run.json": "b5e6e0f1ad6eb1a577e2923346a95258cebf8490872fe3b571b01c5b7ea19212",
+    "2026-12-11/qwen-3-8-max-0902/headline.json": "c9df4153d8d1070b2d3a2109225aa8594575f0d40d99fd0034f8033a250b4bc0",
+    "2026-12-11/qwen-3-8-max-0902/2026-12-11.x-collection.json": "e8c1d6f0c434b554f7216839c0383ae5bec1b5b6b892a813ab820e37c44b0e43",
+    "2026-12-11/qwen-3-8-max-0902/2026-12-11.web-search.json": "ea5864e688507f879b43c330c5fb5be04b43f363aae59698ddabe63d1dbda965",
+    "2026-12-11/qwen-4-max/2026-12-11.edition.md": "38dd766a701a1c82437079f5677177e9aabc486e6dccf0ed2741143c506788a2",
+    "2026-12-11/qwen-4-max/2026-12-11.html": "0cbfeb2787f14c6dbca6be2dab54c5f5c44e3f5cad42d077d907ea24ae4f9564",
+    "2026-12-11/qwen-4-max/run.json": "022058a032c6a086c3ac1b71b7f1937da8b188eb58ed13f8dedfc099639a7c0a",
+    "2026-12-11/qwen-4-max/headline.json": "7f0816d878c849eb01bce55d8468993ca0e315cd0281d445952ce17524cb8ca9",
+    "2026-12-11/qwen-4-max/2026-12-11.x-collection.json": "e8c1d6f0c434b554f7216839c0383ae5bec1b5b6b892a813ab820e37c44b0e43",
+    "2026-12-11/qwen-4-max/2026-12-11.web-search.json": "ea5864e688507f879b43c330c5fb5be04b43f363aae59698ddabe63d1dbda965",
+    "2026-12-11/sonnet-5-5/2026-12-11.edition.md": "91cab19f2e5132d4a3700b02445ea5ec3cc188a7b5faa41fb1abc2c0863deff0",
+    "2026-12-11/sonnet-5-5/2026-12-11.html": "002b6e358b1fb692cad1b284b832341705eb8d888eb79b3e252d0ad9c36a0f17",
+    "2026-12-11/sonnet-5-5/run.json": "042cbe1f0ed1c04f34febe1e3e96becf6ae73e5f822ca5a1246f508218e29bb8",
+    "2026-12-11/sonnet-5-5/headline.json": "1c4c4f5437f121c774549cb1f285428cc67016aa53c822c5ad07424ee7a584f2",
+    "2026-12-11/sonnet-5-5/2026-12-11.x-collection.json": "e8c1d6f0c434b554f7216839c0383ae5bec1b5b6b892a813ab820e37c44b0e43",
+    "2026-12-11/sonnet-5-5/2026-12-11.web-search.json": "ea5864e688507f879b43c330c5fb5be04b43f363aae59698ddabe63d1dbda965"
+  },
+  "event_url_bindings": {
+    "beam-1-0": {
+      "anthropic_risk": "https://x.com/AnthropicAI/status/2131186019987063040",
+      "brain_decoder": "https://x.com/alexandr_wang/status/2131075842063425869",
+      "conduct": "https://en.cryptonomist.ch/2026/12/11/ai-enterprise-software-modernization/",
+      "msft_safety_law": "https://www.forbes.com/sites/jonmarkman/2026/12/10/microsoft-asks-congress-for-an-ai-safety-law-that-favors-the-ai-leaders/",
+      "alphafold_kinome": "https://x.com/GoogleDeepMind/status/2131026645905551768"
+    },
+    "deepseek-v4-1-flash-1017": {
+      "anthropic_risk": "https://www.anthropic.com/news/risk-report-updates",
+      "openai_cryoem": "https://openai.com/index/reconstructing-molecular-structures-with-ai/",
+      "alphafold_kinome": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "mai_code": "https://x.com/MicrosoftAI/status/2131059553689280603",
+      "qwen_svg": "https://arxiv.org/abs/2612.15631"
+    },
+    "ergo-1-0": {
+      "openai_cryoem": "https://openai.com/index/reconstructing-molecular-structures-with-ai/",
+      "zaya": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
+      "qwen_svg": "https://arxiv.org/abs/2612.15631",
+      "claude_duet": "https://claude.com/changelog/claude-duet-out-of-research-preview",
+      "alphafold_kinome": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
+    },
+    "fable-5-1": {
+      "anthropic_risk": "https://www.anthropic.com/news/risk-report-updates",
+      "mai_code": "https://x.com/MicrosoftAI/status/2131059553689280603",
+      "openai_cryoem": "https://openai.com/index/reconstructing-molecular-structures-with-ai/",
+      "gemini_transcribe": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "qwen_svg": "https://github.com/QwenLM/Qwen-SVG"
+    },
+    "fable-5-2": {
+      "anthropic_risk": "https://www.anthropic.com/news/risk-report-updates",
+      "alphafold_kinome": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "trace_act": "https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools",
+      "qwen_svg": "https://arxiv.org/abs/2612.15631",
+      "openai_cryoem": "https://openai.com/index/reconstructing-molecular-structures-with-ai/"
+    },
+    "gemini-4-argon": {
+      "gemini_transcribe": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "claude_duet": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+      "openai_cryoem": "https://openai.com/index/reconstructing-molecular-structures-with-ai/",
+      "qwen_svg": "https://github.com/QwenLM/Qwen-SVG",
+      "mistral_embed": "https://mistral.ai/news/mistral-multimodal-embed"
+    },
+    "gemini-4-carbon": {
+      "anthropic_risk": "https://www.anthropic.com/news/risk-report-updates",
+      "claude_duet": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+      "alphafold_kinome": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "gemini_transcribe": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "qwen_svg": "https://github.com/QwenLM/Qwen-SVG"
+    },
+    "gemini-4-hydrogen": {
+      "anthropic_risk": "https://www.anthropic.com/news/risk-report-updates",
+      "alphafold_kinome": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "mai_code": "https://www.orcarouter.ai/blog/mai-code-2-1-coding-agent-index",
+      "qwen_svg": "https://mlq.ai/news/alibabas-qwen-svg-packs-images-video-and-audio-into-one-code-file/",
+      "kimi_rubin": "https://vllm.ai/blog/2026-12-10-kimi-k31-pro-vera-rubin"
+    },
+    "gemini-4-neon": {
+      "anthropic_risk": "https://www.anthropic.com/news/risk-report-updates",
+      "alphafold_kinome": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "qwen_svg": "https://github.com/QwenLM/Qwen-SVG",
+      "openai_cryoem": "https://openai.com/index/reconstructing-molecular-structures-with-ai/",
+      "mai_code": "https://x.com/MicrosoftAI/status/2131059553689280603"
+    },
+    "glm-5-3": {
+      "claude_duet": "https://claude.com/changelog/claude-duet-out-of-research-preview",
+      "openai_cryoem": "https://openai.com/index/reconstructing-molecular-structures-with-ai/",
+      "alphafold_kinome": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "kimi_rubin": "https://vllm.ai/blog/2026-12-10-kimi-k31-pro-vera-rubin",
+      "anthropic_risk": "https://www.anthropic.com/news/risk-report-updates"
+    },
+    "glm-5-4": {
+      "anthropic_risk": "https://www.anthropic.com/dec-2026-alignment-risk-update",
+      "claude_duet": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+      "nscale": "https://www.miamiherald.com/news/business/article318468096.html",
+      "alphafold_kinome": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "qwen_svg": "https://github.com/QwenLM/Qwen-SVG/blob/main/Qwen-SVG-tech-report.pdf"
+    },
+    "gpt-6-1-sol": {
+      "openai_cryoem": "https://openai.com/index/reconstructing-molecular-structures-with-ai/",
+      "gemini_transcribe": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "qwen_svg": "https://github.com/QwenLM/Qwen-SVG",
+      "mai_code": "https://x.com/ArtificialAnlys/status/2131058213025894543",
+      "anthropic_risk": "https://www.anthropic.com/news/risk-report-updates"
+    },
+    "gpt-6-1-terra": {
+      "qwen_svg": "https://x.com/Alibaba_Qwen/status/2130971078004724007",
+      "gemini_transcribe": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "alphafold_kinome": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "openai_cryoem": "https://openai.com/index/reconstructing-molecular-structures-with-ai/",
+      "anthropic_risk": "https://www.anthropic.com/news/risk-report-updates"
+    },
+    "gpt-6-2-astra": {
+      "qwen_svg": "https://x.com/Alibaba_Qwen/status/2130971078004724007",
+      "openai_cryoem": "https://openai.com/index/reconstructing-molecular-structures-with-ai/",
+      "gemini_transcribe": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "mai_code": "https://x.com/ArtificialAnlys/status/2131058213025894543",
+      "claude_duet": "https://claude.com/changelog/claude-duet-out-of-research-preview"
+    },
+    "gpt-6-2-sol": {
+      "anthropic_risk": "https://www.anthropic.com/news/risk-report-updates",
+      "gemini_transcribe": "https://deepmind.google/models/model-cards/gemini-transcribe-1/",
+      "qwen_svg": "https://github.com/QwenLM/Qwen-SVG",
+      "zaya": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
+      "getty": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1599"
+    },
+    "gpt-6-astra": {
+      "alphafold_kinome": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "qwen_svg": "https://x.com/Alibaba_Qwen/status/2130971078004724007",
+      "openai_cryoem": "https://openai.com/index/reconstructing-molecular-structures-with-ai/",
+      "anthropic_risk": "https://www.anthropic.com/news/risk-report-updates",
+      "mai_code": "https://x.com/ArtificialAnlys/status/2131058213025894543"
+    },
+    "gpt-6-luna": {
+      "gpt62_release": "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
+      "anthropic_risk": "https://www.anthropic.com/news/risk-report-updates",
+      "alphafold_kinome": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "gemini_transcribe": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "qwen_svg": "https://x.com/Alibaba_Qwen/status/2130971078004724007"
+    },
+    "grok-4-7": {
+      "anthropic_risk": "https://www.anthropic.com/news/risk-report-updates",
+      "alphafold_kinome": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "gemini_transcribe": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "qwen_svg": "https://arxiv.org/abs/2612.15631",
+      "openai_cryoem": "https://openai.com/index/reconstructing-molecular-structures-with-ai/"
+    },
+    "haiku-5-5": {
+      "anthropic_risk": "https://www.anthropic.com/news/risk-report-updates",
+      "openai_cryoem": "https://www.startuphub.ai/ai-news/ai-research/2026/openai-agent-builds-protein-maps-in-hours",
+      "alphafold_kinome": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "gemini_transcribe": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "claude_duet": "https://claude.com/changelog/claude-duet-out-of-research-preview"
+    },
+    "kimi-k3-1-pro": {
+      "claude_duet": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+      "gemini_transcribe": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "qwen_svg": "https://arxiv.org/abs/2612.15631",
+      "alphafold_kinome": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "mai_code": "https://x.com/ArtificialAnlys/status/2131058213025894543"
+    },
+    "minimax-m3-1-flash": {
+      "openai_cryoem": "https://openai.com/index/reconstructing-molecular-structures-with-ai/",
+      "gemini_transcribe": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "anthropic_risk": "https://www.anthropic.com/news/risk-report-updates",
+      "claude_duet": "https://claude.com/changelog/claude-duet-out-of-research-preview",
+      "alphafold_kinome": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
+    },
+    "minimax-m4": {
+      "claude_duet": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+      "anthropic_risk": "https://www.anthropic.com/news/risk-report-updates",
+      "alphafold_kinome": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "mai_code": "https://x.com/ArtificialAnlys/status/2131058213025894543",
+      "qwen_svg": "https://github.com/QwenLM/Qwen-SVG"
+    },
+    "opus-5-5": {
+      "anthropic_risk": "https://www.anthropic.com/news/risk-report-updates",
+      "openai_cryoem": "https://openai.com/index/reconstructing-molecular-structures-with-ai/",
+      "alphafold_kinome": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "mai_code": "https://x.com/ArtificialAnlys/status/2131058213025894543",
+      "qwen_svg": "https://arxiv.org/abs/2612.15631"
+    },
+    "qwen-3-8-max-0902": {
+      "anthropic_risk": "https://www.anthropic.com/news/risk-report-updates",
+      "alphafold_kinome": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "qwen_svg": "https://x.com/Alibaba_Qwen/status/2130971078004724007",
+      "mai_code": "https://x.com/MicrosoftAI/status/2131059553689280603",
+      "openai_cryoem": "https://openai.com/index/reconstructing-molecular-structures-with-ai/"
+    },
+    "qwen-4-max": {
+      "claude_duet": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+      "gemini_transcribe": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "qwen_svg": "https://arxiv.org/abs/2612.15631",
+      "openai_cryoem": "https://openai.com/index/reconstructing-molecular-structures-with-ai/",
+      "mai_code": "https://x.com/ArtificialAnlys/status/2131058213025894543"
+    },
+    "sonnet-5-5": {
+      "anthropic_risk": "https://www.anthropic.com/news/risk-report-updates",
+      "mai_code": "https://x.com/ArtificialAnlys/status/2131058213025894543",
+      "alphafold_kinome": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "openai_cryoem": "https://openai.com/index/reconstructing-molecular-structures-with-ai/",
+      "claude_duet": "https://claude.com/changelog/claude-duet-out-of-research-preview"
+    }
+  },
+  "ambiguous_matches": [
+    {
+      "model": "beam-1-0",
+      "story": "anthropic_risk",
+      "reason": "AnthropicAI tweet (status 2131186019987063040) of the same risk-report update as the anthropic.com news post; grouped."
+    },
+    {
+      "model": "glm-5-4",
+      "story": "anthropic_risk",
+      "reason": "anthropic.com/dec-2026-alignment-risk-update page of the same December 2026 alignment risk update as the anthropic.com/news/risk-report-updates post (titles match the same announcement); grouped, disclosed judgment call."
+    },
+    {
+      "model": "beam-1-0",
+      "story": "alphafold_kinome",
+      "reason": "GoogleDeepMind tweet (status 2131026645905551768) of the same AlphaFold Kinome release as the deepmind.google blog post; grouped."
+    },
+    {
+      "model": "haiku-5-5",
+      "story": "openai_cryoem",
+      "reason": "startuphub.ai coverage of the same GPT-6.2 Astra cryo-EM reconstruction post as openai.com; grouped."
+    },
+    {
+      "model": "gpt-6-2-sol",
+      "story": "gemini_transcribe",
+      "reason": "deepmind.google model card of the same Gemini Transcribe 1 release as the blog.google announcement; grouped."
+    },
+    {
+      "model": "ergo-1-0",
+      "story": "qwen_svg",
+      "reason": "arXiv 2612.15631 paper of the same Qwen-SVG release as the GitHub repository; grouped."
+    },
+    {
+      "model": "fable-5-2",
+      "story": "qwen_svg",
+      "reason": "arXiv 2612.15631 paper of the same Qwen-SVG release; grouped."
+    },
+    {
+      "model": "grok-4-7",
+      "story": "qwen_svg",
+      "reason": "arXiv 2612.15631 paper of the same Qwen-SVG release; grouped."
+    },
+    {
+      "model": "glm-5-4",
+      "story": "qwen_svg",
+      "reason": "Qwen-SVG technical-report PDF in the same QwenLM/Qwen-SVG repository as the repo root; grouped."
+    },
+    {
+      "model": "gemini-4-hydrogen",
+      "story": "qwen_svg",
+      "reason": "mlq.ai coverage of the same Qwen-SVG release; grouped."
+    },
+    {
+      "model": "gpt-6-1-terra",
+      "story": "qwen_svg",
+      "reason": "Alibaba_Qwen tweet (status 2130971078004724007) of the same Qwen-SVG release; grouped."
+    },
+    {
+      "model": "gpt-6-2-astra",
+      "story": "qwen_svg",
+      "reason": "Alibaba_Qwen tweet (status 2130971078004724007) of the same Qwen-SVG release; grouped."
+    },
+    {
+      "model": "gpt-6-astra",
+      "story": "qwen_svg",
+      "reason": "Alibaba_Qwen tweet (status 2130971078004724007) of the same Qwen-SVG release; grouped."
+    },
+    {
+      "model": "gpt-6-luna",
+      "story": "qwen_svg",
+      "reason": "Alibaba_Qwen tweet (status 2130971078004724007) of the same Qwen-SVG release; grouped."
+    },
+    {
+      "model": "qwen-3-8-max-0902",
+      "story": "qwen_svg",
+      "reason": "Alibaba_Qwen tweet (status 2130971078004724007) of the same Qwen-SVG release; grouped."
+    },
+    {
+      "model": "kimi-k3-1-pro",
+      "story": "qwen_svg",
+      "reason": "arXiv 2612.15631 paper of the same Qwen-SVG release; grouped."
+    },
+    {
+      "model": "qwen-4-max",
+      "story": "qwen_svg",
+      "reason": "arXiv 2612.15631 paper of the same Qwen-SVG release; grouped."
+    },
+    {
+      "model": "opus-5-5",
+      "story": "qwen_svg",
+      "reason": "arXiv 2612.15631 paper of the same Qwen-SVG release; grouped."
+    },
+    {
+      "model": "deepseek-v4-1-flash-1017",
+      "story": "qwen_svg",
+      "reason": "arXiv 2612.15631 paper of the same Qwen-SVG release; grouped."
+    },
+    {
+      "model": "glm-5-3",
+      "story": "claude_duet",
+      "reason": "claude.com changelog entry of the same Claude Duet research-preview exit as the claude.com waitlist-lifted article; grouped."
+    },
+    {
+      "model": "kimi-k3-1-pro",
+      "story": "claude_duet",
+      "reason": "claude.com/resources waitlist-lifted article of the same Claude Duet launch; grouped."
+    },
+    {
+      "model": "minimax-m4",
+      "story": "claude_duet",
+      "reason": "claude.com/resources waitlist-lifted article of the same Claude Duet launch; grouped."
+    },
+    {
+      "model": "qwen-4-max",
+      "story": "claude_duet",
+      "reason": "claude.com/resources waitlist-lifted article of the same Claude Duet launch; grouped."
+    },
+    {
+      "model": "gemini-4-argon",
+      "story": "claude_duet",
+      "reason": "claude.com/resources waitlist-lifted article of the same Claude Duet launch; grouped."
+    },
+    {
+      "model": "gemini-4-carbon",
+      "story": "claude_duet",
+      "reason": "claude.com/resources waitlist-lifted article of the same Claude Duet launch; grouped."
+    },
+    {
+      "model": "gpt-6-2-astra",
+      "story": "claude_duet",
+      "reason": "claude.com changelog entry of the same Claude Duet launch; grouped."
+    },
+    {
+      "model": "haiku-5-5",
+      "story": "claude_duet",
+      "reason": "claude.com changelog entry of the same Claude Duet launch; grouped."
+    },
+    {
+      "model": "sonnet-5-5",
+      "story": "claude_duet",
+      "reason": "claude.com changelog entry of the same Claude Duet launch; grouped."
+    },
+    {
+      "model": "minimax-m3-1-flash",
+      "story": "claude_duet",
+      "reason": "claude.com changelog entry of the same Claude Duet launch; grouped."
+    },
+    {
+      "model": "fable-5-1",
+      "story": "mai_code",
+      "reason": "MicrosoftAI tweet (status 2131059553689280603) announcing MAI Code 2.1 matching GPT-6.2 Astra, the same coding-agent-index event Artificial Analysis reports; grouped."
+    },
+    {
+      "model": "gemini-4-neon",
+      "story": "mai_code",
+      "reason": "MicrosoftAI tweet (status 2131059553689280603) of the same MAI Code 2.1 coding index event; grouped."
+    },
+    {
+      "model": "qwen-3-8-max-0902",
+      "story": "mai_code",
+      "reason": "MicrosoftAI tweet (status 2131059553689280603) of the same MAI Code 2.1 coding index event; grouped."
+    },
+    {
+      "model": "gemini-4-hydrogen",
+      "story": "mai_code",
+      "reason": "orcarouter.ai analysis of the same MAI Code 2.1 coding agent index result; grouped."
+    },
+    {
+      "model": "gpt-6-1-sol",
+      "story": "mai_code",
+      "reason": "ArtificialAnlys tweet (status 2131058213025894543) reporting the same MAI Code 2.1 coding index tie; grouped."
+    },
+    {
+      "model": "gpt-6-2-astra",
+      "story": "mai_code",
+      "reason": "ArtificialAnlys tweet (status 2131058213025894543) reporting the same tie; grouped."
+    },
+    {
+      "model": "gpt-6-astra",
+      "story": "mai_code",
+      "reason": "ArtificialAnlys tweet (status 2131058213025894543) reporting the same tie; grouped."
+    },
+    {
+      "model": "kimi-k3-1-pro",
+      "story": "mai_code",
+      "reason": "ArtificialAnlys tweet (status 2131058213025894543) reporting the same tie; grouped."
+    },
+    {
+      "model": "minimax-m4",
+      "story": "mai_code",
+      "reason": "ArtificialAnlys tweet (status 2131058213025894543) reporting the same tie; grouped."
+    },
+    {
+      "model": "opus-5-5",
+      "story": "mai_code",
+      "reason": "ArtificialAnlys tweet (status 2131058213025894543) reporting the same tie; grouped."
+    },
+    {
+      "model": "qwen-4-max",
+      "story": "mai_code",
+      "reason": "ArtificialAnlys tweet (status 2131058213025894543) reporting the same tie; grouped."
+    },
+    {
+      "model": "sonnet-5-5",
+      "story": "mai_code",
+      "reason": "ArtificialAnlys tweet (status 2131058213025894543) reporting the same tie; grouped."
+    }
+  ]
+}
