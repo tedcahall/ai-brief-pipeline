@@ -3,13 +3,13 @@
   "status": "published",
   "updated_semantics": "First recorded or most recent observed numeric rate change per model/tier; not provider effective date.",
   "last_daily_verification": {
-    "checked_at": "2026-12-11T08:06:31.132903+00:00",
+    "checked_at": "2026-12-12T08:06:52.370451+00:00",
     "status": "unchanged",
     "changed_models": [],
-    "base": "/home/openclaw/.openclaw/workspace/briefs/model-tests/pricing/2026-12-10T223504100602Z",
-    "models_checked": 29,
-    "sources_checked": 22,
-    "note": "Friday, December 11, 2026 daily check: all 29 models verified at their official sources across 22 freshly captured official sources; GLM-5.4 was verified normally against the official Z.AI rate card ($1.4/$0.26/$4.4 per million tokens, matching the Ted-approved correction in Telegram 17536) with no preserved-override semantics remaining. All numeric rates and applicability conditions unchanged, so no new bundle was published and the published card remains 2026-12-10T223504100602Z (SHA-256 8c1737d75d4d19366c4c110b52a9c6c8010124721da370787865f8e61a279144). Prior daily check: 2026-12-10T08:14:26.433493+00:00 (unchanged; 21 sources; GLM-5.4 override then still preserved pre-correction)."
+    "base": "/home/openclaw/.openclaw/workspace/briefs/model-tests/pricing/2026-12-11T211735913958Z",
+    "models_checked": 30,
+    "sources_checked": 23,
+    "note": "Saturday, December 12, 2026 daily check: all 30 models verified at their official sources across 23 freshly captured official sources, including GPT-6.3 Astra (added 2026-12-11 from pricing.md) and GLM-5.4 direct against the official Z.AI rate card. All numeric rates and current applicability conditions unchanged, so no new bundle was published; the published card remains 2026-12-11T211735913958Z (SHA-256 699358a4d4d4c7a69cf26237a70de95e67f58e0a3d69ee0732ac7c17ef8ddc90). New scheduled future condition observed at the Google pricing page (captured 2026-12-12T08:01:43Z): starting January 12, 2027, cache writes on all Gemini 4 models cost 1.25x the service tier base input rate with a default minimum 5-minute TTL for the 0.05x read discount; this is an announcement, not yet an effective condition, so no rate or Updated change was recorded. Prior daily check: 2026-12-11T08:06:31.132903+00:00 (unchanged; 29 models, 22 sources, pre-GPT-6.3-Astra card)."
   },
   "rows": [
     {
