@@ -8,9 +8,9 @@
   "end": "2026-12-13",
   "family": "weekly",
   "inputs": {
-    "2026-12-13": "713c816c8a733697f66ce4a19c90d8daf9b500252d7f7430bc1a1f9b2db19ee2"
+    "2026-12-13": "41fcebf804a1b73a2050bbbacd314566f8fb4e67a5225fcf622e609b30814269"
   },
-  "judging_status": "pending",
+  "judging_status": "complete",
   "metrics": {
     "api_cost": {
       "beam-1-0": {
@@ -1022,253 +1022,253 @@
     },
     "pulse_judge_score": {
       "beam-1-0": {
-        "avg": null,
+        "avg": "1.7",
         "days": {
-          "2026-12-13": null
+          "2026-12-13": "1.7"
         },
-        "high": null,
-        "low": null,
-        "n": 0,
+        "high": "1.7",
+        "low": "1.7",
+        "n": 1,
         "sd": null
       },
       "deepseek-v4-1-flash-1017": {
-        "avg": null,
+        "avg": "3.2",
         "days": {
-          "2026-12-13": null
+          "2026-12-13": "3.2"
         },
-        "high": null,
-        "low": null,
-        "n": 0,
+        "high": "3.2",
+        "low": "3.2",
+        "n": 1,
         "sd": null
       },
       "deepseek-v4-pro": {
-        "avg": null,
+        "avg": "4.1",
         "days": {
-          "2026-12-13": null
+          "2026-12-13": "4.1"
         },
-        "high": null,
-        "low": null,
-        "n": 0,
+        "high": "4.1",
+        "low": "4.1",
+        "n": 1,
         "sd": null
       },
       "ergo-1-0": {
-        "avg": null,
+        "avg": "2.1",
         "days": {
-          "2026-12-13": null
+          "2026-12-13": "2.1"
         },
-        "high": null,
-        "low": null,
-        "n": 0,
+        "high": "2.1",
+        "low": "2.1",
+        "n": 1,
         "sd": null
       },
       "fable-5-1": {
-        "avg": null,
+        "avg": "3.0",
         "days": {
-          "2026-12-13": null
+          "2026-12-13": "3.0"
         },
-        "high": null,
-        "low": null,
-        "n": 0,
+        "high": "3.0",
+        "low": "3.0",
+        "n": 1,
         "sd": null
       },
       "fable-5-2": {
-        "avg": null,
+        "avg": "3.3",
         "days": {
-          "2026-12-13": null
+          "2026-12-13": "3.3"
         },
-        "high": null,
-        "low": null,
-        "n": 0,
+        "high": "3.3",
+        "low": "3.3",
+        "n": 1,
         "sd": null
       },
       "gemini-4-argon": {
-        "avg": null,
+        "avg": "2.6",
         "days": {
-          "2026-12-13": null
+          "2026-12-13": "2.6"
         },
-        "high": null,
-        "low": null,
-        "n": 0,
+        "high": "2.6",
+        "low": "2.6",
+        "n": 1,
         "sd": null
       },
       "gemini-4-carbon": {
-        "avg": null,
+        "avg": "2.4",
         "days": {
-          "2026-12-13": null
+          "2026-12-13": "2.4"
         },
-        "high": null,
-        "low": null,
-        "n": 0,
+        "high": "2.4",
+        "low": "2.4",
+        "n": 1,
         "sd": null
       },
       "gemini-4-hydrogen": {
-        "avg": null,
+        "avg": "2.7",
         "days": {
-          "2026-12-13": null
+          "2026-12-13": "2.7"
         },
-        "high": null,
-        "low": null,
-        "n": 0,
+        "high": "2.7",
+        "low": "2.7",
+        "n": 1,
         "sd": null
       },
       "gemini-4-neon": {
-        "avg": null,
+        "avg": "3.1",
         "days": {
-          "2026-12-13": null
+          "2026-12-13": "3.1"
         },
-        "high": null,
-        "low": null,
-        "n": 0,
+        "high": "3.1",
+        "low": "3.1",
+        "n": 1,
         "sd": null
       },
       "glm-5-3": {
-        "avg": null,
+        "avg": "3.1",
         "days": {
-          "2026-12-13": null
+          "2026-12-13": "3.1"
         },
-        "high": null,
-        "low": null,
-        "n": 0,
+        "high": "3.1",
+        "low": "3.1",
+        "n": 1,
         "sd": null
       },
       "glm-5-4": {
-        "avg": null,
+        "avg": "2.9",
         "days": {
-          "2026-12-13": null
+          "2026-12-13": "2.9"
         },
-        "high": null,
-        "low": null,
-        "n": 0,
+        "high": "2.9",
+        "low": "2.9",
+        "n": 1,
         "sd": null
       },
       "gpt-6-1-sol": {
-        "avg": null,
+        "avg": "2.4",
         "days": {
-          "2026-12-13": null
+          "2026-12-13": "2.4"
         },
-        "high": null,
-        "low": null,
-        "n": 0,
+        "high": "2.4",
+        "low": "2.4",
+        "n": 1,
         "sd": null
       },
       "gpt-6-1-terra": {
-        "avg": null,
+        "avg": "2.1",
         "days": {
-          "2026-12-13": null
+          "2026-12-13": "2.1"
         },
-        "high": null,
-        "low": null,
-        "n": 0,
+        "high": "2.1",
+        "low": "2.1",
+        "n": 1,
         "sd": null
       },
       "gpt-6-astra": {
-        "avg": null,
+        "avg": "3.2",
         "days": {
-          "2026-12-13": null
+          "2026-12-13": "3.2"
         },
-        "high": null,
-        "low": null,
-        "n": 0,
+        "high": "3.2",
+        "low": "3.2",
+        "n": 1,
         "sd": null
       },
       "gpt-6-luna": {
-        "avg": null,
+        "avg": "3.0",
         "days": {
-          "2026-12-13": null
+          "2026-12-13": "3.0"
         },
-        "high": null,
-        "low": null,
-        "n": 0,
+        "high": "3.0",
+        "low": "3.0",
+        "n": 1,
         "sd": null
       },
       "grok-4-7": {
-        "avg": null,
+        "avg": "3.1",
         "days": {
-          "2026-12-13": null
+          "2026-12-13": "3.1"
         },
-        "high": null,
-        "low": null,
-        "n": 0,
+        "high": "3.1",
+        "low": "3.1",
+        "n": 1,
         "sd": null
       },
       "haiku-5-5": {
-        "avg": null,
+        "avg": "3.3",
         "days": {
-          "2026-12-13": null
+          "2026-12-13": "3.3"
         },
-        "high": null,
-        "low": null,
-        "n": 0,
+        "high": "3.3",
+        "low": "3.3",
+        "n": 1,
         "sd": null
       },
       "kimi-k3-1-pro": {
-        "avg": null,
+        "avg": "3.6",
         "days": {
-          "2026-12-13": null
+          "2026-12-13": "3.6"
         },
-        "high": null,
-        "low": null,
-        "n": 0,
+        "high": "3.6",
+        "low": "3.6",
+        "n": 1,
         "sd": null
       },
       "minimax-m3-1-flash": {
-        "avg": null,
+        "avg": "3.0",
         "days": {
-          "2026-12-13": null
+          "2026-12-13": "3.0"
         },
-        "high": null,
-        "low": null,
-        "n": 0,
+        "high": "3.0",
+        "low": "3.0",
+        "n": 1,
         "sd": null
       },
       "minimax-m4": {
-        "avg": null,
+        "avg": "3.8",
         "days": {
-          "2026-12-13": null
+          "2026-12-13": "3.8"
         },
-        "high": null,
-        "low": null,
-        "n": 0,
+        "high": "3.8",
+        "low": "3.8",
+        "n": 1,
         "sd": null
       },
       "opus-5-5": {
-        "avg": null,
+        "avg": "3.4",
         "days": {
-          "2026-12-13": null
+          "2026-12-13": "3.4"
         },
-        "high": null,
-        "low": null,
-        "n": 0,
+        "high": "3.4",
+        "low": "3.4",
+        "n": 1,
         "sd": null
       },
       "qwen-3-8-max-0902": {
-        "avg": null,
+        "avg": "3.2",
         "days": {
-          "2026-12-13": null
+          "2026-12-13": "3.2"
         },
-        "high": null,
-        "low": null,
-        "n": 0,
+        "high": "3.2",
+        "low": "3.2",
+        "n": 1,
         "sd": null
       },
       "qwen-4-max": {
-        "avg": null,
+        "avg": "3.0",
         "days": {
-          "2026-12-13": null
+          "2026-12-13": "3.0"
         },
-        "high": null,
-        "low": null,
-        "n": 0,
+        "high": "3.0",
+        "low": "3.0",
+        "n": 1,
         "sd": null
       },
       "sonnet-5-5": {
-        "avg": null,
+        "avg": "3.3",
         "days": {
-          "2026-12-13": null
+          "2026-12-13": "3.3"
         },
-        "high": null,
-        "low": null,
-        "n": 0,
+        "high": "3.3",
+        "low": "3.3",
+        "n": 1,
         "sd": null
       }
     },
@@ -2032,8 +2032,13 @@
   "observed_dates": [
     "2026-12-13"
   ],
-  "pending_judging_dates": [
-    "2026-12-13"
+  "pending_judging_dates": [],
+  "revisions": [
+    {
+      "input_hash": "c476b3c8f561dd155430b17e0c55d83702f67047327b372697dced96d57e959a",
+      "previous_sha256": "eff8ff6cbb8c213a92c557412aa658711a798920fd3787a9f84461f96644f603",
+      "reason": "source-completion"
+    }
   ],
   "schema_version": 1,
   "start": "2026-12-13",
