@@ -1,0 +1,1037 @@
+{
+  "calculation_version": 1,
+  "conflicts": [],
+  "date": "2026-12-14",
+  "judging": {
+    "reason": "judging not published",
+    "status": "pending"
+  },
+  "models": {
+    "beam-1-0": {
+      "attempt": {
+        "run_id": "cron-request.28ccecd7-a913-46dd-9f5d-d2294b173b87"
+      },
+      "metrics": {
+        "api_cost": "0.1628",
+        "consensus_score": "43",
+        "ecpts": "6.233802834159401554927920697",
+        "elapsed_seconds": "113",
+        "pulse_judge_score": null,
+        "pulse_words": "111",
+        "story_words": "236",
+        "total_tokens": "2611568"
+      },
+      "missing": {
+        "pulse_judge_score": "judging pending"
+      },
+      "provenance": {
+        "cost_method": "historical selected API-equivalent estimate, upper bound when ranged",
+        "elapsed_note": "Computed from start_utc and end_utc timestamps in run.json.",
+        "verbosity": {
+          "adapter": "archived-id-paragraphs-v1",
+          "binding": "consensus source hash",
+          "per_story_words": [
+            49,
+            52,
+            45,
+            52,
+            38
+          ],
+          "pulse_words": 111,
+          "source": {
+            "path": "daily-results/2026-12-14/beam-1-0/2026-12-14.html",
+            "sha256": "f190e0b6da93bada273a47073739b8db9f266d2e0bc447acfc5031ac64b703fb"
+          },
+          "story_words": 236
+        }
+      }
+    },
+    "deepseek-v4-1-flash-1017": {
+      "attempt": {
+        "run_id": "cron-request.7023434b-9d40-4e0a-8670-ad3049a21b13"
+      },
+      "metrics": {
+        "api_cost": "0.0948",
+        "consensus_score": "71",
+        "ecpts": "0.7728926649388004347113596470",
+        "elapsed_seconds": "667",
+        "pulse_judge_score": null,
+        "pulse_words": "119",
+        "story_words": "357",
+        "total_tokens": "12265610"
+      },
+      "missing": {
+        "pulse_judge_score": "judging pending"
+      },
+      "provenance": {
+        "cost_method": "historical selected API-equivalent estimate, upper bound when ranged",
+        "elapsed_note": "Elapsed from explicit start/end UTC timestamps in completion.md.",
+        "verbosity": {
+          "adapter": "archived-id-paragraphs-v1",
+          "binding": "consensus source hash",
+          "per_story_words": [
+            72,
+            73,
+            70,
+            68,
+            74
+          ],
+          "pulse_words": 119,
+          "source": {
+            "path": "daily-results/2026-12-14/deepseek-v4-1-flash-1017/2026-12-14.html",
+            "sha256": "9546f7f3b7d685720d968377669e73af9646ca0965f10e3f9097d8dac29ec439"
+          },
+          "story_words": 357
+        }
+      }
+    },
+    "deepseek-v4-pro": {
+      "attempt": {
+        "run_id": "cron-request.404493a3-585d-4455-875a-95ac8ca507be"
+      },
+      "metrics": {
+        "api_cost": "0.5069",
+        "consensus_score": "57",
+        "ecpts": "5.151524852372582586748416254",
+        "elapsed_seconds": "1067",
+        "pulse_judge_score": null,
+        "pulse_words": "106",
+        "story_words": "319",
+        "total_tokens": "9839805"
+      },
+      "missing": {
+        "pulse_judge_score": "judging pending"
+      },
+      "provenance": {
+        "cost_method": "historical selected API-equivalent estimate, upper bound when ranged",
+        "elapsed_note": "Elapsed parsed from completion.md prose.",
+        "verbosity": {
+          "adapter": "archived-id-paragraphs-v1",
+          "binding": "consensus source hash",
+          "per_story_words": [
+            89,
+            62,
+            57,
+            64,
+            47
+          ],
+          "pulse_words": 106,
+          "source": {
+            "path": "daily-results/2026-12-14/deepseek-v4-pro/2026-12-14.html",
+            "sha256": "985075156c48f55cc4ec6928510cc23ab071aa614129e9ba9c9aad820e66d564"
+          },
+          "story_words": 319
+        }
+      }
+    },
+    "ergo-1-0": {
+      "attempt": {
+        "run_id": "cron-request.911cd8aa-46cc-49e1-b255-87e5986dfa8b"
+      },
+      "metrics": {
+        "api_cost": "0.7195",
+        "consensus_score": "72",
+        "ecpts": "10.11400074305222971194004527",
+        "elapsed_seconds": "377",
+        "pulse_judge_score": null,
+        "pulse_words": "119",
+        "story_words": "317",
+        "total_tokens": "7113901"
+      },
+      "missing": {
+        "pulse_judge_score": "judging pending"
+      },
+      "provenance": {
+        "cost_method": "historical selected API-equivalent estimate, upper bound when ranged",
+        "elapsed_note": "Worker-reported elapsed counter from run.json (elapsed_seconds).",
+        "verbosity": {
+          "adapter": "archived-id-paragraphs-v1",
+          "binding": "consensus source hash",
+          "per_story_words": [
+            62,
+            65,
+            61,
+            69,
+            60
+          ],
+          "pulse_words": 119,
+          "source": {
+            "path": "daily-results/2026-12-14/ergo-1-0/2026-12-14.html",
+            "sha256": "afcc73f4c7e3ee247fc66fb23884d42bd9a83c3de443dee95e4a68d12b393689"
+          },
+          "story_words": 317
+        }
+      }
+    },
+    "fable-5-1": {
+      "attempt": {
+        "run_id": "cron-request.a6866298-fe3c-4f9d-8a5f-c7584768aad9"
+      },
+      "metrics": {
+        "api_cost": "9.6095",
+        "consensus_score": "81",
+        "ecpts": "169.0983071868408276288280279",
+        "elapsed_seconds": "583",
+        "pulse_judge_score": null,
+        "pulse_words": "93",
+        "story_words": "336",
+        "total_tokens": "5682789"
+      },
+      "missing": {
+        "pulse_judge_score": "judging pending"
+      },
+      "provenance": {
+        "cost_method": "historical selected API-equivalent estimate, upper bound when ranged",
+        "elapsed_note": "Worker-reported elapsed counter from run.json (elapsed_seconds).",
+        "verbosity": {
+          "adapter": "archived-id-paragraphs-v1",
+          "binding": "consensus source hash",
+          "per_story_words": [
+            75,
+            69,
+            62,
+            63,
+            67
+          ],
+          "pulse_words": 93,
+          "source": {
+            "path": "daily-results/2026-12-14/fable-5-1/2026-12-14.html",
+            "sha256": "a2e753a0b8d36b05105c8a91ff8046a7540acc6cf7a696ff60bc63ffca0065cd"
+          },
+          "story_words": 336
+        }
+      }
+    },
+    "fable-5-2": {
+      "attempt": {
+        "run_id": "cron-request.b60eb0b8-8b6c-416f-ae5c-3a18826cd3ca"
+      },
+      "metrics": {
+        "api_cost": "5.872",
+        "consensus_score": "90",
+        "ecpts": "119.5238991822423961773521345",
+        "elapsed_seconds": "376",
+        "pulse_judge_score": null,
+        "pulse_words": "120",
+        "story_words": "344",
+        "total_tokens": "4912825"
+      },
+      "missing": {
+        "pulse_judge_score": "judging pending"
+      },
+      "provenance": {
+        "cost_method": "historical selected API-equivalent estimate, upper bound when ranged",
+        "elapsed_note": "Worker-reported elapsed counter from run.json (elapsed_seconds).",
+        "verbosity": {
+          "adapter": "archived-id-paragraphs-v1",
+          "binding": "consensus source hash",
+          "per_story_words": [
+            69,
+            72,
+            68,
+            67,
+            68
+          ],
+          "pulse_words": 120,
+          "source": {
+            "path": "daily-results/2026-12-14/fable-5-2/2026-12-14.html",
+            "sha256": "dcad523d168f204519539b6f2cb510f42fcdf75e2b3ec81a006394d983f3fe4b"
+          },
+          "story_words": 344
+        }
+      }
+    },
+    "gemini-4-argon": {
+      "attempt": {
+        "run_id": "cron-request.a6245d9b-ba35-4e7e-9b88-08846936a3e9"
+      },
+      "metrics": {
+        "api_cost": "3.8238",
+        "consensus_score": "63",
+        "ecpts": "66.41342329951293696595317713",
+        "elapsed_seconds": "938",
+        "pulse_judge_score": null,
+        "pulse_words": "108",
+        "story_words": "303",
+        "total_tokens": "5757571"
+      },
+      "missing": {
+        "pulse_judge_score": "judging pending"
+      },
+      "provenance": {
+        "cost_method": "historical selected API-equivalent estimate, upper bound when ranged",
+        "elapsed_note": "Worker-reported elapsed counter from run.json (elapsed_seconds).",
+        "verbosity": {
+          "adapter": "archived-id-paragraphs-v1",
+          "binding": "consensus source hash",
+          "per_story_words": [
+            62,
+            63,
+            55,
+            63,
+            60
+          ],
+          "pulse_words": 108,
+          "source": {
+            "path": "daily-results/2026-12-14/gemini-4-argon/2026-12-14.html",
+            "sha256": "fb91902fdc728037d0187ccea032228bc99c7bdc6332be0bee527c827f9c0273"
+          },
+          "story_words": 303
+        }
+      }
+    },
+    "gemini-4-carbon": {
+      "attempt": {
+        "run_id": "cron-request.ea97233c-9fad-4ab0-b5f8-2c10e49b6f59"
+      },
+      "metrics": {
+        "api_cost": "4.559",
+        "consensus_score": "76",
+        "ecpts": "70.71205597900756195564202793",
+        "elapsed_seconds": "780",
+        "pulse_judge_score": null,
+        "pulse_words": "140",
+        "story_words": "342",
+        "total_tokens": "6447274"
+      },
+      "missing": {
+        "pulse_judge_score": "judging pending"
+      },
+      "provenance": {
+        "cost_method": "historical selected API-equivalent estimate, upper bound when ranged",
+        "elapsed_note": "Worker-reported elapsed counter from a nested run.json timing object.",
+        "verbosity": {
+          "adapter": "archived-id-paragraphs-v1",
+          "binding": "consensus source hash",
+          "per_story_words": [
+            69,
+            70,
+            70,
+            66,
+            67
+          ],
+          "pulse_words": 140,
+          "source": {
+            "path": "daily-results/2026-12-14/gemini-4-carbon/2026-12-14.html",
+            "sha256": "103801c4925cc6f1c4b439a2414d85f671b7bec2a11cd6c6f5221b6bb95a2a65"
+          },
+          "story_words": 342
+        }
+      }
+    },
+    "gemini-4-hydrogen": {
+      "attempt": {
+        "run_id": "cron-request.36b3a3a1-12bc-47c1-99e7-2b02a04a701f"
+      },
+      "metrics": {
+        "api_cost": "0.7897",
+        "consensus_score": "61",
+        "ecpts": "26.74313820245608818699674592",
+        "elapsed_seconds": "271",
+        "pulse_judge_score": null,
+        "pulse_words": "116",
+        "story_words": "330",
+        "total_tokens": "2952907"
+      },
+      "missing": {
+        "pulse_judge_score": "judging pending"
+      },
+      "provenance": {
+        "cost_method": "historical selected API-equivalent estimate, upper bound when ranged",
+        "elapsed_note": "Worker-reported elapsed counter from run.json (elapsed_seconds).",
+        "verbosity": {
+          "adapter": "archived-id-paragraphs-v1",
+          "binding": "consensus source hash",
+          "per_story_words": [
+            67,
+            66,
+            72,
+            63,
+            62
+          ],
+          "pulse_words": 116,
+          "source": {
+            "path": "daily-results/2026-12-14/gemini-4-hydrogen/2026-12-14.html",
+            "sha256": "ccf8fe4cbdc66ec098ebff9c51453b01b712f5301735b30ecd27e7c696b99c32"
+          },
+          "story_words": 330
+        }
+      }
+    },
+    "gemini-4-neon": {
+      "attempt": {
+        "run_id": "cron-request.3386613c-8d02-40a2-9906-e4e333a2f95d"
+      },
+      "metrics": {
+        "api_cost": "1.3134",
+        "consensus_score": "76",
+        "ecpts": "76.77060762410342229504018854",
+        "elapsed_seconds": "323",
+        "pulse_judge_score": null,
+        "pulse_words": "149",
+        "story_words": "350",
+        "total_tokens": "1710811"
+      },
+      "missing": {
+        "pulse_judge_score": "judging pending"
+      },
+      "provenance": {
+        "cost_method": "historical selected API-equivalent estimate, upper bound when ranged",
+        "elapsed_note": "Worker-reported elapsed counter from run.json (elapsed_seconds).",
+        "verbosity": {
+          "adapter": "archived-id-paragraphs-v1",
+          "binding": "consensus source hash",
+          "per_story_words": [
+            73,
+            72,
+            68,
+            67,
+            70
+          ],
+          "pulse_words": 149,
+          "source": {
+            "path": "daily-results/2026-12-14/gemini-4-neon/2026-12-14.html",
+            "sha256": "8ea873462ec70167f92d30fc3d554452cdfce3b61fd44ae04cd31a1c45ee5727"
+          },
+          "story_words": 350
+        }
+      }
+    },
+    "glm-5-3": {
+      "attempt": {
+        "run_id": "cron-request.7eddbb3e-aab6-41c4-85d5-f10ac287d29d"
+      },
+      "metrics": {
+        "api_cost": "1.6259",
+        "consensus_score": "81",
+        "ecpts": "30.93163403077106881075771755",
+        "elapsed_seconds": "382",
+        "pulse_judge_score": null,
+        "pulse_words": "123",
+        "story_words": "348",
+        "total_tokens": "5256431"
+      },
+      "missing": {
+        "pulse_judge_score": "judging pending"
+      },
+      "provenance": {
+        "cost_method": "historical selected API-equivalent estimate, upper bound when ranged",
+        "elapsed_note": "Worker-reported elapsed counter from run.json (elapsed_seconds).",
+        "verbosity": {
+          "adapter": "archived-id-paragraphs-v1",
+          "binding": "consensus source hash",
+          "per_story_words": [
+            62,
+            78,
+            66,
+            72,
+            70
+          ],
+          "pulse_words": 123,
+          "source": {
+            "path": "daily-results/2026-12-14/glm-5-3/2026-12-14.html",
+            "sha256": "491fbc3b3418a308d3e0a594c3113856bfb4ab82bc229abaf3e7e94e45339a82"
+          },
+          "story_words": 348
+        }
+      }
+    },
+    "glm-5-4": {
+      "attempt": {
+        "run_id": "cron-request.2b657398-4f9e-4a78-be41-7cff5e545f5b"
+      },
+      "metrics": {
+        "api_cost": "1.0316",
+        "consensus_score": "72",
+        "ecpts": "34.66538794084033658626577223",
+        "elapsed_seconds": "466",
+        "pulse_judge_score": null,
+        "pulse_words": "116",
+        "story_words": "321",
+        "total_tokens": "2975879"
+      },
+      "missing": {
+        "pulse_judge_score": "judging pending"
+      },
+      "provenance": {
+        "cost_method": "historical selected API-equivalent estimate, upper bound when ranged",
+        "elapsed_note": "Worker-reported elapsed counter from run.json (elapsed_seconds).",
+        "verbosity": {
+          "adapter": "archived-id-paragraphs-v1",
+          "binding": "consensus source hash",
+          "per_story_words": [
+            81,
+            73,
+            55,
+            63,
+            49
+          ],
+          "pulse_words": 116,
+          "source": {
+            "path": "daily-results/2026-12-14/glm-5-4/2026-12-14.html",
+            "sha256": "e97df5add6f5c90233d0250d9d4b731f0ae8c7b1c4d18ce467aa3e5c10a04ac4"
+          },
+          "story_words": 321
+        }
+      }
+    },
+    "gpt-6-1-sol": {
+      "attempt": {
+        "run_id": "cron-request.26a7d14d-0b57-45e1-be9d-1fbaedaea634"
+      },
+      "metrics": {
+        "api_cost": "0.7241",
+        "consensus_score": "48",
+        "ecpts": "23.94607981739998022406334649",
+        "elapsed_seconds": "431",
+        "pulse_judge_score": null,
+        "pulse_words": "88",
+        "story_words": "292",
+        "total_tokens": "3023877"
+      },
+      "missing": {
+        "pulse_judge_score": "judging pending"
+      },
+      "provenance": {
+        "cost_method": "historical selected API-equivalent estimate, upper bound when ranged",
+        "elapsed_note": "Worker-reported elapsed counter from run.json (elapsed_seconds).",
+        "verbosity": {
+          "adapter": "archived-id-paragraphs-v1",
+          "binding": "consensus source hash",
+          "per_story_words": [
+            54,
+            59,
+            59,
+            56,
+            64
+          ],
+          "pulse_words": 88,
+          "source": {
+            "path": "daily-results/2026-12-14/gpt-6-1-sol/2026-12-14.html",
+            "sha256": "3c373a1b2a4611e4612eb614cef5578e9e92ecd4b2f91bf3ef7ffc25cbac5e00"
+          },
+          "story_words": 292
+        }
+      }
+    },
+    "gpt-6-1-terra": {
+      "attempt": {
+        "run_id": "cron-request.20a45cb0-7b68-48bc-8087-70c389ad2370"
+      },
+      "metrics": {
+        "api_cost": "0.2532",
+        "consensus_score": "30",
+        "ecpts": "11.23307386056614337341807531",
+        "elapsed_seconds": "234",
+        "pulse_judge_score": null,
+        "pulse_words": "75",
+        "story_words": "231",
+        "total_tokens": "2254058"
+      },
+      "missing": {
+        "pulse_judge_score": "judging pending"
+      },
+      "provenance": {
+        "cost_method": "historical selected API-equivalent estimate, upper bound when ranged",
+        "elapsed_note": "Worker-reported elapsed counter from run.json (elapsed_seconds).",
+        "verbosity": {
+          "adapter": "archived-id-paragraphs-v1",
+          "binding": "consensus source hash",
+          "per_story_words": [
+            51,
+            42,
+            50,
+            47,
+            41
+          ],
+          "pulse_words": 75,
+          "source": {
+            "path": "daily-results/2026-12-14/gpt-6-1-terra/2026-12-14.html",
+            "sha256": "08947464d344646db1083c190b92d64b3f9fa158c2d65a14ed94fd3155aa7ee7"
+          },
+          "story_words": 231
+        }
+      }
+    },
+    "gpt-6-astra": {
+      "attempt": {
+        "run_id": "cron-request.234178b4-1715-4972-883f-beea834db16d"
+      },
+      "metrics": {
+        "api_cost": "4.5991",
+        "consensus_score": "62",
+        "ecpts": "173.2519693374414642204226442",
+        "elapsed_seconds": "339",
+        "pulse_judge_score": null,
+        "pulse_words": "96",
+        "story_words": "298",
+        "total_tokens": "2654573"
+      },
+      "missing": {
+        "pulse_judge_score": "judging pending"
+      },
+      "provenance": {
+        "cost_method": "historical selected API-equivalent estimate, upper bound when ranged",
+        "elapsed_note": "Worker-reported elapsed counter from run.json (elapsed_seconds).",
+        "verbosity": {
+          "adapter": "archived-id-paragraphs-v1",
+          "binding": "consensus source hash",
+          "per_story_words": [
+            60,
+            55,
+            62,
+            58,
+            63
+          ],
+          "pulse_words": 96,
+          "source": {
+            "path": "daily-results/2026-12-14/gpt-6-astra/2026-12-14.html",
+            "sha256": "f01e64e1b8620c965ce3566010c89fa149fd66c9fd5877546d8152523ffb3224"
+          },
+          "story_words": 298
+        }
+      }
+    },
+    "gpt-6-luna": {
+      "attempt": {
+        "run_id": "cron-request.25d7d5f3-74cb-4e07-b514-44b9cbd8686b"
+      },
+      "metrics": {
+        "api_cost": "0.0595",
+        "consensus_score": "57",
+        "ecpts": "1.695123855150384550954568402",
+        "elapsed_seconds": "482",
+        "pulse_judge_score": null,
+        "pulse_words": "87",
+        "story_words": "369",
+        "total_tokens": "3510068"
+      },
+      "missing": {
+        "pulse_judge_score": "judging pending"
+      },
+      "provenance": {
+        "cost_method": "historical selected API-equivalent estimate, upper bound when ranged",
+        "elapsed_note": "Worker-reported elapsed counter from run.json (elapsed_seconds).",
+        "verbosity": {
+          "adapter": "archived-id-paragraphs-v1",
+          "binding": "consensus source hash",
+          "per_story_words": [
+            57,
+            69,
+            81,
+            76,
+            86
+          ],
+          "pulse_words": 87,
+          "source": {
+            "path": "daily-results/2026-12-14/gpt-6-luna/2026-12-14.html",
+            "sha256": "294c3b89c4c376585f3258a7eb425537ab24c3bf917b4e7415bb66887f616953"
+          },
+          "story_words": 369
+        }
+      }
+    },
+    "grok-4-7": {
+      "attempt": {
+        "run_id": "cron-request.e30b96b6-094e-49f5-bb75-9d46a7dd93e4"
+      },
+      "metrics": {
+        "api_cost": "4.1536",
+        "consensus_score": "81",
+        "ecpts": "69.05799251993672122507442239",
+        "elapsed_seconds": "810",
+        "pulse_judge_score": null,
+        "pulse_words": "123",
+        "story_words": "349",
+        "total_tokens": "6014655"
+      },
+      "missing": {
+        "pulse_judge_score": "judging pending"
+      },
+      "provenance": {
+        "cost_method": "historical selected API-equivalent estimate, upper bound when ranged",
+        "elapsed_note": "Worker-reported elapsed counter from run.json (elapsed_seconds).",
+        "verbosity": {
+          "adapter": "archived-id-paragraphs-v1",
+          "binding": "consensus source hash",
+          "per_story_words": [
+            67,
+            72,
+            70,
+            69,
+            71
+          ],
+          "pulse_words": 123,
+          "source": {
+            "path": "daily-results/2026-12-14/grok-4-7/2026-12-14.html",
+            "sha256": "758acc5810e59dc0d89535de6d07c2406d3f918f3cd8f8812efb973680342be2"
+          },
+          "story_words": 349
+        }
+      }
+    },
+    "haiku-5-5": {
+      "attempt": {
+        "run_id": "cron-request.7f7cb736-bdca-4854-80e5-2db98d710a3c"
+      },
+      "metrics": {
+        "api_cost": "0.5312",
+        "consensus_score": "41",
+        "ecpts": "8.416186773436473871241531727",
+        "elapsed_seconds": "346",
+        "pulse_judge_score": null,
+        "pulse_words": "66",
+        "story_words": "318",
+        "total_tokens": "6311647"
+      },
+      "missing": {
+        "pulse_judge_score": "judging pending"
+      },
+      "provenance": {
+        "cost_method": "historical selected API-equivalent estimate, upper bound when ranged",
+        "elapsed_note": "Worker-reported elapsed counter from run.json (elapsed_seconds).",
+        "verbosity": {
+          "adapter": "archived-id-paragraphs-v1",
+          "binding": "consensus source hash",
+          "per_story_words": [
+            71,
+            73,
+            58,
+            56,
+            60
+          ],
+          "pulse_words": 66,
+          "source": {
+            "path": "daily-results/2026-12-14/haiku-5-5/2026-12-14.html",
+            "sha256": "a148eb6248ad0a94d428fc3ce501539ab5c2ebab4a7122f4fea2618198b374ad"
+          },
+          "story_words": 318
+        }
+      }
+    },
+    "inkling-2-small": {
+      "attempt": {
+        "run_id": "cron-request.15d64ec3-81be-4024-9bcb-4d66a9f4301a"
+      },
+      "metrics": {
+        "api_cost": "0.2825",
+        "consensus_score": "61",
+        "ecpts": "4.163955182576537549663456613",
+        "elapsed_seconds": "241",
+        "pulse_judge_score": null,
+        "pulse_words": "100",
+        "story_words": "305",
+        "total_tokens": "6784415"
+      },
+      "missing": {
+        "pulse_judge_score": "judging pending"
+      },
+      "provenance": {
+        "cost_method": "historical selected API-equivalent estimate, upper bound when ranged",
+        "elapsed_note": "Worker-reported elapsed counter from run.json (elapsed_seconds).",
+        "verbosity": {
+          "adapter": "archived-id-paragraphs-v1",
+          "binding": "consensus source hash",
+          "per_story_words": [
+            67,
+            61,
+            68,
+            54,
+            55
+          ],
+          "pulse_words": 100,
+          "source": {
+            "path": "daily-results/2026-12-14/inkling-2-small/2026-12-14.html",
+            "sha256": "04969c6756a04edf8e29d74c8f2e266c18d4417c25d61f9a452fcb4de17ee646"
+          },
+          "story_words": 305
+        }
+      }
+    },
+    "kimi-k3-1-pro": {
+      "attempt": {
+        "run_id": "cron-request.a54b64c0-8b7a-49d3-a170-e157d5b34d28"
+      },
+      "metrics": {
+        "api_cost": "1.2955",
+        "consensus_score": "90",
+        "ecpts": "34.43543561822837325726260748",
+        "elapsed_seconds": "228",
+        "pulse_judge_score": null,
+        "pulse_words": "106",
+        "story_words": "293",
+        "total_tokens": "3762113"
+      },
+      "missing": {
+        "pulse_judge_score": "judging pending"
+      },
+      "provenance": {
+        "cost_method": "historical selected API-equivalent estimate, upper bound when ranged",
+        "elapsed_note": "Worker-reported elapsed counter from run.json (elapsed_seconds).",
+        "verbosity": {
+          "adapter": "archived-id-paragraphs-v1",
+          "binding": "consensus source hash",
+          "per_story_words": [
+            58,
+            54,
+            61,
+            63,
+            57
+          ],
+          "pulse_words": 106,
+          "source": {
+            "path": "daily-results/2026-12-14/kimi-k3-1-pro/2026-12-14.html",
+            "sha256": "b4da25de2b99556d3f7e1069d6e162f646ff9d3d5847e6b3892109262259eac3"
+          },
+          "story_words": 293
+        }
+      }
+    },
+    "minimax-m3-1-flash": {
+      "attempt": {
+        "run_id": "cron-request.52527fb6-0d02-4b34-982c-0f6d1c82877e"
+      },
+      "metrics": {
+        "api_cost": "0.4179",
+        "consensus_score": "23",
+        "ecpts": "2.101874893529399013159929744",
+        "elapsed_seconds": "936",
+        "pulse_judge_score": null,
+        "pulse_words": "166",
+        "story_words": "390",
+        "total_tokens": "19882249"
+      },
+      "missing": {
+        "pulse_judge_score": "judging pending"
+      },
+      "provenance": {
+        "cost_method": "historical selected API-equivalent estimate, upper bound when ranged",
+        "elapsed_note": "Worker-reported elapsed counter from run.json (elapsed_seconds).",
+        "verbosity": {
+          "adapter": "archived-id-paragraphs-v1",
+          "binding": "consensus source hash",
+          "per_story_words": [
+            88,
+            74,
+            77,
+            74,
+            77
+          ],
+          "pulse_words": 166,
+          "source": {
+            "path": "daily-results/2026-12-14/minimax-m3-1-flash/2026-12-14.html",
+            "sha256": "9f0173229908fa2299a8a03c2e11b1aadb27bb52cbf23157fc77411fec5ff661"
+          },
+          "story_words": 390
+        }
+      }
+    },
+    "minimax-m4": {
+      "attempt": {
+        "run_id": "cron-request.999a8bba-1ac0-46b3-a4f2-1c9aee3e7ee0"
+      },
+      "metrics": {
+        "api_cost": "0.6788",
+        "consensus_score": "66",
+        "ecpts": "7.480035698767898833949708992",
+        "elapsed_seconds": "523",
+        "pulse_judge_score": null,
+        "pulse_words": "83",
+        "story_words": "317",
+        "total_tokens": "9074823"
+      },
+      "missing": {
+        "pulse_judge_score": "judging pending"
+      },
+      "provenance": {
+        "cost_method": "historical selected API-equivalent estimate, upper bound when ranged",
+        "elapsed_note": "Worker-reported elapsed counter from run.json (elapsed_seconds).",
+        "verbosity": {
+          "adapter": "archived-id-paragraphs-v1",
+          "binding": "consensus source hash",
+          "per_story_words": [
+            63,
+            60,
+            66,
+            65,
+            63
+          ],
+          "pulse_words": 83,
+          "source": {
+            "path": "daily-results/2026-12-14/minimax-m4/2026-12-14.html",
+            "sha256": "b868c15c8a61353124e86ab7b379043bdd801075ee2909ae8725c1c5d98610ab"
+          },
+          "story_words": 317
+        }
+      }
+    },
+    "opus-5-5": {
+      "attempt": {
+        "run_id": "cron-request.47296692-ca51-4862-a81c-b0b4e85b9410"
+      },
+      "metrics": {
+        "api_cost": "3.1582",
+        "consensus_score": "76",
+        "ecpts": "51.25620050389541930369988555",
+        "elapsed_seconds": "341",
+        "pulse_judge_score": null,
+        "pulse_words": "114",
+        "story_words": "308",
+        "total_tokens": "6161596"
+      },
+      "missing": {
+        "pulse_judge_score": "judging pending"
+      },
+      "provenance": {
+        "cost_method": "historical selected API-equivalent estimate, upper bound when ranged",
+        "elapsed_note": "Worker-reported elapsed counter from run.json (elapsed_seconds).",
+        "verbosity": {
+          "adapter": "archived-id-paragraphs-v1",
+          "binding": "consensus source hash",
+          "per_story_words": [
+            62,
+            60,
+            68,
+            56,
+            62
+          ],
+          "pulse_words": 114,
+          "source": {
+            "path": "daily-results/2026-12-14/opus-5-5/2026-12-14.html",
+            "sha256": "e4907be61fa30e69b0347e321003185c7036dcdf14afe7af2d940564ad6a74c2"
+          },
+          "story_words": 308
+        }
+      }
+    },
+    "qwen-3-8-max-0902": {
+      "attempt": {
+        "run_id": "cron-request.aca4e978-ee79-41cb-8f82-db67c3facd29"
+      },
+      "metrics": {
+        "api_cost": "3.3923",
+        "consensus_score": "66",
+        "ecpts": "39.37852896822867894049086242",
+        "elapsed_seconds": "1423",
+        "pulse_judge_score": null,
+        "pulse_words": "143",
+        "story_words": "336",
+        "total_tokens": "8614593"
+      },
+      "missing": {
+        "pulse_judge_score": "judging pending"
+      },
+      "provenance": {
+        "cost_method": "historical selected API-equivalent estimate, upper bound when ranged",
+        "elapsed_note": "Worker-reported elapsed counter from run.json (elapsed_seconds).",
+        "verbosity": {
+          "adapter": "archived-id-paragraphs-v1",
+          "binding": "consensus source hash",
+          "per_story_words": [
+            69,
+            68,
+            69,
+            65,
+            65
+          ],
+          "pulse_words": 143,
+          "source": {
+            "path": "daily-results/2026-12-14/qwen-3-8-max-0902/2026-12-14.html",
+            "sha256": "a9c8779f8889c54f8bbedfc1e8fedcd2fc2f29a5b2e595167616bca1f837d998"
+          },
+          "story_words": 336
+        }
+      }
+    },
+    "qwen-4-max": {
+      "attempt": {
+        "run_id": "cron-request.667361f5-7f97-4d49-bf4f-e57cae8d6219"
+      },
+      "metrics": {
+        "api_cost": "1.5782",
+        "consensus_score": "81",
+        "ecpts": "18.09955373854069566876830369",
+        "elapsed_seconds": "1212",
+        "pulse_judge_score": null,
+        "pulse_words": "159",
+        "story_words": "320",
+        "total_tokens": "8719552"
+      },
+      "missing": {
+        "pulse_judge_score": "judging pending"
+      },
+      "provenance": {
+        "cost_method": "historical selected API-equivalent estimate, upper bound when ranged",
+        "elapsed_note": "Worker-reported elapsed counter from run.json (elapsed_seconds).",
+        "verbosity": {
+          "adapter": "archived-id-paragraphs-v1",
+          "binding": "consensus source hash",
+          "per_story_words": [
+            68,
+            65,
+            59,
+            64,
+            64
+          ],
+          "pulse_words": 159,
+          "source": {
+            "path": "daily-results/2026-12-14/qwen-4-max/2026-12-14.html",
+            "sha256": "16a23549a5f438413c27c5828fff01df09ec912a96634d89b40ecf5a086f2f6f"
+          },
+          "story_words": 320
+        }
+      }
+    },
+    "sonnet-5-5": {
+      "attempt": {
+        "run_id": "cron-request.e43adf0a-83de-46a2-b85e-6d6948c0f3a6"
+      },
+      "metrics": {
+        "api_cost": "1.5142",
+        "consensus_score": "76",
+        "ecpts": "32.95947195190729381229556780",
+        "elapsed_seconds": "302",
+        "pulse_judge_score": null,
+        "pulse_words": "107",
+        "story_words": "320",
+        "total_tokens": "4594127"
+      },
+      "missing": {
+        "pulse_judge_score": "judging pending"
+      },
+      "provenance": {
+        "cost_method": "historical selected API-equivalent estimate, upper bound when ranged",
+        "elapsed_note": "Worker-reported elapsed counter from run.json (elapsed_seconds).",
+        "verbosity": {
+          "adapter": "archived-id-paragraphs-v1",
+          "binding": "consensus source hash",
+          "per_story_words": [
+            68,
+            61,
+            67,
+            62,
+            62
+          ],
+          "pulse_words": 107,
+          "source": {
+            "path": "daily-results/2026-12-14/sonnet-5-5/2026-12-14.html",
+            "sha256": "e231fbcda22e8e308644b755d277f1f47cc87140d0cc6418f2aaedeb57e69fa0"
+          },
+          "story_words": 320
+        }
+      }
+    }
+  },
+  "schema_version": 1,
+  "sources": [
+    {
+      "path": "model-comparison/json/Model-Consensus-2026-12-14.audit.json",
+      "sha256": "8dd31622f33a75b724e0d8f8d54aaddcf13768cd821bf6efa707204eceefe389"
+    },
+    {
+      "path": "token-costs/json/Usage-and-Cost-2026-12-14.audit.json",
+      "sha256": "9893b3128fb70cb93793d41aee949e0478e5ac58a0706a7aa6cc3fb8bc104648"
+    }
+  ],
+  "status": "accepted"
+}
