@@ -11,39 +11,39 @@ The aim is to demonstrate the trade-offs of each of the non-deterministic steps 
 
 **Seven-calendar-day statistics | 2026-12-10 through 2026-12-16 | Minimum 4 observed days per metric**
 
-Judging as of 2026-12-16; status: complete.
+Judging update pending. Judging rows retain 2026-12-15. Other rows are current.
 
 ### 🏆 Leaders
 
 | Category | Model | Mv Avg | All Avg | All Low | All High | Runs |
 |---|---|---:|---:|---:|---:|---:|
-| Ed Selection | Fable 5.2; Opus 5.5 | **77.4/100** | 64.8/100 | 44.1/100 | 77.4/100 | 7 |
-| Selection SD | minimax-m4 | **6.1** | 14.6 | 6.1 | 23.4 | 7 |
-| Editorial Score | Qwen 3.8 Max 0902 | **3.47/5** | 2.98/5 | 2.31/5 | 3.47/5 | 7 |
-| Ed Score SD | Opus 5.5 | **0.1** | 0.4 | 0.1 | 0.7 | 7 |
+| Ed Selection | Fable 5.2; Opus 5.5 | **77.4/100** | 64.6/100 | 44.1/100 | 77.4/100 | 7 |
+| Selection SD | minimax-m4 | **6.1** | 14.7 | 6.1 | 23.4 | 7 |
+| Editorial Score | Sonnet 5.5 | **3.44/5** | 2.99/5 | 2.34/5 | 3.44/5 | 7 |
+| Ed Score SD | Fable 5.2 | **0.1** | 0.4 | 0.1 | 0.6 | 7 |
 | Lowest Cost | DeepSeek V4.1 Flash | **$0.06** | $1.95 | $0.06 | $9.03 | 5 |
-| Run Time | Sonnet 5.5 | **3m 44s** | 8m 20s | 3m 44s | 18m 05s | 7 |
-| Token Usage | GPT-6.1 Terra | **2,140,312** | 5,486,367 | 2,140,312 | 10,755,588 | 7 |
+| Run Time | Sonnet 5.5 | **3m 44s** | 8m 21s | 3m 44s | 18m 05s | 7 |
+| Token Usage | GPT-6.1 Terra | **2,140,312** | 5,487,664 | 2,140,312 | 10,755,588 | 7 |
 | Pulse Words | DeepSeek V4 Pro | **192** | 120 | 68 | 192 | 6 |
 | Pulse SD | GPT-6.1 Terra | **5.8** | 21.4 | 5.8 | 60.4 | 7 |
 | Story Words | DeepSeek V4.1 Flash | **369** | 321 | 240 | 369 | 5 |
-| Story SD | GPT-6.1 Sol | **7.9** | 26.8 | 7.9 | 67.0 | 7 |
+| Story SD | GPT-6.1 Sol | **7.9** | 26.7 | 7.9 | 67.0 | 7 |
 
 ### ⚠️ Laggards
 
 | Category | Model | Mv Avg | All Avg | All Low | All High | Runs |
 |---|---|---:|---:|---:|---:|---:|
-| Ed Selection | beam-1-0 | **44.1/100** | 64.8/100 | 44.1/100 | 77.4/100 | 7 |
-| Selection SD | GPT-6.1 Sol | **23.4** | 14.6 | 6.1 | 23.4 | 7 |
-| Editorial Score | GPT-6.1 Terra | **2.31/5** | 2.98/5 | 2.31/5 | 3.47/5 | 7 |
-| Ed Score SD | beam-1-0 | **0.7** | 0.4 | 0.1 | 0.7 | 7 |
+| Ed Selection | beam-1-0 | **44.1/100** | 64.6/100 | 44.1/100 | 77.4/100 | 7 |
+| Selection SD | GPT-6.1 Sol | **23.4** | 14.7 | 6.1 | 23.4 | 7 |
+| Editorial Score | beam-1-0 | **2.34/5** | 2.99/5 | 2.34/5 | 3.44/5 | 7 |
+| Ed Score SD | beam-1-0 | **0.6** | 0.4 | 0.1 | 0.6 | 7 |
 | Highest Cost | Fable 5.1 | **$9.03** | $1.95 | $0.06 | $9.03 | 7 |
-| Run Time | Qwen 3.8 Max 0902 | **18m 05s** | 8m 20s | 3m 44s | 18m 05s | 7 |
-| Token Usage | ergo-1-0 | **10,755,588** | 5,486,367 | 2,140,312 | 10,755,588 | 7 |
+| Run Time | Qwen 3.8 Max 0902 | **18m 05s** | 8m 21s | 3m 44s | 18m 05s | 7 |
+| Token Usage | ergo-1-0 | **10,755,588** | 5,487,664 | 2,140,312 | 10,755,588 | 7 |
 | Pulse Words | GPT-6.1 Terra | **68** | 120 | 68 | 192 | 7 |
 | Pulse SD | DeepSeek V4 Pro | **60.4** | 21.4 | 5.8 | 60.4 | 6 |
 | Story Words | beam-1-0 | **240** | 321 | 240 | 369 | 7 |
-| Story SD | DeepSeek V4 Pro | **67.0** | 26.8 | 7.9 | 67.0 | 6 |
+| Story SD | DeepSeek V4 Pro | **67.0** | 26.7 | 7.9 | 67.0 | 6 |
 
 Mv Avg is the window mean for ordinary rows and sample SD for SD rows. All columns use only eligible models. Word counts rank length, not quality.
 <!-- MODEL-LEADERBOARD:END -->

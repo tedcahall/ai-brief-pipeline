@@ -6,7 +6,7 @@
       "slug": "beam-1-0",
       "status": "review_required",
       "score": 33,
-      "rank": 24,
+      "rank": 25,
       "headline_event": "openai_agency",
       "story_events": [
         "openai_agency",
@@ -448,7 +448,7 @@
       "slug": "gpt-6-3-astra",
       "status": "complete_local",
       "score": 30,
-      "rank": 25,
+      "rank": 26,
       "headline_event": "gemini_decision_2",
       "story_events": [
         "gemini_decision_2",
@@ -850,19 +850,43 @@
       "status_source": "run.json",
       "headline_note": "",
       "binding": "artifacts embed coordinator session/job identity"
-    }
-  ],
-  "excluded_models": [
+    },
     {
+      "name": "grok-4-7",
       "slug": "grok-4-7",
-      "run_id": "cron-request.25879ca8-3f3f-4d7b-a556-51c71cbdcd68",
-      "session": null,
-      "attempts": 2,
-      "error": "queued manual run skipped: trigger condition not met [after 2 attempts; last other: queued manual run skipped: trigger condition not met]",
-      "detail": "queued manual run skipped: trigger condition not met",
-      "reason": "pre-dispatch skip (scheduler skipped the queued manual run twice: trigger condition not met); no worker session ever started and no HTML exists"
+      "status": "complete_local",
+      "score": 39,
+      "rank": 23,
+      "headline_event": "gpt6_cyber",
+      "story_events": [
+        "gpt6_cyber",
+        "nvidia_china",
+        "gemini_decision_2",
+        "nemotron",
+        "econ_index"
+      ],
+      "tweet_ids": [
+        "2132963443158511930",
+        "2132869189526512018",
+        "2132914804335772129",
+        "2132957138096152716",
+        "2132946751778955542",
+        "2132984863087059173",
+        "2132933588140392879",
+        "2132995845255803075",
+        "2132948985224794121",
+        "2132962348159676551"
+      ],
+      "elapsed_seconds": 810,
+      "elapsed_note": "Worker-reported elapsed counter from run.json (elapsed_seconds).",
+      "run_id": "cron-request.461a41c6-3c44-4544-abc9-46f2d5052189",
+      "session": "d976e9d0-9476-43f2-9905-a83d0d56bd54",
+      "status_source": "run.json",
+      "headline_note": "",
+      "binding": "artifacts embed coordinator session/job identity"
     }
   ],
+  "excluded_models": [],
   "catalog_only_not_run": [
     {
       "slug": "gemini-4-argon",
@@ -892,32 +916,32 @@
     "openai_agency": 5,
     "nvidia_china": 8,
     "jalapeno": 1,
-    "gpt6_cyber": 4,
+    "gpt6_cyber": 5,
     "lyria4": 4,
     "gemini_decision_2": 3
   },
   "story_votes": {
     "openai_agency": 17,
-    "nvidia_china": 16,
+    "nvidia_china": 17,
     "embedded_evaluators": 2,
     "flash1214": 2,
     "amazon_chips": 1,
     "jalapeno": 11,
     "russia_recruit": 12,
     "lyria4": 15,
-    "econ_index": 4,
-    "gemini_decision_2": 9,
-    "gpt6_cyber": 9,
+    "econ_index": 5,
+    "gemini_decision_2": 10,
+    "gpt6_cyber": 10,
     "concealment": 5,
     "metr_monitor": 4,
-    "nemotron": 7,
+    "nemotron": 8,
     "scaling_agents": 6,
     "pixverse_v7": 2,
     "flash_independent": 3
   },
   "tweet_votes": {
-    "2132933588140392879": 14,
-    "2132946751778955542": 11,
+    "2132933588140392879": 15,
+    "2132946751778955542": 12,
     "2132598054641705316": 3,
     "2132612939320553826": 1,
     "2132863679729144211": 1,
@@ -926,21 +950,21 @@
     "2132922319513239687": 18,
     "2132943121143239029": 1,
     "2132648900880445531": 3,
-    "2132963443158511930": 23,
-    "2132984863087059173": 11,
+    "2132963443158511930": 24,
+    "2132984863087059173": 12,
     "2132898781733761348": 19,
-    "2132948985224794121": 14,
-    "2132869189526512018": 19,
+    "2132948985224794121": 15,
+    "2132869189526512018": 20,
     "2132935810953728406": 5,
-    "2132995845255803075": 18,
+    "2132995845255803075": 19,
     "2132923286137020797": 20,
-    "2132957138096152716": 18,
+    "2132957138096152716": 19,
     "2132887214187262074": 1,
     "2132977919509324082": 1,
     "2132947990713147681": 2,
     "2132901997800239446": 3,
     "2133057298092486758": 8,
-    "2132914804335772129": 5,
+    "2132914804335772129": 6,
     "2133008110524805444": 3,
     "2132634259651498300": 2,
     "2133041357723664392": 1,
@@ -950,11 +974,12 @@
     "2132954170550554648": 2,
     "2132871032969023535": 1,
     "2132945983004971411": 1,
-    "2132898663680655765": 1
+    "2132898663680655765": 1,
+    "2132962348159676551": 1
   },
   "cutoffs": {
     "story_cut_votes": 11,
-    "tweet_cut_votes": 14,
+    "tweet_cut_votes": 15,
     "eligible_stories": [
       "jalapeno",
       "lyria4",
@@ -975,7 +1000,7 @@
       "2132995845255803075"
     ]
   },
-  "eligible_denominator": 25,
+  "eligible_denominator": 26,
   "cohort_size": 26,
   "source_hashes": {
     "2026-12-16/beam-1-0/2026-12-16.edition.md": "1a1d1ec727d75a7b1faa2d73a2ccc4198677f5b52c46945080b8d0f73715728c",
@@ -1127,7 +1152,13 @@
     "2026-12-16/sonnet-5-5/run.json": "08ee896ea59a5bba0efcf8197669270c462367e92433cef096ff2b1e40190993",
     "2026-12-16/sonnet-5-5/headline.json": "0936cac677e62602a37e1f156ee995e04a7db313cb7f103b8a69a126b32fd039",
     "2026-12-16/sonnet-5-5/2026-12-16.x-collection.json": "30d50a841a5cf1595e24057ad0dc343b616a62b467dca2b2efdf3551e60092bc",
-    "2026-12-16/sonnet-5-5/2026-12-16.web-search.json": "73e6b9b5e494129917b759f7a2fde68bf2e5227f99b02f22ff1e2236d5c99cda"
+    "2026-12-16/sonnet-5-5/2026-12-16.web-search.json": "73e6b9b5e494129917b759f7a2fde68bf2e5227f99b02f22ff1e2236d5c99cda",
+    "2026-12-16/grok-4-7/2026-12-16.edition.md": "9b81d41d47bc5fd59096b10f31a2f51a92112a982bf926e6afa8e78002e0b906",
+    "2026-12-16/grok-4-7/2026-12-16.html": "ea4cb51869fdacd0925f0f5eb468204f8d01d05d8ffb44b8bb0086daf5cd5a29",
+    "2026-12-16/grok-4-7/run.json": "8d0dfaf7186db528b3a6b42acecca8cb8dcd1bcf76e0c8da5dbc5bc0fe93fa85",
+    "2026-12-16/grok-4-7/headline.json": "a4e8e441a5ad29f4c18cce952211393802688b600df3631f3e2b0c4cc9764741",
+    "2026-12-16/grok-4-7/2026-12-16.x-collection.json": "30d50a841a5cf1595e24057ad0dc343b616a62b467dca2b2efdf3551e60092bc",
+    "2026-12-16/grok-4-7/2026-12-16.web-search.json": "73e6b9b5e494129917b759f7a2fde68bf2e5227f99b02f22ff1e2236d5c99cda"
   },
   "event_url_bindings": {
     "beam-1-0": {
@@ -1304,6 +1335,13 @@
       "russia_recruit": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
       "scaling_agents": "https://www.anthropic.com/institute/scaling-agents",
       "jalapeno": "https://x.com/SemiAnalysis_/status/2132922319513239687"
+    },
+    "grok-4-7": {
+      "gpt6_cyber": "https://openai.com/index/dynamic-weird-machine-programming/",
+      "nvidia_china": "https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html",
+      "gemini_decision_2": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "nemotron": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+      "econ_index": "https://www.anthropic.com/research/economic-index-december-2026-report"
     }
   },
   "ambiguous_matches": [
@@ -1511,6 +1549,11 @@
       "model": "qwen-4-max",
       "story": "flash_independent",
       "reason": "Artificial Analysis status 2132946751778955542 kept separate from the December 14 release note (flash1214)."
+    },
+    {
+      "model": "grok-4-7",
+      "story": "nvidia_china",
+      "reason": "CNBC sourcing of the Reuters exclusive grouped with the Reuters article of the one Nvidia China halt report."
     }
   ]
 }

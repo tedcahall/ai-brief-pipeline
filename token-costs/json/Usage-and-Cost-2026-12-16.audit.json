@@ -1,6 +1,6 @@
 {
   "source": "/home/openclaw/.openclaw/workspace/briefs/model-tests/2026-12-16/usage-audit-ken/usage-and-cost.json",
-  "source_sha256": "7b260ca3b9f537008c9c2a412fe8854b40664625a4a1338c61161834ad23e4a9",
+  "source_sha256": "6445a0cba55eb404ee0329a9a6aef859b6614b39e3726224babe650d47fae51b",
   "selected": [
     {
       "display_name": "deepseek-v4-1-flash-1214",
@@ -1283,6 +1283,59 @@
       }
     },
     {
+      "display_name": "grok-4-7",
+      "job": "Grok-4.7",
+      "job_id": "70bb0234-4fc4-41a1-a4f0-dca94999b855",
+      "slug": "grok-4-7",
+      "role": "comparison",
+      "run_at": "2026-12-16T09:31:09-05:00",
+      "duration_s": 840,
+      "status": "ok",
+      "completion_status": "succeeded",
+      "session_id": "d976e9d0-9476-43f2-9905-a83d0d56bd54",
+      "provider": "xai",
+      "model": "grok-4.7",
+      "route": "xai",
+      "billing": "billed",
+      "source": "openclaw-agent.sqlite transcript_events (per assistant message)",
+      "api_calls": 46,
+      "usage": {
+        "input_uncached": 243969,
+        "output": 76657,
+        "cache_read": 5615232,
+        "cache_write": 0
+      },
+      "reasoning_tokens": 46711,
+      "cron_usage": {
+        "input_uncached": 243969,
+        "output": 76657,
+        "cache_read": 5615232,
+        "cache_write": 0
+      },
+      "cron_usage_check": "exact",
+      "model_ref": "xai/grok-4.7",
+      "pricing_key": "grok-4.7",
+      "pricing_source_url": "https://docs.x.ai/developers/pricing",
+      "api_equivalent_usd": 3.7555,
+      "api_equivalent_range_usd": null,
+      "tiers_used": {
+        "Standard short": 46
+      },
+      "openrouter_billed_usd": null,
+      "openrouter_billed_calls": null,
+      "gaps": [],
+      "model_ref_source": "run.json expected_model",
+      "pricing_match": {
+        "identity": "grok-4.7",
+        "method": "route-independent-model-id",
+        "status": "matched",
+        "candidates": [
+          "grok-4.7"
+        ],
+        "key": "grok-4.7"
+      }
+    },
+    {
       "display_name": "beam-1-0",
       "job": "Reflection Beam 1.0",
       "job_id": "44d7e529-9d6d-4d85-94ae-3e20e650a844",
@@ -1503,12 +1556,12 @@
   ],
   "excluded_unbound_attempts": [],
   "token_totals": {
-    "input_uncached": 3621443,
-    "output": 893939,
-    "cache_read": 113338570,
+    "input_uncached": 3865412,
+    "output": 970596,
+    "cache_read": 118953802,
     "cache_write": 1109030
   },
-  "api_estimate_total": 43.5846,
+  "api_estimate_total": 47.3401,
   "glm54_estimate": {
     "method": "collector-resolved via verified snapshot key glm-5-4",
     "rates_usd_per_million": {
@@ -1529,7 +1582,7 @@
   "qwen4_selection": "OpenRouter/Alibaba tier estimate (single value this date)",
   "beam_selection": "provider tiers on the verified card; serving provider not determinable, conservative maximum 0.3013 displayed, recorded charge 0.2967",
   "inkling_selection": "serving provider not determinable, conservative maximum 0.304 displayed; recorded charge 0.2665 falls between the Cloudflare lower bound 0.2417 and the maximum, provider mix undetermined",
-  "cohort_note": "partial batch; grok-4-7 pre-dispatch scheduler skip (two no-session rows), gemini-4-argon retired from 2026-12-15, sonnet-5-5 succeeded on retry",
+  "cohort_note": "full batch 26 of 26; grok-4-7 succeeded on its 14:31 UTC coordinator rerun after two morning pre-dispatch scheduler skips (no-session rows retained), gemini-4-argon retired from 2026-12-15, sonnet-5-5 succeeded on retry. Supersedes the 25-of-26 finalization in commit d699860",
   "carbon_hydrogen_neon_selection": "Google Standard rates from verified snapshots; single values resolved this date; empty cache-write maps are not zero",
   "ds1214_pricing_gap": "no unique route-independent pricing identity for openrouter_flash/deepseek/deepseek-v4.1-flash-1214; API-equivalent cost unavailable, recorded OpenRouter charge shown separately; non-blocking per standing instruction",
   "ergo_selection": "Ted-approved Bedrock basis with Amazon official 30m cache-write rates; serving tier not determinable, conservative upper bound 0.6219 displayed, Global bound 0.5653 matches recorded charge 0.5653",
@@ -1559,6 +1612,7 @@
     "deepseek-v4-pro": "add9be43-bba4-4944-96ee-589f7a44e092",
     "kimi-k3-1-pro": "b493ebe2-7724-4fdb-82c9-5c5e37e08fa3",
     "minimax-m3-1-flash": "558f8dfd-ae67-4454-bc28-e10953e17a07",
+    "grok-4-7": "d976e9d0-9476-43f2-9905-a83d0d56bd54",
     "deepseek-v4-1-flash-1214": "5cffa72b-338f-408c-ae04-3f3eefd90120",
     "sonnet-5-5": "fc2c8213-95f4-4d83-8538-ee6bc4960e98",
     "haiku-5-5": "3912638d-d2c3-4afe-a8c8-9ff7c8cd5d2b",
