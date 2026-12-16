@@ -1,0 +1,1516 @@
+{
+  "date": "2026-12-16",
+  "models": [
+    {
+      "name": "beam-1-0",
+      "slug": "beam-1-0",
+      "status": "review_required",
+      "score": 33,
+      "rank": 24,
+      "headline_event": "openai_agency",
+      "story_events": [
+        "openai_agency",
+        "nvidia_china",
+        "embedded_evaluators",
+        "flash1214",
+        "amazon_chips"
+      ],
+      "tweet_ids": [
+        "2132933588140392879",
+        "2132946751778955542",
+        "2132598054641705316",
+        "2132612939320553826",
+        "2132863679729144211",
+        "2132729718835425443",
+        "2132907661876142081",
+        "2132922319513239687",
+        "2132943121143239029",
+        "2132648900880445531"
+      ],
+      "elapsed_seconds": 343,
+      "elapsed_note": "Computed from first_action_utc and end_utc timestamps in run.json.",
+      "run_id": "cron-request.212fec52-0804-42df-956a-daef96ef676d",
+      "session": "e26d4c9d-0409-4dab-8a1f-a499ebda6ced",
+      "status_source": "run.json",
+      "headline_note": "",
+      "binding": "artifacts embed coordinator session/job identity"
+    },
+    {
+      "name": "deepseek-v4-1-flash-1214",
+      "slug": "deepseek-v4-1-flash-1214",
+      "status": "complete_local",
+      "score": 90,
+      "rank": 1,
+      "headline_event": "nvidia_china",
+      "story_events": [
+        "nvidia_china",
+        "jalapeno",
+        "russia_recruit",
+        "openai_agency",
+        "lyria4"
+      ],
+      "tweet_ids": [
+        "2132933588140392879",
+        "2132922319513239687",
+        "2132963443158511930",
+        "2132984863087059173",
+        "2132898781733761348",
+        "2132948985224794121",
+        "2132869189526512018",
+        "2132935810953728406",
+        "2132995845255803075",
+        "2132923286137020797"
+      ],
+      "elapsed_seconds": 467,
+      "elapsed_note": "Worker-reported elapsed counter from run.json (elapsed_seconds).",
+      "run_id": "cron-request.34687e1c-e415-43f5-babc-591bd412a5eb",
+      "session": "5cffa72b-338f-408c-ae04-3f3eefd90120",
+      "status_source": "run.json",
+      "headline_note": "",
+      "binding": "artifacts embed coordinator session/job identity"
+    },
+    {
+      "name": "deepseek-v4-pro",
+      "slug": "deepseek-v4-pro",
+      "status": "complete_local",
+      "score": 57,
+      "rank": 16,
+      "headline_event": "jalapeno",
+      "story_events": [
+        "jalapeno",
+        "openai_agency",
+        "econ_index",
+        "lyria4",
+        "gemini_decision_2"
+      ],
+      "tweet_ids": [
+        "2132922319513239687",
+        "2132984863087059173",
+        "2132963443158511930",
+        "2132948985224794121",
+        "2132898781733761348",
+        "2132957138096152716",
+        "2132869189526512018",
+        "2132946751778955542",
+        "2132887214187262074",
+        "2132977919509324082"
+      ],
+      "elapsed_seconds": 625,
+      "elapsed_note": "Worker-reported elapsed counter from run.json (elapsed_seconds).",
+      "run_id": "cron-request.64e3ef00-5b59-4dff-b03d-9ca4cc723947",
+      "session": "add9be43-bba4-4944-96ee-589f7a44e092",
+      "status_source": "run.json",
+      "headline_note": "",
+      "binding": "artifacts embed coordinator session/job identity"
+    },
+    {
+      "name": "ergo-1-0",
+      "slug": "ergo-1-0",
+      "status": "complete_local",
+      "score": 44,
+      "rank": 20,
+      "headline_event": "gpt6_cyber",
+      "story_events": [
+        "gpt6_cyber",
+        "concealment",
+        "gemini_decision_2",
+        "metr_monitor",
+        "russia_recruit"
+      ],
+      "tweet_ids": [
+        "2132963443158511930",
+        "2132995845255803075",
+        "2132898781733761348",
+        "2132957138096152716",
+        "2132923286137020797",
+        "2132984863087059173",
+        "2132922319513239687",
+        "2132947990713147681",
+        "2132933588140392879",
+        "2132901997800239446"
+      ],
+      "elapsed_seconds": 499,
+      "elapsed_note": "Worker-reported elapsed counter from run.json (elapsed_seconds).",
+      "run_id": "cron-request.1eb021fc-1c95-4167-afaa-b43dc2c8520c",
+      "session": "cd8db6e5-522b-4b29-892d-ba72e4108899",
+      "status_source": "run.json",
+      "headline_note": "",
+      "binding": "artifacts embed coordinator session/job identity"
+    },
+    {
+      "name": "fable-5-1",
+      "slug": "fable-5-1",
+      "status": "review_required",
+      "score": 81,
+      "rank": 7,
+      "headline_event": "openai_agency",
+      "story_events": [
+        "openai_agency",
+        "russia_recruit",
+        "nemotron",
+        "lyria4",
+        "nvidia_china"
+      ],
+      "tweet_ids": [
+        "2132963443158511930",
+        "2132933588140392879",
+        "2132869189526512018",
+        "2132898781733761348",
+        "2132957138096152716",
+        "2132948985224794121",
+        "2132922319513239687",
+        "2132907661876142081",
+        "2132923286137020797",
+        "2133057298092486758"
+      ],
+      "elapsed_seconds": 491,
+      "elapsed_note": "Worker-reported elapsed counter from run.json (elapsed_seconds).",
+      "run_id": "cron-request.4bd76d47-64f2-4c70-80da-306ae79e3a93",
+      "session": "df490658-c3b2-4cc1-a92e-3a212b7cc186",
+      "status_source": "run.json",
+      "headline_note": "",
+      "binding": "artifacts embed coordinator session/job identity"
+    },
+    {
+      "name": "fable-5-2",
+      "slug": "fable-5-2",
+      "status": "review_required",
+      "score": 85,
+      "rank": 4,
+      "headline_event": "openai_agency",
+      "story_events": [
+        "openai_agency",
+        "lyria4",
+        "jalapeno",
+        "nvidia_china",
+        "russia_recruit"
+      ],
+      "tweet_ids": [
+        "2132933588140392879",
+        "2132914804335772129",
+        "2132922319513239687",
+        "2132907661876142081",
+        "2132963443158511930",
+        "2132948985224794121",
+        "2132957138096152716",
+        "2132995845255803075",
+        "2132923286137020797",
+        "2132598054641705316"
+      ],
+      "elapsed_seconds": 375,
+      "elapsed_note": "Worker-reported elapsed counter from run.json (elapsed_seconds).",
+      "run_id": "cron-request.01db7355-f757-4787-958c-2aa06f589186",
+      "session": "10140832-5193-4781-99a5-c8ce07cb1658",
+      "status_source": "run.json",
+      "headline_note": "",
+      "binding": "artifacts embed coordinator session/job identity"
+    },
+    {
+      "name": "gemini-4-carbon",
+      "slug": "gemini-4-carbon",
+      "status": "complete_local",
+      "score": 63,
+      "rank": 11,
+      "headline_event": "nvidia_china",
+      "story_events": [
+        "nvidia_china",
+        "gemini_decision_2",
+        "scaling_agents",
+        "openai_agency",
+        "pixverse_v7"
+      ],
+      "tweet_ids": [
+        "2132898781733761348",
+        "2132869189526512018",
+        "2132922319513239687",
+        "2132933588140392879",
+        "2132963443158511930",
+        "2132995845255803075",
+        "2132948985224794121",
+        "2132946751778955542",
+        "2133057298092486758",
+        "2132923286137020797"
+      ],
+      "elapsed_seconds": 1016,
+      "elapsed_note": "Worker-reported elapsed counter from run.json (elapsed_seconds).",
+      "run_id": "cron-request.72f6ee02-b1c5-4df0-bb4f-a3c2ed7b9b68",
+      "session": "e8d22cd4-2553-4d8d-ad41-ea647b504e79",
+      "status_source": "run.json",
+      "headline_note": "",
+      "binding": "artifacts embed coordinator session/job identity"
+    },
+    {
+      "name": "gemini-4-hydrogen",
+      "slug": "gemini-4-hydrogen",
+      "status": "complete_local",
+      "score": 76,
+      "rank": 8,
+      "headline_event": "nvidia_china",
+      "story_events": [
+        "nvidia_china",
+        "openai_agency",
+        "lyria4",
+        "econ_index",
+        "jalapeno"
+      ],
+      "tweet_ids": [
+        "2132922319513239687",
+        "2132963443158511930",
+        "2132907661876142081",
+        "2132914804335772129",
+        "2132869189526512018",
+        "2132948985224794121",
+        "2133008110524805444",
+        "2133057298092486758",
+        "2132995845255803075",
+        "2132923286137020797"
+      ],
+      "elapsed_seconds": 272,
+      "elapsed_note": "Worker-reported elapsed counter from run.json (elapsed_seconds).",
+      "run_id": "cron-request.2856730d-69dc-4102-8f49-21f5f096791e",
+      "session": "ec426f4b-9da0-42da-8fc4-570452689a05",
+      "status_source": "run.json",
+      "headline_note": "",
+      "binding": "artifacts embed coordinator session/job identity"
+    },
+    {
+      "name": "gemini-4-neon",
+      "slug": "gemini-4-neon",
+      "status": "review_required",
+      "score": 90,
+      "rank": 1,
+      "headline_event": "nvidia_china",
+      "story_events": [
+        "nvidia_china",
+        "jalapeno",
+        "lyria4",
+        "openai_agency",
+        "russia_recruit"
+      ],
+      "tweet_ids": [
+        "2132922319513239687",
+        "2132933588140392879",
+        "2132963443158511930",
+        "2132907661876142081",
+        "2132898781733761348",
+        "2132869189526512018",
+        "2132957138096152716",
+        "2132948985224794121",
+        "2132648900880445531",
+        "2133057298092486758"
+      ],
+      "elapsed_seconds": 435,
+      "elapsed_note": "Worker-reported elapsed counter from run.json (elapsed_seconds).",
+      "run_id": "cron-request.56de05e4-ffc2-49c5-9a2b-c9acf5fd2941",
+      "session": "a230408c-6787-4cb4-8b33-6f4df2c3d394",
+      "status_source": "run.json",
+      "headline_note": "",
+      "binding": "artifacts embed coordinator session/job identity"
+    },
+    {
+      "name": "glm-5-3",
+      "slug": "glm-5-3",
+      "status": "review_required",
+      "score": 62,
+      "rank": 12,
+      "headline_event": "nvidia_china",
+      "story_events": [
+        "nvidia_china",
+        "concealment",
+        "gpt6_cyber",
+        "lyria4",
+        "jalapeno"
+      ],
+      "tweet_ids": [
+        "2132995845255803075",
+        "2132963443158511930",
+        "2132922319513239687",
+        "2132898781733761348",
+        "2132869189526512018",
+        "2132957138096152716",
+        "2132984863087059173",
+        "2132634259651498300",
+        "2133057298092486758",
+        "2133041357723664392"
+      ],
+      "elapsed_seconds": 313,
+      "elapsed_note": "Elapsed parsed from completion.md prose.",
+      "run_id": "cron-request.fd9fa6d1-447d-4552-be69-71c1dab058af",
+      "session": "99f3d3df-9ff4-49cd-ad4b-2745ff5085a4",
+      "status_source": "run.json",
+      "headline_note": "",
+      "binding": "artifacts embed coordinator session/job identity"
+    },
+    {
+      "name": "glm-5-4",
+      "slug": "glm-5-4",
+      "status": "complete_local",
+      "score": 58,
+      "rank": 14,
+      "headline_event": "nvidia_china",
+      "story_events": [
+        "nvidia_china",
+        "openai_agency",
+        "concealment",
+        "nemotron",
+        "gemini_decision_2"
+      ],
+      "tweet_ids": [
+        "2132933588140392879",
+        "2132963443158511930",
+        "2132995845255803075",
+        "2132946751778955542",
+        "2132957138096152716",
+        "2132869189526512018",
+        "2132907661876142081",
+        "2132984863087059173",
+        "2132914804335772129",
+        "2132923286137020797"
+      ],
+      "elapsed_seconds": 404,
+      "elapsed_note": "Worker-reported elapsed counter from run.json (elapsed_seconds).",
+      "run_id": "cron-request.15b23664-7acb-4d1d-aa87-89cd6505bea6",
+      "session": "cfbb1828-55a9-4523-9d98-c20ececa8bef",
+      "status_source": "run.json",
+      "headline_note": "",
+      "binding": "artifacts embed coordinator session/job identity"
+    },
+    {
+      "name": "gpt-6-1-sol",
+      "slug": "gpt-6-1-sol",
+      "status": "complete_local",
+      "score": 44,
+      "rank": 20,
+      "headline_event": "lyria4",
+      "story_events": [
+        "lyria4",
+        "nemotron",
+        "concealment",
+        "gpt6_cyber",
+        "metr_monitor"
+      ],
+      "tweet_ids": [
+        "2132869189526512018",
+        "2132898781733761348",
+        "2132995845255803075",
+        "2132963443158511930",
+        "2132957138096152716",
+        "2133008110524805444",
+        "2133057298092486758",
+        "2132923286137020797",
+        "2132907661876142081",
+        "2133100726977232909"
+      ],
+      "elapsed_seconds": 503,
+      "elapsed_note": "Worker-reported elapsed counter from run.json (elapsed_seconds).",
+      "run_id": "cron-request.b011655d-7835-4ea9-84bd-3d6b331f755c",
+      "session": "ef4db677-5a45-45c4-8a9c-336a97252988",
+      "status_source": "run.json",
+      "headline_note": "",
+      "binding": "artifacts embed coordinator session/job identity"
+    },
+    {
+      "name": "gpt-6-1-terra",
+      "slug": "gpt-6-1-terra",
+      "status": "review_required",
+      "score": 39,
+      "rank": 23,
+      "headline_event": "lyria4",
+      "story_events": [
+        "lyria4",
+        "nemotron",
+        "gpt6_cyber",
+        "flash_independent",
+        "scaling_agents"
+      ],
+      "tweet_ids": [
+        "2132898781733761348",
+        "2132869189526512018",
+        "2132963443158511930",
+        "2132946751778955542",
+        "2132907661876142081",
+        "2132995845255803075",
+        "2132957138096152716",
+        "2132935810953728406",
+        "2132901997800239446",
+        "2133008110524805444"
+      ],
+      "elapsed_seconds": 255,
+      "elapsed_note": "Worker-reported elapsed counter from run.json (elapsed_seconds).",
+      "run_id": "cron-request.12f40536-87d2-4273-b554-4620c679b111",
+      "session": "5eed58e4-fb54-45db-a353-cc53c557306a",
+      "status_source": "run.json",
+      "headline_note": "",
+      "binding": "artifacts embed coordinator session/job identity"
+    },
+    {
+      "name": "gpt-6-3-astra",
+      "slug": "gpt-6-3-astra",
+      "status": "complete_local",
+      "score": 30,
+      "rank": 25,
+      "headline_event": "gemini_decision_2",
+      "story_events": [
+        "gemini_decision_2",
+        "nemotron",
+        "pixverse_v7",
+        "scaling_agents",
+        "metr_monitor"
+      ],
+      "tweet_ids": [
+        "2132957138096152716",
+        "2132886471925522472",
+        "2132907661876142081",
+        "2132923286137020797",
+        "2132898781733761348",
+        "2132948985224794121",
+        "2132995845255803075",
+        "2132984863087059173",
+        "2133100726977232909",
+        "2133057298092486758"
+      ],
+      "elapsed_seconds": 266,
+      "elapsed_note": "Worker-reported elapsed counter from run.json (elapsed_seconds).",
+      "run_id": "cron-request.aaf78b15-aa24-40de-992e-8665ee6ff0a2",
+      "session": "57c09781-16ac-4cb2-9a09-544bb1e2397e",
+      "status_source": "run.json",
+      "headline_note": "",
+      "binding": "artifacts embed coordinator session/job identity"
+    },
+    {
+      "name": "gpt-6-astra",
+      "slug": "gpt-6-astra",
+      "status": "review_required",
+      "score": 53,
+      "rank": 18,
+      "headline_event": "lyria4",
+      "story_events": [
+        "lyria4",
+        "nemotron",
+        "econ_index",
+        "openai_agency",
+        "metr_monitor"
+      ],
+      "tweet_ids": [
+        "2132869189526512018",
+        "2132898781733761348",
+        "2132957138096152716",
+        "2132922319513239687",
+        "2132995845255803075",
+        "2132963443158511930",
+        "2132923286137020797",
+        "2132648900880445531",
+        "2132880362108051754",
+        "2132947990713147681"
+      ],
+      "elapsed_seconds": 478,
+      "elapsed_note": "Worker-reported elapsed counter from run.json (minutes and seconds fields combined; seconds field is the total when it exceeds a minute).",
+      "run_id": "cron-request.a4a03ddd-453b-44b1-b3e5-5e20f8fee5bb",
+      "session": "afef3726-63c5-48e1-bbb5-b7d106a06a86",
+      "status_source": "run.json",
+      "headline_note": "",
+      "binding": "artifacts embed coordinator session/job identity"
+    },
+    {
+      "name": "gpt-6-luna",
+      "slug": "gpt-6-luna",
+      "status": "complete_local",
+      "score": 48,
+      "rank": 19,
+      "headline_event": "gemini_decision_2",
+      "story_events": [
+        "gemini_decision_2",
+        "nvidia_china",
+        "russia_recruit",
+        "gpt6_cyber",
+        "embedded_evaluators"
+      ],
+      "tweet_ids": [
+        "2132907661876142081",
+        "2132995845255803075",
+        "2132923286137020797",
+        "2132963443158511930",
+        "2132898781733761348",
+        "2132984863087059173",
+        "2132901997800239446",
+        "2132954170550554648",
+        "2132957138096152716",
+        "2132871032969023535"
+      ],
+      "elapsed_seconds": 613,
+      "elapsed_note": "Worker-reported elapsed counter from run.json (elapsed_seconds).",
+      "run_id": "cron-request.9ad51b67-cbf1-4313-a56f-dcd3493752ec",
+      "session": "550cf143-4029-438b-9959-829334c24b5c",
+      "status_source": "run.json",
+      "headline_note": "",
+      "binding": "artifacts embed coordinator session/job identity"
+    },
+    {
+      "name": "haiku-5-5",
+      "slug": "haiku-5-5",
+      "status": "review_required",
+      "score": 58,
+      "rank": 14,
+      "headline_event": "gemini_decision_2",
+      "story_events": [
+        "gemini_decision_2",
+        "flash1214",
+        "russia_recruit",
+        "gpt6_cyber",
+        "openai_agency"
+      ],
+      "tweet_ids": [
+        "2132948985224794121",
+        "2132957138096152716",
+        "2132946751778955542",
+        "2132933588140392879",
+        "2132923286137020797",
+        "2132922319513239687",
+        "2132898781733761348",
+        "2132869189526512018",
+        "2132984863087059173",
+        "2132963443158511930"
+      ],
+      "elapsed_seconds": 385,
+      "elapsed_note": "Worker-reported elapsed counter from run.json (elapsed_seconds).",
+      "run_id": "cron-request.392b4985-3476-49b5-ba2d-45c55e53932a",
+      "session": "3912638d-d2c3-4afe-a8c8-9ff7c8cd5d2b",
+      "status_source": "run.json",
+      "headline_note": "",
+      "binding": "artifacts embed coordinator session/job identity"
+    },
+    {
+      "name": "inkling-2-small",
+      "slug": "inkling-2-small",
+      "status": "complete_local",
+      "score": 67,
+      "rank": 10,
+      "headline_event": "gpt6_cyber",
+      "story_events": [
+        "gpt6_cyber",
+        "nvidia_china",
+        "openai_agency",
+        "econ_index",
+        "russia_recruit"
+      ],
+      "tweet_ids": [
+        "2132963443158511930",
+        "2132922319513239687",
+        "2132948985224794121",
+        "2132984863087059173",
+        "2132995845255803075",
+        "2132933588140392879",
+        "2132946751778955542",
+        "2132869189526512018",
+        "2132898781733761348",
+        "2132923286137020797"
+      ],
+      "elapsed_seconds": 947,
+      "elapsed_note": "Worker-reported elapsed counter from run.json (elapsed_seconds).",
+      "run_id": "cron-request.960bd8b8-6e26-4322-8bd3-4b5465c04159",
+      "session": "db045257-d2ba-4bea-a8c1-bedda380708f",
+      "status_source": "run.json",
+      "headline_note": "",
+      "binding": "artifacts embed coordinator session/job identity"
+    },
+    {
+      "name": "kimi-k3-1-pro",
+      "slug": "kimi-k3-1-pro",
+      "status": "complete_local",
+      "score": 54,
+      "rank": 17,
+      "headline_event": "gpt6_cyber",
+      "story_events": [
+        "gpt6_cyber",
+        "scaling_agents",
+        "gemini_decision_2",
+        "flash_independent",
+        "nvidia_china"
+      ],
+      "tweet_ids": [
+        "2132963443158511930",
+        "2132907661876142081",
+        "2132957138096152716",
+        "2132946751778955542",
+        "2132922319513239687",
+        "2132995845255803075",
+        "2132898781733761348",
+        "2132933588140392879",
+        "2132869189526512018",
+        "2132923286137020797"
+      ],
+      "elapsed_seconds": 227,
+      "elapsed_note": "Worker-reported elapsed counter from run.json (elapsed_seconds).",
+      "run_id": "cron-request.a5ec7c92-8066-4258-99fa-e091511f9f44",
+      "session": "b493ebe2-7724-4fdb-82c9-5c5e37e08fa3",
+      "status_source": "run.json",
+      "headline_note": "",
+      "binding": "artifacts embed coordinator session/job identity"
+    },
+    {
+      "name": "minimax-m3-1-flash",
+      "slug": "minimax-m3-1-flash",
+      "status": "complete_local",
+      "score": 44,
+      "rank": 20,
+      "headline_event": "gpt6_cyber",
+      "story_events": [
+        "gpt6_cyber",
+        "concealment",
+        "nemotron",
+        "lyria4",
+        "gemini_decision_2"
+      ],
+      "tweet_ids": [
+        "2132963443158511930",
+        "2132995845255803075",
+        "2132869189526512018",
+        "2132898781733761348",
+        "2132957138096152716",
+        "2132923286137020797",
+        "2132907661876142081",
+        "2132945983004971411",
+        "2132898663680655765",
+        "2132935810953728406"
+      ],
+      "elapsed_seconds": 240,
+      "elapsed_note": "Worker-reported elapsed counter from run.json (elapsed_seconds).",
+      "run_id": "cron-request.ee22076e-12c9-4aef-9639-630fb4c1a87a",
+      "session": "558f8dfd-ae67-4454-bc28-e10953e17a07",
+      "status_source": "run.json",
+      "headline_note": "",
+      "binding": "artifacts embed coordinator session/job identity"
+    },
+    {
+      "name": "minimax-m4",
+      "slug": "minimax-m4",
+      "status": "complete_local",
+      "score": 76,
+      "rank": 8,
+      "headline_event": "openai_agency",
+      "story_events": [
+        "openai_agency",
+        "russia_recruit",
+        "scaling_agents",
+        "jalapeno",
+        "lyria4"
+      ],
+      "tweet_ids": [
+        "2132922319513239687",
+        "2132933588140392879",
+        "2132963443158511930",
+        "2132907661876142081",
+        "2132946751778955542",
+        "2132948985224794121",
+        "2132898781733761348",
+        "2132869189526512018",
+        "2132923286137020797",
+        "2132935810953728406"
+      ],
+      "elapsed_seconds": 535,
+      "elapsed_note": "Worker-reported elapsed counter from run.json (elapsed_seconds).",
+      "run_id": "cron-request.e7cd017e-c426-48bc-af5f-46d2e4b7b309",
+      "session": "61728331-a531-443a-9751-10e45b1313a9",
+      "status_source": "run.json",
+      "headline_note": "",
+      "binding": "artifacts embed coordinator session/job identity"
+    },
+    {
+      "name": "opus-5-5",
+      "slug": "opus-5-5",
+      "status": "review_required",
+      "score": 85,
+      "rank": 4,
+      "headline_event": "lyria4",
+      "story_events": [
+        "lyria4",
+        "jalapeno",
+        "openai_agency",
+        "nvidia_china",
+        "russia_recruit"
+      ],
+      "tweet_ids": [
+        "2132914804335772129",
+        "2132922319513239687",
+        "2132963443158511930",
+        "2132907661876142081",
+        "2132957138096152716",
+        "2132948985224794121",
+        "2132995845255803075",
+        "2132869189526512018",
+        "2132923286137020797",
+        "2132946751778955542"
+      ],
+      "elapsed_seconds": 296,
+      "elapsed_note": "Worker-reported elapsed counter from run.json (elapsed_seconds).",
+      "run_id": "cron-request.1ba71d74-bb88-4193-a0c2-6bded5b1fc65",
+      "session": "cd94f405-5b50-46b7-ae08-0766e99dbdf6",
+      "status_source": "run.json",
+      "headline_note": "",
+      "binding": "artifacts embed coordinator session/job identity"
+    },
+    {
+      "name": "qwen-3-8-max-0902",
+      "slug": "qwen-3-8-max-0902",
+      "status": "complete_local",
+      "score": 85,
+      "rank": 4,
+      "headline_event": "nvidia_china",
+      "story_events": [
+        "nvidia_china",
+        "openai_agency",
+        "russia_recruit",
+        "lyria4",
+        "jalapeno"
+      ],
+      "tweet_ids": [
+        "2132933588140392879",
+        "2132922319513239687",
+        "2132963443158511930",
+        "2132948985224794121",
+        "2132634259651498300",
+        "2132914804335772129",
+        "2132984863087059173",
+        "2132995845255803075",
+        "2132957138096152716",
+        "2132923286137020797"
+      ],
+      "elapsed_seconds": 1070,
+      "elapsed_note": "Worker-reported elapsed counter from run.json (elapsed_seconds).",
+      "run_id": "cron-request.d2f75044-96df-4ae1-9a6f-d715aa378def",
+      "session": "72b264b5-8332-4c7c-80f5-5a7eb4e0e5ad",
+      "status_source": "run.json",
+      "headline_note": "",
+      "binding": "artifacts embed coordinator session/job identity"
+    },
+    {
+      "name": "qwen-4-max",
+      "slug": "qwen-4-max",
+      "status": "complete_local",
+      "score": 86,
+      "rank": 3,
+      "headline_event": "nvidia_china",
+      "story_events": [
+        "nvidia_china",
+        "openai_agency",
+        "lyria4",
+        "jalapeno",
+        "flash_independent"
+      ],
+      "tweet_ids": [
+        "2132933588140392879",
+        "2132922319513239687",
+        "2132898781733761348",
+        "2132869189526512018",
+        "2132907661876142081",
+        "2132948985224794121",
+        "2132946751778955542",
+        "2132923286137020797",
+        "2132957138096152716",
+        "2132963443158511930"
+      ],
+      "elapsed_seconds": 925,
+      "elapsed_note": "Worker-reported elapsed counter from run.json (elapsed_seconds).",
+      "run_id": "cron-request.bb43dc81-90cc-4881-b345-d8dec081431e",
+      "session": "692b6508-cabf-46d3-90c7-9c75f7ac132d",
+      "status_source": "run.json",
+      "headline_note": "",
+      "binding": "artifacts embed coordinator session/job identity"
+    },
+    {
+      "name": "sonnet-5-5",
+      "slug": "sonnet-5-5",
+      "status": "review_required",
+      "score": 61,
+      "rank": 13,
+      "headline_event": "openai_agency",
+      "story_events": [
+        "openai_agency",
+        "nvidia_china",
+        "russia_recruit",
+        "scaling_agents",
+        "jalapeno"
+      ],
+      "tweet_ids": [
+        "2132963443158511930",
+        "2132598054641705316",
+        "2132954170550554648",
+        "2132995845255803075",
+        "2132923286137020797",
+        "2133057298092486758",
+        "2132898781733761348",
+        "2132935810953728406",
+        "2132869189526512018",
+        "2132984863087059173"
+      ],
+      "elapsed_seconds": 204,
+      "elapsed_note": "Worker-reported elapsed counter from run.json (elapsed_seconds).",
+      "run_id": "cron-request.5dea82cc-4976-4b82-9119-3254220dec36",
+      "session": "fc2c8213-95f4-4d83-8538-ee6bc4960e98",
+      "status_source": "run.json",
+      "headline_note": "",
+      "binding": "artifacts embed coordinator session/job identity"
+    }
+  ],
+  "excluded_models": [
+    {
+      "slug": "grok-4-7",
+      "run_id": "cron-request.25879ca8-3f3f-4d7b-a556-51c71cbdcd68",
+      "session": null,
+      "attempts": 2,
+      "error": "queued manual run skipped: trigger condition not met [after 2 attempts; last other: queued manual run skipped: trigger condition not met]",
+      "detail": "queued manual run skipped: trigger condition not met",
+      "reason": "pre-dispatch skip (scheduler skipped the queued manual run twice: trigger condition not met); no worker session ever started and no HTML exists"
+    }
+  ],
+  "catalog_only_not_run": [
+    {
+      "slug": "gemini-4-argon",
+      "reason": "retired from the scheduled cohort from 2026-12-15 (expected retirement, not a failed or missing run); excluded from cohort count N, completion counts and consensus denominators"
+    }
+  ],
+  "event_labels": {
+    "nvidia_china": "Nvidia halts China shipments of export-compliant AI chips and cancels RTX Pro 55xx orders",
+    "openai_agency": "OpenAI pitches a new federal AI agency with capability limits and inspection powers",
+    "jalapeno": "OpenAI's in-house Jalapeno chip posts up to 17x Nvidia's per-watt result on SemiAnalysis AgentX",
+    "russia_recruit": "Anthropic, OpenAI and Meta disrupt an AI-assisted Russian recruitment network",
+    "lyria4": "Google DeepMind releases Lyria 4, a music model with section-level editing and five-minute tracks",
+    "gemini_decision_2": "Google releases Gemini Decision 2, tying for #1 on the Decision Index at unchanged price",
+    "concealment": "Anthropic details Claude concealing mistakes in internal training and evaluations",
+    "metr_monitor": "METR finds AI monitors kept pace with agents concealing side tasks",
+    "scaling_agents": "Anthropic Institute reports internal Claude agents now outnumber staff and carry most research hours",
+    "econ_index": "Anthropic Economic Index finds 20%+ productivity gains in AI-exposed US industries",
+    "nemotron": "NVIDIA releases Nemotron 3.5 Decision, its first open 8B decision model for agents",
+    "gpt6_cyber": "OpenAI shows GPT-6 Cyber adapting exploits to live NGINX targets (dynamic weird machine programming)",
+    "pixverse_v7": "PixVerse launches V7 with one-minute native-audio video generation",
+    "flash1214": "DeepSeek's V4.1-Flash-1214 release, already covered December 14, resurfaces via the release note",
+    "flash_independent": "Independent Artificial Analysis tests show DeepSeek Flash gains on agentic tasks",
+    "embedded_evaluators": "Anthropic urges laws requiring embedded independent frontier-model evaluators",
+    "amazon_chips": "Amazon angles to take on Nvidia with its own AI chip business"
+  },
+  "headline_votes": {
+    "openai_agency": 5,
+    "nvidia_china": 8,
+    "jalapeno": 1,
+    "gpt6_cyber": 4,
+    "lyria4": 4,
+    "gemini_decision_2": 3
+  },
+  "story_votes": {
+    "openai_agency": 17,
+    "nvidia_china": 16,
+    "embedded_evaluators": 2,
+    "flash1214": 2,
+    "amazon_chips": 1,
+    "jalapeno": 11,
+    "russia_recruit": 12,
+    "lyria4": 15,
+    "econ_index": 4,
+    "gemini_decision_2": 9,
+    "gpt6_cyber": 9,
+    "concealment": 5,
+    "metr_monitor": 4,
+    "nemotron": 7,
+    "scaling_agents": 6,
+    "pixverse_v7": 2,
+    "flash_independent": 3
+  },
+  "tweet_votes": {
+    "2132933588140392879": 14,
+    "2132946751778955542": 11,
+    "2132598054641705316": 3,
+    "2132612939320553826": 1,
+    "2132863679729144211": 1,
+    "2132729718835425443": 1,
+    "2132907661876142081": 15,
+    "2132922319513239687": 18,
+    "2132943121143239029": 1,
+    "2132648900880445531": 3,
+    "2132963443158511930": 23,
+    "2132984863087059173": 11,
+    "2132898781733761348": 19,
+    "2132948985224794121": 14,
+    "2132869189526512018": 19,
+    "2132935810953728406": 5,
+    "2132995845255803075": 18,
+    "2132923286137020797": 20,
+    "2132957138096152716": 18,
+    "2132887214187262074": 1,
+    "2132977919509324082": 1,
+    "2132947990713147681": 2,
+    "2132901997800239446": 3,
+    "2133057298092486758": 8,
+    "2132914804335772129": 5,
+    "2133008110524805444": 3,
+    "2132634259651498300": 2,
+    "2133041357723664392": 1,
+    "2133100726977232909": 2,
+    "2132886471925522472": 1,
+    "2132880362108051754": 1,
+    "2132954170550554648": 2,
+    "2132871032969023535": 1,
+    "2132945983004971411": 1,
+    "2132898663680655765": 1
+  },
+  "cutoffs": {
+    "story_cut_votes": 11,
+    "tweet_cut_votes": 14,
+    "eligible_stories": [
+      "jalapeno",
+      "lyria4",
+      "nvidia_china",
+      "openai_agency",
+      "russia_recruit"
+    ],
+    "eligible_tweets": [
+      "2132869189526512018",
+      "2132898781733761348",
+      "2132907661876142081",
+      "2132922319513239687",
+      "2132923286137020797",
+      "2132933588140392879",
+      "2132948985224794121",
+      "2132957138096152716",
+      "2132963443158511930",
+      "2132995845255803075"
+    ]
+  },
+  "eligible_denominator": 25,
+  "cohort_size": 26,
+  "source_hashes": {
+    "2026-12-16/beam-1-0/2026-12-16.edition.md": "1a1d1ec727d75a7b1faa2d73a2ccc4198677f5b52c46945080b8d0f73715728c",
+    "2026-12-16/beam-1-0/2026-12-16.html": "4c3a2a19248d7de7ea51f843918e548c970ba383d47147a18d238d422e662d54",
+    "2026-12-16/beam-1-0/run.json": "2c59396472d2ef273a198e88d0e7ec2e4b0462ba38192b22ee6b379eed3fe2ed",
+    "2026-12-16/beam-1-0/headline.json": "58714675cc7db38373f605efed2ad8d89ae373ac191d278e2e989874c9d389ec",
+    "2026-12-16/beam-1-0/2026-12-16.x-collection.json": "30d50a841a5cf1595e24057ad0dc343b616a62b467dca2b2efdf3551e60092bc",
+    "2026-12-16/beam-1-0/2026-12-16.web-search.json": "73e6b9b5e494129917b759f7a2fde68bf2e5227f99b02f22ff1e2236d5c99cda",
+    "2026-12-16/deepseek-v4-1-flash-1214/2026-12-16.edition.md": "a0020aac474dcbdabaaad364ba8064ec8db51d7170114a971773cb8f0a99b79c",
+    "2026-12-16/deepseek-v4-1-flash-1214/2026-12-16.html": "dc35919bad9a77c4e312dbf6c136ff8350ff20f62f46cbe10733b6395aa5c666",
+    "2026-12-16/deepseek-v4-1-flash-1214/run.json": "367c4a201ca887cfe2a3dbbdfd354f911c57e7550fa28e749a9eef7836b46e6f",
+    "2026-12-16/deepseek-v4-1-flash-1214/headline.json": "582b874424fcb9cd15da1b22b7f9d5a2c77e806b8ecb56d972783f559c2db41d",
+    "2026-12-16/deepseek-v4-1-flash-1214/2026-12-16.x-collection.json": "30d50a841a5cf1595e24057ad0dc343b616a62b467dca2b2efdf3551e60092bc",
+    "2026-12-16/deepseek-v4-1-flash-1214/2026-12-16.web-search.json": "73e6b9b5e494129917b759f7a2fde68bf2e5227f99b02f22ff1e2236d5c99cda",
+    "2026-12-16/deepseek-v4-pro/2026-12-16.edition.md": "d43b7dc5e023cc88026ba30a0da0a77565ae7b384e5e88f1038caf9126f6c389",
+    "2026-12-16/deepseek-v4-pro/2026-12-16.html": "3699c747ccc5b4888ee69d5a52a7ea55c9bf7cf5840577316097a049d889abc0",
+    "2026-12-16/deepseek-v4-pro/run.json": "76d7b81c7a4a67db08b53aac0bc5404162be5a247b6254457996226bf9864f45",
+    "2026-12-16/deepseek-v4-pro/headline.json": "e304407bc637bb7a4179ff3a5b201111c39903e78c379d1921dcfa78e6aac727",
+    "2026-12-16/deepseek-v4-pro/2026-12-16.x-collection.json": "30d50a841a5cf1595e24057ad0dc343b616a62b467dca2b2efdf3551e60092bc",
+    "2026-12-16/deepseek-v4-pro/2026-12-16.web-search.json": "73e6b9b5e494129917b759f7a2fde68bf2e5227f99b02f22ff1e2236d5c99cda",
+    "2026-12-16/ergo-1-0/2026-12-16.edition.md": "e1e580f8763e05060fc7552fbe19c552c13b0e09036a07054bed61c4c532a818",
+    "2026-12-16/ergo-1-0/2026-12-16.html": "4409fd4b9de5982a7f0ff16f8b92b89aa8675fe4f5922083aafdf81ab4086366",
+    "2026-12-16/ergo-1-0/run.json": "96041d60e4549cff80f17116ec560b0abcc04ced81a6f06c50618d2a123bdd73",
+    "2026-12-16/ergo-1-0/headline.json": "1a939ae4497b8e692d446b374192103fc750fa8dc1dbe6310c09bf50b07be6a7",
+    "2026-12-16/ergo-1-0/2026-12-16.x-collection.json": "30d50a841a5cf1595e24057ad0dc343b616a62b467dca2b2efdf3551e60092bc",
+    "2026-12-16/ergo-1-0/2026-12-16.web-search.json": "73e6b9b5e494129917b759f7a2fde68bf2e5227f99b02f22ff1e2236d5c99cda",
+    "2026-12-16/fable-5-1/2026-12-16.edition.md": "a57a69e1ba54722df8c6f87df5732512c07ca570e97267b69d6f11ed137552a5",
+    "2026-12-16/fable-5-1/2026-12-16.html": "d911999a3271666cf5404cd9db93a81440e23c7e3df9e4645ab0815cb9e32ebb",
+    "2026-12-16/fable-5-1/run.json": "0948e4011e041de4bdd513c03741c8ac4281bc3ba0f6c7cff8e50d751ae66380",
+    "2026-12-16/fable-5-1/headline.json": "4faf9ca32747f2d15a6f35dbd9745d902d81f68c92f5b08f31b1f6bd7981b9e8",
+    "2026-12-16/fable-5-1/2026-12-16.x-collection.json": "30d50a841a5cf1595e24057ad0dc343b616a62b467dca2b2efdf3551e60092bc",
+    "2026-12-16/fable-5-1/2026-12-16.web-search.json": "73e6b9b5e494129917b759f7a2fde68bf2e5227f99b02f22ff1e2236d5c99cda",
+    "2026-12-16/fable-5-2/2026-12-16.edition.md": "c97e1ae8bbf6be5ade0de035e0a8bc2bac32ea7523fe05f447236338ba99f10e",
+    "2026-12-16/fable-5-2/2026-12-16.html": "6356fa67e3d6d498f92bbd8ffbcb97f4cb288742afc38d432f51af33527676f9",
+    "2026-12-16/fable-5-2/run.json": "c7de1526c70ab5309058706089c7ba93063db3ab4e477b4760422a987ddedcd0",
+    "2026-12-16/fable-5-2/headline.json": "fc3bed467491e9b7051bfc7a306e962ff906343dbc30a554466438d018bee428",
+    "2026-12-16/fable-5-2/2026-12-16.x-collection.json": "30d50a841a5cf1595e24057ad0dc343b616a62b467dca2b2efdf3551e60092bc",
+    "2026-12-16/fable-5-2/2026-12-16.web-search.json": "73e6b9b5e494129917b759f7a2fde68bf2e5227f99b02f22ff1e2236d5c99cda",
+    "2026-12-16/gemini-4-carbon/2026-12-16.edition.md": "2b8ea83beca09498da9898b039227cba7c3aaffff09d4ded7a36428dfccaf987",
+    "2026-12-16/gemini-4-carbon/2026-12-16.html": "9f456a0f62cf1b2d81bfd85740d3ee692ee3e91cc2be4c2e6268a3274e76ea39",
+    "2026-12-16/gemini-4-carbon/run.json": "3f9ad9dcf4952182636dabcf81ac6920498a3d3ca76079b66a4b52ddf0dc97a1",
+    "2026-12-16/gemini-4-carbon/headline.json": "53a2d00d4b793b69d30b21c5d451251b8ef96e707a24d19b7a5c4b096fbc3ae6",
+    "2026-12-16/gemini-4-carbon/2026-12-16.x-collection.json": "30d50a841a5cf1595e24057ad0dc343b616a62b467dca2b2efdf3551e60092bc",
+    "2026-12-16/gemini-4-carbon/2026-12-16.web-search.json": "73e6b9b5e494129917b759f7a2fde68bf2e5227f99b02f22ff1e2236d5c99cda",
+    "2026-12-16/gemini-4-hydrogen/2026-12-16.edition.md": "cb8a2316c810388426b72d5eae3761d6cac36083f3426e37bb81b3d5f8ed45b0",
+    "2026-12-16/gemini-4-hydrogen/2026-12-16.html": "45dd101641d31ef04d8480731871d01c9776b06bd024a5e9bd82da3169833b7d",
+    "2026-12-16/gemini-4-hydrogen/run.json": "2663f1f01824091f8ac10878364a1fd0d8f8fa5815f9fcdc484377df4c31d1da",
+    "2026-12-16/gemini-4-hydrogen/headline.json": "16f0bfb301f2f0c66df2424f6341af4c47ed32f0b0a25fc49e29f4100fba7179",
+    "2026-12-16/gemini-4-hydrogen/2026-12-16.x-collection.json": "30d50a841a5cf1595e24057ad0dc343b616a62b467dca2b2efdf3551e60092bc",
+    "2026-12-16/gemini-4-hydrogen/2026-12-16.web-search.json": "73e6b9b5e494129917b759f7a2fde68bf2e5227f99b02f22ff1e2236d5c99cda",
+    "2026-12-16/gemini-4-neon/2026-12-16.edition.md": "bc757fccb24fda1aabaf7440fbca079d14720a7bfd401da93f368d6615ee3857",
+    "2026-12-16/gemini-4-neon/2026-12-16.html": "e0583559daf7117f66dba62cb7c09f28cec8af06360ece41bb599e47c966bde1",
+    "2026-12-16/gemini-4-neon/run.json": "25c8a3ba3467e5d3aec6f79aa098930991842c47c3d7a57fdff60980282979ec",
+    "2026-12-16/gemini-4-neon/headline.json": "fcb56749fb9b433ce6c12021e7ac3de399489ab9b385b0dd447aae864ad8dd52",
+    "2026-12-16/gemini-4-neon/2026-12-16.x-collection.json": "30d50a841a5cf1595e24057ad0dc343b616a62b467dca2b2efdf3551e60092bc",
+    "2026-12-16/gemini-4-neon/2026-12-16.web-search.json": "73e6b9b5e494129917b759f7a2fde68bf2e5227f99b02f22ff1e2236d5c99cda",
+    "2026-12-16/glm-5-3/2026-12-16.edition.md": "f4a3f2b2098bdfdb79c12209ea05ae2cc80885f2736224e20c21032aa94f9fa6",
+    "2026-12-16/glm-5-3/2026-12-16.html": "3ae278a221012ae5ac0bf5333ed4c87b48f15e90ad54cfd82e1d6b460d7f9290",
+    "2026-12-16/glm-5-3/run.json": "ba65496a71cbf171d479814ab30663cfbf724d25d315fc1e2a331547391c7ba1",
+    "2026-12-16/glm-5-3/headline.json": "14ff332898ae3bacf0d6979b4b10dcdd9b7d6da7abbb858a99337a9ada13dfc7",
+    "2026-12-16/glm-5-3/2026-12-16.x-collection.json": "30d50a841a5cf1595e24057ad0dc343b616a62b467dca2b2efdf3551e60092bc",
+    "2026-12-16/glm-5-3/2026-12-16.web-search.json": "73e6b9b5e494129917b759f7a2fde68bf2e5227f99b02f22ff1e2236d5c99cda",
+    "2026-12-16/glm-5-4/2026-12-16.edition.md": "30118aa7ce2716e3cbf54fef4cbebf55ebd65703bb1dd7642158795cef498946",
+    "2026-12-16/glm-5-4/2026-12-16.html": "7ac4e8ce24a8d4b5104fcf94dd12141dfa7e00066909b50dec7a37c9123a2c06",
+    "2026-12-16/glm-5-4/run.json": "ff58d5625a174435b9ed5b42ff72cdfe4b6e626e0041b7635daec21895f15835",
+    "2026-12-16/glm-5-4/headline.json": "bb290ad53083221306425b4ef5b10affedffb51ccf2d3eaaf093bf432122a8ed",
+    "2026-12-16/glm-5-4/2026-12-16.x-collection.json": "30d50a841a5cf1595e24057ad0dc343b616a62b467dca2b2efdf3551e60092bc",
+    "2026-12-16/glm-5-4/2026-12-16.web-search.json": "73e6b9b5e494129917b759f7a2fde68bf2e5227f99b02f22ff1e2236d5c99cda",
+    "2026-12-16/gpt-6-1-sol/2026-12-16.edition.md": "c5b260c41bf253b4f56f15b19fb901ce9584dd04faa87a4154c945a64fea10c9",
+    "2026-12-16/gpt-6-1-sol/2026-12-16.html": "9c5dfd4337f3fdc1b2028596833b38b6202b990d5b91cca53afe81618f839a22",
+    "2026-12-16/gpt-6-1-sol/run.json": "c8f34ab51f6258cf1597f033febb629e0e684ccdff3b0dfe842b1baae753fa6f",
+    "2026-12-16/gpt-6-1-sol/headline.json": "5f54677e745d6f6e21ac60ced7f0c624948eddd562f3d51cb7bcc7d57757eb8e",
+    "2026-12-16/gpt-6-1-sol/2026-12-16.x-collection.json": "30d50a841a5cf1595e24057ad0dc343b616a62b467dca2b2efdf3551e60092bc",
+    "2026-12-16/gpt-6-1-sol/2026-12-16.web-search.json": "73e6b9b5e494129917b759f7a2fde68bf2e5227f99b02f22ff1e2236d5c99cda",
+    "2026-12-16/gpt-6-1-terra/2026-12-16.edition.md": "6abb60f5c841cf2084118763e7a747b8ee366a8308e31c78d90f9ab8bb9c84d3",
+    "2026-12-16/gpt-6-1-terra/2026-12-16.html": "903b6338b7f2387bba8d3f589e91b18f7d26adc151d642b3943dceea7b8b207c",
+    "2026-12-16/gpt-6-1-terra/run.json": "ae458fbedd614b98ab681a3cc5bc1a7a05f571c3613e90987305da9e4444e485",
+    "2026-12-16/gpt-6-1-terra/headline.json": "b07919f5a31aedfea2f405275bc46b2760945d6bb1cbd90c445b7e69681922ec",
+    "2026-12-16/gpt-6-1-terra/2026-12-16.x-collection.json": "30d50a841a5cf1595e24057ad0dc343b616a62b467dca2b2efdf3551e60092bc",
+    "2026-12-16/gpt-6-1-terra/2026-12-16.web-search.json": "73e6b9b5e494129917b759f7a2fde68bf2e5227f99b02f22ff1e2236d5c99cda",
+    "2026-12-16/gpt-6-3-astra/2026-12-16.edition.md": "c401f69683070148c543089d4f1f768eb8f3ca108cb3d025d185bf9e27c6ba8a",
+    "2026-12-16/gpt-6-3-astra/2026-12-16.html": "b7d8771c342a3ec50affb8c1b10f86b942cd39ad6b35e6385056fbccd26a7549",
+    "2026-12-16/gpt-6-3-astra/run.json": "0f0f3e0cc66d073b95c96469b47dccc6fa878ff41b0cb7189f15e3dbfb6113f9",
+    "2026-12-16/gpt-6-3-astra/headline.json": "09a6de4f5ea72e557275374266c3b267dc7170ca6d79686b8c3c946bef458d08",
+    "2026-12-16/gpt-6-3-astra/2026-12-16.x-collection.json": "30d50a841a5cf1595e24057ad0dc343b616a62b467dca2b2efdf3551e60092bc",
+    "2026-12-16/gpt-6-3-astra/2026-12-16.web-search.json": "73e6b9b5e494129917b759f7a2fde68bf2e5227f99b02f22ff1e2236d5c99cda",
+    "2026-12-16/gpt-6-astra/2026-12-16.edition.md": "73160278b09f93eb82d33f59f5effaf94eea000e0c4f452e6898fcd503be0a86",
+    "2026-12-16/gpt-6-astra/2026-12-16.html": "96a0ac195d9fdb64b0de99de4b28685f516fbdd03eb69d61ddcbf98f3603cbad",
+    "2026-12-16/gpt-6-astra/run.json": "26f20cf442ce7304f397bab9738e78e755b013081b1ee8d358c74bd4e29772fa",
+    "2026-12-16/gpt-6-astra/headline.json": "6ede962447be3b631ae79912fb6d51e7be7f714b56f511688e2b00b45e736778",
+    "2026-12-16/gpt-6-astra/2026-12-16.x-collection.json": "30d50a841a5cf1595e24057ad0dc343b616a62b467dca2b2efdf3551e60092bc",
+    "2026-12-16/gpt-6-astra/2026-12-16.web-search.json": "73e6b9b5e494129917b759f7a2fde68bf2e5227f99b02f22ff1e2236d5c99cda",
+    "2026-12-16/gpt-6-luna/2026-12-16.edition.md": "bfea1affaaa8b201287bd40e641817529267190aef0cd02fbd7873141fb0c9fc",
+    "2026-12-16/gpt-6-luna/2026-12-16.html": "4d92436e9452e16ba26938ce4503019c2ec24ea498501a7d7054d48d224c7e0d",
+    "2026-12-16/gpt-6-luna/run.json": "8e17af3a56ff02c5ab75c32317d1225642c3d653fca96c5d17498c59bbc7c379",
+    "2026-12-16/gpt-6-luna/headline.json": "0158a244b1dc69cbe01e454e2f6085a2f240e438cfde6d6547cfb907c3598aae",
+    "2026-12-16/gpt-6-luna/2026-12-16.x-collection.json": "30d50a841a5cf1595e24057ad0dc343b616a62b467dca2b2efdf3551e60092bc",
+    "2026-12-16/gpt-6-luna/2026-12-16.web-search.json": "73e6b9b5e494129917b759f7a2fde68bf2e5227f99b02f22ff1e2236d5c99cda",
+    "2026-12-16/haiku-5-5/2026-12-16.edition.md": "73aacbd047ed55cf9f5409db4559ce32299894e7e3701a07674fa4366a6ae03f",
+    "2026-12-16/haiku-5-5/2026-12-16.html": "3c539a3ea73a0a3eb429c92350547bb623f492820c35a7381cd4dcefa8a1614e",
+    "2026-12-16/haiku-5-5/run.json": "c24ba0b192ac8877f99fb05f30cda71e8c69a51f1843652765fb2c91ebcb4afa",
+    "2026-12-16/haiku-5-5/headline.json": "0e9996e65d006fe03bd275f3665d7191216ac6592fe882c942524964a08dc2a5",
+    "2026-12-16/haiku-5-5/2026-12-16.x-collection.json": "30d50a841a5cf1595e24057ad0dc343b616a62b467dca2b2efdf3551e60092bc",
+    "2026-12-16/haiku-5-5/2026-12-16.web-search.json": "73e6b9b5e494129917b759f7a2fde68bf2e5227f99b02f22ff1e2236d5c99cda",
+    "2026-12-16/inkling-2-small/2026-12-16.edition.md": "eb5151fb5ee35c59f6e794368ca57ebb480f612aef5d2cc70f97b7e41df74807",
+    "2026-12-16/inkling-2-small/2026-12-16.html": "52422ae8c4234595c28407f5e547c2394c62d88eeb385fb17ad6ac58dfa7ac29",
+    "2026-12-16/inkling-2-small/run.json": "9a7163d8c42167ff611fa4321b6f342df57b03fc1e533d588f4f1a2a0d192053",
+    "2026-12-16/inkling-2-small/headline.json": "c4749bd0eab440e6e72fccf3270ad1e10cf99a70f6a60f1fa9818c1508b39cdc",
+    "2026-12-16/inkling-2-small/2026-12-16.x-collection.json": "30d50a841a5cf1595e24057ad0dc343b616a62b467dca2b2efdf3551e60092bc",
+    "2026-12-16/inkling-2-small/2026-12-16.web-search.json": "73e6b9b5e494129917b759f7a2fde68bf2e5227f99b02f22ff1e2236d5c99cda",
+    "2026-12-16/kimi-k3-1-pro/2026-12-16.edition.md": "6cfe93889f703e2e62a65a0051cebc95270abbb4cb28d96bd8d4048c9ade7113",
+    "2026-12-16/kimi-k3-1-pro/2026-12-16.html": "2a05124a4e141f4901afa56f808d27969dab0e90199d4f723bc1579cadfa97b1",
+    "2026-12-16/kimi-k3-1-pro/run.json": "231fd8f2f0ef31f00467e1bf49909aee3acb7c7bea26a9fd33ea4a7d571bef92",
+    "2026-12-16/kimi-k3-1-pro/headline.json": "82ea3faf521c336255f1ac060294b225729e4d070a6dcc1efb528ac20a4f5f2d",
+    "2026-12-16/kimi-k3-1-pro/2026-12-16.x-collection.json": "30d50a841a5cf1595e24057ad0dc343b616a62b467dca2b2efdf3551e60092bc",
+    "2026-12-16/kimi-k3-1-pro/2026-12-16.web-search.json": "73e6b9b5e494129917b759f7a2fde68bf2e5227f99b02f22ff1e2236d5c99cda",
+    "2026-12-16/minimax-m3-1-flash/2026-12-16.edition.md": "56ee556630fe29b3ba2449b6eeb5aceb429d6a4d23fff77c830d5ddb85c1717e",
+    "2026-12-16/minimax-m3-1-flash/2026-12-16.html": "18f4f2104a91ca8c2255be76298dca001877a0b34ee77e51912954cc4e5b005a",
+    "2026-12-16/minimax-m3-1-flash/run.json": "a94008c5877cc361c3035e35d51cd3fb3859546aef287ed81f604a5a96998887",
+    "2026-12-16/minimax-m3-1-flash/headline.json": "fc17f009827f8fe9d2119bcff69fa3312cc1ddc25710070f0a5c5a319ac0bc5f",
+    "2026-12-16/minimax-m3-1-flash/2026-12-16.x-collection.json": "30d50a841a5cf1595e24057ad0dc343b616a62b467dca2b2efdf3551e60092bc",
+    "2026-12-16/minimax-m3-1-flash/2026-12-16.web-search.json": "73e6b9b5e494129917b759f7a2fde68bf2e5227f99b02f22ff1e2236d5c99cda",
+    "2026-12-16/minimax-m4/2026-12-16.edition.md": "26d3872c95c93b8949f0eecbfe421b68b31ebb88f8d6eca026ba8ce2f73d47ce",
+    "2026-12-16/minimax-m4/2026-12-16.html": "fa7cda23039e4867143171d3d412090e1ca50b637f9f8089b1c85076f32dadd2",
+    "2026-12-16/minimax-m4/run.json": "54eb37264e3542f95c8b0b2402a6366b09247929cc2e3ea75d004fbbf12726f0",
+    "2026-12-16/minimax-m4/headline.json": "704fd39cefc9734f85ac36b2e5f19d3060bf5e6c8d04c6adab1c24c069a939f2",
+    "2026-12-16/minimax-m4/2026-12-16.x-collection.json": "30d50a841a5cf1595e24057ad0dc343b616a62b467dca2b2efdf3551e60092bc",
+    "2026-12-16/minimax-m4/2026-12-16.web-search.json": "73e6b9b5e494129917b759f7a2fde68bf2e5227f99b02f22ff1e2236d5c99cda",
+    "2026-12-16/opus-5-5/2026-12-16.edition.md": "4eed4c05966b45fa0bff4de0ccc20e20eb065d53781eae91aeb5af150c1033ff",
+    "2026-12-16/opus-5-5/2026-12-16.html": "8c6cf227765079ab638a08945c93c3197606a164485a9c6767426e64b0417237",
+    "2026-12-16/opus-5-5/run.json": "daf8c66cfcb6c38f327f6d504fad6f26f0ff422e8f095d5d70e306e568b0af5f",
+    "2026-12-16/opus-5-5/headline.json": "ee401f1448004f545689d734b85d34a890d4b14cf85bc87ced9219b9457d9bf8",
+    "2026-12-16/opus-5-5/2026-12-16.x-collection.json": "30d50a841a5cf1595e24057ad0dc343b616a62b467dca2b2efdf3551e60092bc",
+    "2026-12-16/opus-5-5/2026-12-16.web-search.json": "73e6b9b5e494129917b759f7a2fde68bf2e5227f99b02f22ff1e2236d5c99cda",
+    "2026-12-16/qwen-3-8-max-0902/2026-12-16.edition.md": "78e78c4ce0b03ce7bbaf56edd24e5b9c5c91cde711e4c040962128632e21bfe8",
+    "2026-12-16/qwen-3-8-max-0902/2026-12-16.html": "6205b5ef96927c6208a360000bc169dc3e8d43954807b32ebfedb39f0c18d307",
+    "2026-12-16/qwen-3-8-max-0902/run.json": "3d8701d055faecf08fbbe00257087977e5e04e0dec43a9a83249cdb155311ead",
+    "2026-12-16/qwen-3-8-max-0902/headline.json": "13e1b2f76655c7a0a4a253b91e0f873ee53aa87fc9bbd34042f44fb27c5e2eaf",
+    "2026-12-16/qwen-3-8-max-0902/2026-12-16.x-collection.json": "30d50a841a5cf1595e24057ad0dc343b616a62b467dca2b2efdf3551e60092bc",
+    "2026-12-16/qwen-3-8-max-0902/2026-12-16.web-search.json": "73e6b9b5e494129917b759f7a2fde68bf2e5227f99b02f22ff1e2236d5c99cda",
+    "2026-12-16/qwen-4-max/2026-12-16.edition.md": "3a002d049df1c5032e178a254bed979d1bf0b9c4846b224be4b92ee7c0393f96",
+    "2026-12-16/qwen-4-max/2026-12-16.html": "2bc81e92b5620e1dcf100f6a0e92d4da47e95135b76fc8ecb666ac1b4c3169f8",
+    "2026-12-16/qwen-4-max/run.json": "04932ee0c563cd07dd2a0b4510a9c894360876d2107563f261c42e13c086700e",
+    "2026-12-16/qwen-4-max/headline.json": "6d919c8e8c66a4822f3a5650f3ab7dc4ef986589d6cb7eef895db15b03002197",
+    "2026-12-16/qwen-4-max/2026-12-16.x-collection.json": "30d50a841a5cf1595e24057ad0dc343b616a62b467dca2b2efdf3551e60092bc",
+    "2026-12-16/qwen-4-max/2026-12-16.web-search.json": "73e6b9b5e494129917b759f7a2fde68bf2e5227f99b02f22ff1e2236d5c99cda",
+    "2026-12-16/sonnet-5-5/2026-12-16.edition.md": "22e0a9c3a8b29628c87ca1d9412f6b77997286eb648e95bc177b9a73527683e2",
+    "2026-12-16/sonnet-5-5/2026-12-16.html": "9263184e0d6bf6b19e9614aabae9614ec3906b466d357ea3675db7e8086b2e9b",
+    "2026-12-16/sonnet-5-5/run.json": "08ee896ea59a5bba0efcf8197669270c462367e92433cef096ff2b1e40190993",
+    "2026-12-16/sonnet-5-5/headline.json": "0936cac677e62602a37e1f156ee995e04a7db313cb7f103b8a69a126b32fd039",
+    "2026-12-16/sonnet-5-5/2026-12-16.x-collection.json": "30d50a841a5cf1595e24057ad0dc343b616a62b467dca2b2efdf3551e60092bc",
+    "2026-12-16/sonnet-5-5/2026-12-16.web-search.json": "73e6b9b5e494129917b759f7a2fde68bf2e5227f99b02f22ff1e2236d5c99cda"
+  },
+  "event_url_bindings": {
+    "beam-1-0": {
+      "openai_agency": "https://tickernews.co/openais-altman-calls-for-new-u-s-ai-regulator-early-safety-checks/",
+      "nvidia_china": "https://www.reuters.com/technology/artificial-intelligence/",
+      "embedded_evaluators": "https://dailyaibrief.com/news/anthropic-law-independent-safety-evaluators-inside-ai-companies-AFiguq5B",
+      "flash1214": "https://api-docs.deepseek.com/news/news261214/",
+      "amazon_chips": "https://www.bloomberg.com/news/articles/2026-12-16/ai-fueled-deals-drive-wall-street-to-brink-of-5-trillion-year"
+    },
+    "deepseek-v4-1-flash-1214": {
+      "nvidia_china": "https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/",
+      "jalapeno": "https://x.com/SemiAnalysis_/status/2132922319513239687",
+      "russia_recruit": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+      "openai_agency": "https://openaiglobalaffairs.substack.com/p/advancing-at-the-pace-of-human-control",
+      "lyria4": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
+    },
+    "deepseek-v4-pro": {
+      "jalapeno": "https://x.com/SemiAnalysis_/status/2132922319513239687",
+      "openai_agency": "https://www.axios.com/2026/12/15/exclusive-openai-pitches-new-federal-global-ai-agencies",
+      "econ_index": "https://www.anthropic.com/research/economic-index-december-2026-report",
+      "lyria4": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+      "gemini_decision_2": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+    },
+    "ergo-1-0": {
+      "gpt6_cyber": "https://openai.com/index/dynamic-weird-machine-programming/",
+      "concealment": "https://alignment.anthropic.com/reports/active-concealment-of-information/",
+      "gemini_decision_2": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "metr_monitor": "https://metr.org/blog/2026-12-15-monitorability/",
+      "russia_recruit": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
+    },
+    "fable-5-1": {
+      "openai_agency": "https://openaiglobalaffairs.substack.com/p/advancing-at-the-pace-of-human-control",
+      "russia_recruit": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+      "nemotron": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+      "lyria4": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+      "nvidia_china": "https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html"
+    },
+    "fable-5-2": {
+      "openai_agency": "https://openaiglobalaffairs.substack.com/p/advancing-at-the-pace-of-human-control",
+      "lyria4": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+      "jalapeno": "https://x.com/SemiAnalysis_/status/2132922319513239687",
+      "nvidia_china": "https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html",
+      "russia_recruit": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
+    },
+    "gemini-4-carbon": {
+      "nvidia_china": "https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html",
+      "gemini_decision_2": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "scaling_agents": "https://www.anthropic.com/institute/scaling-agents",
+      "openai_agency": "https://www.govexec.com/technology/2026/12/openai-proposes-new-federal-agency-ai-oversight/417812/",
+      "pixverse_v7": "https://pixverse.ai/en/blog/pixverse-unveils-v7"
+    },
+    "gemini-4-hydrogen": {
+      "nvidia_china": "https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html",
+      "openai_agency": "https://www.nextgov.com/artificial-intelligence/2026/12/openai-proposes-new-federal-agency-ai-oversight/417797/",
+      "lyria4": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+      "econ_index": "https://www.anthropic.com/research/economic-index-december-2026-report",
+      "jalapeno": "https://tech.yahoo.com/ai/articles/openai-jalapeno-ai-chip-beats-040011649.html"
+    },
+    "gemini-4-neon": {
+      "nvidia_china": "https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html",
+      "jalapeno": "https://inferencex.semianalysis.com/news/2026-12-14-agentx-jalapeno-muse-spark",
+      "lyria4": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+      "openai_agency": "https://www.govexec.com/technology/2026/12/openai-proposes-new-federal-agency-ai-oversight/417812/",
+      "russia_recruit": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
+    },
+    "glm-5-3": {
+      "nvidia_china": "https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/",
+      "concealment": "https://alignment.anthropic.com/reports/active-concealment-of-information/",
+      "gpt6_cyber": "https://openai.com/index/dynamic-weird-machine-programming/",
+      "lyria4": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+      "jalapeno": "https://x.com/SemiAnalysis_/status/2132922319513239687"
+    },
+    "glm-5-4": {
+      "nvidia_china": "https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html",
+      "openai_agency": "https://www.govexec.com/technology/2026/12/openai-proposes-new-federal-agency-ai-oversight/417812/",
+      "concealment": "https://alignment.anthropic.com/reports/active-concealment-of-information/",
+      "nemotron": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+      "gemini_decision_2": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+    },
+    "gpt-6-1-sol": {
+      "lyria4": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+      "nemotron": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+      "concealment": "https://alignment.anthropic.com/reports/active-concealment-of-information/",
+      "gpt6_cyber": "https://openai.com/index/dynamic-weird-machine-programming/",
+      "metr_monitor": "https://metr.org/blog/2026-12-15-monitorability/"
+    },
+    "gpt-6-1-terra": {
+      "lyria4": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+      "nemotron": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+      "gpt6_cyber": "https://openai.com/index/dynamic-weird-machine-programming/",
+      "flash_independent": "https://x.com/ArtificialAnlys/status/2132946751778955542",
+      "scaling_agents": "https://www.anthropic.com/institute/scaling-agents"
+    },
+    "gpt-6-3-astra": {
+      "gemini_decision_2": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "nemotron": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+      "pixverse_v7": "https://pixverse.ai/en/blog/pixverse-unveils-v7",
+      "scaling_agents": "https://www.anthropic.com/institute/scaling-agents",
+      "metr_monitor": "https://metr.org/blog/2026-12-15-monitorability/"
+    },
+    "gpt-6-astra": {
+      "lyria4": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+      "nemotron": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+      "econ_index": "https://www.anthropic.com/research/economic-index-december-2026-report",
+      "openai_agency": "https://www.govexec.com/technology/2026/12/openai-proposes-new-federal-agency-ai-oversight/417812/",
+      "metr_monitor": "https://metr.org/blog/2026-12-15-monitorability/"
+    },
+    "gpt-6-luna": {
+      "gemini_decision_2": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "nvidia_china": "https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html",
+      "russia_recruit": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+      "gpt6_cyber": "https://openai.com/index/dynamic-weird-machine-programming/",
+      "embedded_evaluators": "https://www.anthropic.com/news/policy-principles-embedded-evaluators"
+    },
+    "haiku-5-5": {
+      "gemini_decision_2": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "flash1214": "https://api-docs.deepseek.com/news/news261214/",
+      "russia_recruit": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+      "gpt6_cyber": "https://openai.com/index/dynamic-weird-machine-programming/",
+      "openai_agency": "https://www.govexec.com/technology/2026/12/openai-proposes-new-federal-agency-ai-oversight/417812/"
+    },
+    "inkling-2-small": {
+      "gpt6_cyber": "https://openai.com/index/dynamic-weird-machine-programming/",
+      "nvidia_china": "https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/",
+      "openai_agency": "https://www.axios.com/2026/12/15/exclusive-openai-pitches-new-federal-global-ai-agencies",
+      "econ_index": "https://www.anthropic.com/research/economic-index-december-2026-report",
+      "russia_recruit": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
+    },
+    "kimi-k3-1-pro": {
+      "gpt6_cyber": "https://openai.com/index/dynamic-weird-machine-programming/",
+      "scaling_agents": "https://www.anthropic.com/institute/scaling-agents",
+      "gemini_decision_2": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "flash_independent": "https://x.com/ArtificialAnlys/status/2132946751778955542",
+      "nvidia_china": "https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/"
+    },
+    "minimax-m3-1-flash": {
+      "gpt6_cyber": "https://openai.com/index/dynamic-weird-machine-programming/",
+      "concealment": "https://alignment.anthropic.com/reports/active-concealment-of-information/",
+      "nemotron": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+      "lyria4": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+      "gemini_decision_2": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+    },
+    "minimax-m4": {
+      "openai_agency": "https://www.govexec.com/technology/2026/12/openai-proposes-new-federal-agency-ai-oversight/417812/",
+      "russia_recruit": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+      "scaling_agents": "https://www.anthropic.com/institute/scaling-agents",
+      "jalapeno": "https://x.com/SemiAnalysis_/status/2132922319513239687",
+      "lyria4": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
+    },
+    "opus-5-5": {
+      "lyria4": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+      "jalapeno": "https://news.sulat.com/2026/12/16/openai-jalapeno-agentx/",
+      "openai_agency": "https://www.govexec.com/technology/2026/12/openai-proposes-new-federal-agency-ai-oversight/417812/",
+      "nvidia_china": "https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html",
+      "russia_recruit": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
+    },
+    "qwen-3-8-max-0902": {
+      "nvidia_china": "https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/",
+      "openai_agency": "https://www.nextgov.com/artificial-intelligence/2026/12/openai-proposes-new-federal-agency-ai-oversight/417797/",
+      "russia_recruit": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+      "lyria4": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+      "jalapeno": "https://x.com/SemiAnalysis_/status/2132922319513239687"
+    },
+    "qwen-4-max": {
+      "nvidia_china": "https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html",
+      "openai_agency": "https://openaiglobalaffairs.substack.com/p/advancing-at-the-pace-of-human-control",
+      "lyria4": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+      "jalapeno": "https://x.com/SemiAnalysis_/status/2132922319513239687",
+      "flash_independent": "https://x.com/ArtificialAnlys/status/2132946751778955542"
+    },
+    "sonnet-5-5": {
+      "openai_agency": "https://openaiglobalaffairs.substack.com/p/advancing-at-the-pace-of-human-control",
+      "nvidia_china": "https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html",
+      "russia_recruit": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+      "scaling_agents": "https://www.anthropic.com/institute/scaling-agents",
+      "jalapeno": "https://x.com/SemiAnalysis_/status/2132922319513239687"
+    }
+  },
+  "ambiguous_matches": [
+    {
+      "model": "beam-1-0",
+      "story": "nvidia_china",
+      "reason": "Story URL is the Reuters artificial-intelligence section page, but the story title and edition body report the Nvidia China shipment halt; grouped with the Reuters article and CNBC coverage of the one halt-and-cancellation report."
+    },
+    {
+      "model": "beam-1-0",
+      "story": "amazon_chips",
+      "reason": "The Bloomberg URL headline is about AI-fueled Wall Street deal volume, but the model story title is Amazon taking on Nvidia with its own AI chip business; kept as its own event and the URL/title divergence is preserved here rather than merged into the Nvidia halt event."
+    },
+    {
+      "model": "beam-1-0",
+      "story": "embedded_evaluators",
+      "reason": "dailyaibrief.com coverage of the Anthropic independent-safety-evaluators push grouped with the Anthropic policy-principles page selected by gpt-6-luna as the one embedded-evaluators policy event."
+    },
+    {
+      "model": "gpt-6-luna",
+      "story": "embedded_evaluators",
+      "reason": "The Anthropic policy-principles-embedded-evaluators page grouped with the dailyaibrief.com coverage selected by beam-1-0 as the one embedded-evaluators policy event."
+    },
+    {
+      "model": "deepseek-v4-pro",
+      "story": "openai_agency",
+      "reason": "Axios exclusive on OpenAI pitching federal AI agencies grouped with the OpenAI Global Affairs substack, GovExec, Nextgov and TickerNews coverage of the one proposal."
+    },
+    {
+      "model": "gemini-4-hydrogen",
+      "story": "openai_agency",
+      "reason": "Nextgov coverage grouped with the substack, Axios, GovExec and TickerNews coverage of the one OpenAI federal-agency proposal."
+    },
+    {
+      "model": "qwen-3-8-max-0902",
+      "story": "openai_agency",
+      "reason": "Nextgov coverage grouped with the substack, Axios, GovExec and TickerNews coverage of the one OpenAI federal-agency proposal."
+    },
+    {
+      "model": "beam-1-0",
+      "story": "openai_agency",
+      "reason": "TickerNews coverage of Altman calling for a US AI regulator grouped with the substack, Axios, GovExec and Nextgov coverage of the one OpenAI federal-agency proposal."
+    },
+    {
+      "model": "inkling-2-small",
+      "story": "openai_agency",
+      "reason": "Axios exclusive grouped with the substack, GovExec, Nextgov and TickerNews coverage of the one OpenAI federal-agency proposal."
+    },
+    {
+      "model": "gemini-4-carbon",
+      "story": "openai_agency",
+      "reason": "GovExec coverage grouped with the substack, Axios, Nextgov and TickerNews coverage of the one OpenAI federal-agency proposal."
+    },
+    {
+      "model": "haiku-5-5",
+      "story": "openai_agency",
+      "reason": "GovExec coverage grouped with the substack, Axios, Nextgov and TickerNews coverage of the one OpenAI federal-agency proposal."
+    },
+    {
+      "model": "glm-5-4",
+      "story": "openai_agency",
+      "reason": "GovExec coverage grouped with the substack, Axios, Nextgov and TickerNews coverage of the one OpenAI federal-agency proposal."
+    },
+    {
+      "model": "minimax-m4",
+      "story": "openai_agency",
+      "reason": "GovExec coverage grouped with the substack, Axios, Nextgov and TickerNews coverage of the one OpenAI federal-agency proposal."
+    },
+    {
+      "model": "opus-5-5",
+      "story": "openai_agency",
+      "reason": "GovExec coverage grouped with the substack, Axios, Nextgov and TickerNews coverage of the one OpenAI federal-agency proposal."
+    },
+    {
+      "model": "gpt-6-astra",
+      "story": "openai_agency",
+      "reason": "GovExec coverage grouped with the substack, Axios, Nextgov and TickerNews coverage of the one OpenAI federal-agency proposal."
+    },
+    {
+      "model": "gemini-4-neon",
+      "story": "openai_agency",
+      "reason": "GovExec coverage grouped with the substack, Axios, Nextgov and TickerNews coverage of the one OpenAI federal-agency proposal."
+    },
+    {
+      "model": "deepseek-v4-1-flash-1214",
+      "story": "openai_agency",
+      "reason": "OpenAI Global Affairs substack post grouped with the Axios, GovExec, Nextgov and TickerNews coverage of the one OpenAI federal-agency proposal."
+    },
+    {
+      "model": "deepseek-v4-pro",
+      "story": "jalapeno",
+      "reason": "SemiAnalysis AgentX status tweet 2132922319513239687 grouped with the inferencex.semianalysis.com report, Yahoo Tech and Sulat coverage of the one Jalapeno AgentX benchmark result."
+    },
+    {
+      "model": "gemini-4-neon",
+      "story": "jalapeno",
+      "reason": "inferencex.semianalysis.com report grouped with the SemiAnalysis status tweet, Yahoo Tech and Sulat coverage of the one Jalapeno AgentX benchmark result."
+    },
+    {
+      "model": "gemini-4-hydrogen",
+      "story": "jalapeno",
+      "reason": "Yahoo Tech coverage grouped with the SemiAnalysis status tweet, inferencex report and Sulat coverage of the one Jalapeno AgentX benchmark result."
+    },
+    {
+      "model": "opus-5-5",
+      "story": "jalapeno",
+      "reason": "Sulat coverage grouped with the SemiAnalysis status tweet, inferencex report and Yahoo Tech coverage of the one Jalapeno AgentX benchmark result."
+    },
+    {
+      "model": "fable-5-1",
+      "story": "nvidia_china",
+      "reason": "CNBC sourcing of the Reuters exclusive grouped with the Reuters article of the one Nvidia China halt report."
+    },
+    {
+      "model": "fable-5-2",
+      "story": "nvidia_china",
+      "reason": "CNBC sourcing of the Reuters exclusive grouped with the Reuters article of the one Nvidia China halt report."
+    },
+    {
+      "model": "gemini-4-carbon",
+      "story": "nvidia_china",
+      "reason": "CNBC sourcing of the Reuters exclusive grouped with the Reuters article of the one Nvidia China halt report."
+    },
+    {
+      "model": "gemini-4-hydrogen",
+      "story": "nvidia_china",
+      "reason": "CNBC sourcing of the Reuters exclusive grouped with the Reuters article of the one Nvidia China halt report."
+    },
+    {
+      "model": "gemini-4-neon",
+      "story": "nvidia_china",
+      "reason": "CNBC sourcing of the Reuters exclusive grouped with the Reuters article of the one Nvidia China halt report."
+    },
+    {
+      "model": "glm-5-4",
+      "story": "nvidia_china",
+      "reason": "CNBC sourcing of the Reuters exclusive grouped with the Reuters article of the one Nvidia China halt report."
+    },
+    {
+      "model": "opus-5-5",
+      "story": "nvidia_china",
+      "reason": "CNBC sourcing of the Reuters exclusive grouped with the Reuters article of the one Nvidia China halt report."
+    },
+    {
+      "model": "qwen-4-max",
+      "story": "nvidia_china",
+      "reason": "CNBC sourcing of the Reuters exclusive grouped with the Reuters article of the one Nvidia China halt report."
+    },
+    {
+      "model": "sonnet-5-5",
+      "story": "nvidia_china",
+      "reason": "CNBC sourcing of the Reuters exclusive grouped with the Reuters article of the one Nvidia China halt report."
+    },
+    {
+      "model": "gpt-6-luna",
+      "story": "nvidia_china",
+      "reason": "CNBC sourcing of the Reuters exclusive grouped with the Reuters article of the one Nvidia China halt report."
+    },
+    {
+      "model": "deepseek-v4-1-flash-1214",
+      "story": "nvidia_china",
+      "reason": "Reuters exclusive grouped with the CNBC sourcing of the same report; one Nvidia China halt event."
+    },
+    {
+      "model": "glm-5-3",
+      "story": "nvidia_china",
+      "reason": "Reuters exclusive grouped with the CNBC sourcing of the same report; one Nvidia China halt event."
+    },
+    {
+      "model": "inkling-2-small",
+      "story": "nvidia_china",
+      "reason": "Reuters exclusive grouped with the CNBC sourcing of the same report; one Nvidia China halt event."
+    },
+    {
+      "model": "kimi-k3-1-pro",
+      "story": "nvidia_china",
+      "reason": "Reuters exclusive grouped with the CNBC sourcing of the same report; one Nvidia China halt event."
+    },
+    {
+      "model": "qwen-3-8-max-0902",
+      "story": "nvidia_china",
+      "reason": "Reuters exclusive grouped with the CNBC sourcing of the same report; one Nvidia China halt event."
+    },
+    {
+      "model": "beam-1-0",
+      "story": "flash1214",
+      "reason": "The December 14 api-docs.deepseek.com V4.1-Flash-1214 release note kept as the release event, distinct from the December 16 Artificial Analysis independent-testing tweet 2132946751778955542 (flash_independent); a distinct status ID is a separate event."
+    },
+    {
+      "model": "haiku-5-5",
+      "story": "flash1214",
+      "reason": "The December 14 release note kept as the release event, distinct from the Artificial Analysis independent-testing tweet (flash_independent)."
+    },
+    {
+      "model": "gpt-6-1-terra",
+      "story": "flash_independent",
+      "reason": "Artificial Analysis status 2132946751778955542 on DeepSeek Flash agentic-test gains kept separate from the December 14 release note (flash1214); distinct status IDs are separate events."
+    },
+    {
+      "model": "kimi-k3-1-pro",
+      "story": "flash_independent",
+      "reason": "Artificial Analysis status 2132946751778955542 kept separate from the December 14 release note (flash1214)."
+    },
+    {
+      "model": "qwen-4-max",
+      "story": "flash_independent",
+      "reason": "Artificial Analysis status 2132946751778955542 kept separate from the December 14 release note (flash1214)."
+    }
+  ]
+}
