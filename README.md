@@ -9,41 +9,41 @@ The aim is to demonstrate the trade-offs of each of the non-deterministic steps 
 <!-- MODEL-LEADERBOARD:START -->
 ## Model Performance Leaders
 
-**Seven-calendar-day statistics | 2026-12-11 through 2026-12-17 | Minimum 4 observed days per metric**
+**Seven-calendar-day statistics | 2026-12-12 through 2026-12-18 | Minimum 4 observed days per metric**
 
-Judging as of 2026-12-17; status: complete.
+Judging update pending. Judging rows retain 2026-12-17. Other rows are current.
 
 ### 🏆 Leaders
 
 | Category | Model | Mv Avg | All Avg | All Low | All High | Runs |
 |---|---|---:|---:|---:|---:|---:|
-| Ed Selection | Qwen4 Max | **78.9/100** | 65.2/100 | 41.4/100 | 78.9/100 | 7 |
-| Selection SD | minimax-m4 | **6.0** | 14.9 | 6.0 | 23.3 | 7 |
+| Ed Selection | deepseek-v4-1-flash-1214 | **82.2/100** | 64.7/100 | 41.0/100 | 82.2/100 | 4 |
+| Selection SD | minimax-m4 | **6.1** | 14.2 | 6.1 | 25.5 | 7 |
 | Editorial Score | Qwen 3.8 Max 0902 | **3.40/5** | 3.00/5 | 2.37/5 | 3.40/5 | 7 |
 | Ed Score SD | Gemini 4 Argon | **0.1** | 0.4 | 0.1 | 0.8 | 4 |
-| Lowest Cost | DeepSeek V4.1 Flash | **$0.06** | $1.98 | $0.06 | $9.26 | 4 |
-| Run Time | GPT-6.1 Terra | **3m 54s** | 8m 22s | 3m 54s | 16m 55s | 7 |
-| Token Usage | GPT-6.1 Terra | **2,140,507** | 5,463,050 | 2,140,507 | 10,917,516 | 7 |
-| Pulse Words | DeepSeek V4 Pro | **187** | 121 | 68 | 187 | 6 |
-| Pulse SD | GPT-6.1 Terra | **4.9** | 20.8 | 4.9 | 60.7 | 7 |
-| Story Words | DeepSeek V4.1 Flash | **364** | 321 | 241 | 364 | 4 |
-| Story SD | Opus 5.5 | **5.7** | 27.8 | 5.7 | 68.1 | 7 |
+| Lowest Cost | GPT-6 Luna | **$0.09** | $1.97 | $0.09 | $9.28 | 7 |
+| Run Time | GPT-6.1 Terra | **3m 59s** | 8m 05s | 3m 59s | 16m 55s | 7 |
+| Token Usage | gpt-6-3-astra | **1,168,427** | 5,339,452 | 1,168,427 | 10,024,059 | 4 |
+| Pulse Words | DeepSeek V4 Pro | **180** | 117 | 67 | 180 | 7 |
+| Pulse SD | GPT-6.1 Terra | **5.0** | 19.8 | 5.0 | 57.9 | 7 |
+| Story Words | GLM-5.3 | **360** | 317 | 247 | 360 | 7 |
+| Story SD | gpt-6-3-astra | **2.6** | 24.5 | 2.6 | 63.1 | 4 |
 
 ### ⚠️ Laggards
 
 | Category | Model | Mv Avg | All Avg | All Low | All High | Runs |
 |---|---|---:|---:|---:|---:|---:|
-| Ed Selection | beam-1-0 | **41.4/100** | 65.2/100 | 41.4/100 | 78.9/100 | 7 |
-| Selection SD | Gemini 4 Argon | **23.3** | 14.9 | 6.0 | 23.3 | 4 |
+| Ed Selection | gpt-6-3-astra | **41.0/100** | 64.7/100 | 41.0/100 | 82.2/100 | 4 |
+| Selection SD | MiniMax M3.1 Flash | **25.5** | 14.2 | 6.1 | 25.5 | 7 |
 | Editorial Score | GPT-6.1 Terra | **2.37/5** | 3.00/5 | 2.37/5 | 3.40/5 | 7 |
 | Ed Score SD | beam-1-0 | **0.8** | 0.4 | 0.1 | 0.8 | 7 |
-| Highest Cost | Fable 5.1 | **$9.26** | $1.98 | $0.06 | $9.26 | 7 |
-| Run Time | Qwen4 Max | **16m 55s** | 8m 22s | 3m 54s | 16m 55s | 7 |
-| Token Usage | ergo-1-0 | **10,917,516** | 5,463,050 | 2,140,507 | 10,917,516 | 7 |
-| Pulse Words | GPT-6.1 Terra | **68** | 121 | 68 | 187 | 7 |
-| Pulse SD | DeepSeek V4 Pro | **60.7** | 20.8 | 4.9 | 60.7 | 6 |
-| Story Words | beam-1-0 | **241** | 321 | 241 | 364 | 7 |
-| Story SD | DeepSeek V4 Pro | **68.1** | 27.8 | 5.7 | 68.1 | 6 |
+| Highest Cost | Fable 5.1 | **$9.28** | $1.97 | $0.09 | $9.28 | 7 |
+| Run Time | Qwen4 Max | **16m 55s** | 8m 05s | 3m 59s | 16m 55s | 7 |
+| Token Usage | Qwen4 Max | **10,024,059** | 5,339,452 | 1,168,427 | 10,024,059 | 7 |
+| Pulse Words | GPT-6.1 Terra | **67** | 117 | 67 | 180 | 7 |
+| Pulse SD | DeepSeek V4 Pro | **57.9** | 19.8 | 5.0 | 57.9 | 7 |
+| Story Words | beam-1-0 | **247** | 317 | 247 | 360 | 7 |
+| Story SD | DeepSeek V4 Pro | **63.1** | 24.5 | 2.6 | 63.1 | 7 |
 
 Mv Avg is the window mean for ordinary rows and sample SD for SD rows. All columns use only eligible models. Word counts rank length, not quality.
 <!-- MODEL-LEADERBOARD:END -->
