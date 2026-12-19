@@ -30,6 +30,10 @@ Models are listed alphabetically by their full versioned report IDs. Each distin
 | [gemini-4-carbon](https://aistudio.google.com/docs/pricing) | Standard | $4 | $20 | $0.2 | — | 2026-12-01 |
 | [gemini-4-hydrogen](https://aistudio.google.com/docs/pricing) | Standard | $1.50 | $7.50 | $0.075 | — | 2026-11-13 |
 | [gemini-4-neon](https://aistudio.google.com/docs/pricing) | Standard | $3 | $15 | $0.15 | Not separately listed | 2026-11-18 |
+| [gemini-helium](https://aistudio.google.com/docs/pricing) | Standard | $1.5 | $7.5 | $0.075 | Not separately published | 2026-12-18 |
+| [gemini-helium](https://aistudio.google.com/docs/pricing) | Batch | $0.75 | $3.75 | $0.0375 | Not separately published | 2026-12-18 |
+| [gemini-helium](https://aistudio.google.com/docs/pricing) | Flex | $0.75 | $3.75 | $0.0375 | Not separately published | 2026-12-18 |
+| [gemini-helium](https://aistudio.google.com/docs/pricing) | Priority | $2.7 | $13.5 | $0.135 | Not separately published | 2026-12-18 |
 | [glm-5-3](https://docs.z.ai/guides/overview/pricing) | Z.AI direct | $1.4 | $4.4 | $0.26 | — | 2026-10-29 |
 | [glm-5-4](https://docs.z.ai/guides/overview/pricing) | Z.AI direct | $1.4 | $4.4 | $0.26 | Not separately listed | 2026-11-23 |
 | [gpt-6-1-sol](https://developers.openai.com/api/docs/pricing) | Standard short | $2 | $10 | $0.1 | $2.5 (30m); $5 (12h) | 2026-10-29 |
@@ -142,3 +146,16 @@ Standard API-equivalent baseline. Short context applies to requests with at most
 - Standard long: {"prompt_tokens_gt": 272000}
 - ultrafast: No GPT-6.3 Astra entry published in the Ultrafast table.
 - flex: GPT-6.3 Astra does not support Flex processing.
+
+
+### Google / gemini-helium
+
+Source: https://aistudio.google.com/docs/pricing. Snapshot: `2026-12-19T021303086348Z/api-pricing.json`; SHA-256: `746a35fed288a3231c7223adc31e2818195932986a039bfe412eeae871653e28`. Targeted addition, not a full daily freshness check.
+
+Use Standard for default direct Gemini API requests. Use Batch, Flex or Priority only for the corresponding service tier. Output includes thinking tokens; cache reads are implicit only.
+
+- Standard: {"service_tier": "standard"}
+- Batch: {"service_tier": "batch"}
+- Flex: {"service_tier": "flex"}
+- Priority: {"service_tier": "priority"}
+- cache_write: Google does not support explicit caching for Gemini Helium. No separate write rate is listed.
