@@ -4,7 +4,7 @@
 
 # Model Summary: weekly
 
-Window: 2026-12-20 through 2026-12-20. As of 2026-12-20. Judging: pending.
+Window: 2026-12-20 through 2026-12-20. As of 2026-12-20. Judging: complete.
 
 Avg uses available readings only; SD is sample SD (n-1), unavailable below two readings. Elapsed Time is seconds. Cost is USD API-equivalent. Tokens include cache. ECPTS Avg pools costs/tokens on paired days and scales by 100,000,000. Missing days are not zeros. Historical backfill uses the preserved available evidence, not a claim of what was known then.
 
@@ -236,33 +236,33 @@ Avg uses available readings only; SD is sample SD (n-1), unavailable below two r
 
 | Model | Avg | SD | 12/20 |
 |---|---:|---:|---:|
-| beam-1-0 | unavailable | unavailable |  |
-| deepseek-v4-1-flash-1214 | unavailable | unavailable |  |
-| deepseek-v4-pro | unavailable | unavailable |  |
-| ergo-1-0 | unavailable | unavailable |  |
-| fable-5-1 | unavailable | unavailable |  |
-| fable-5-2 | unavailable | unavailable |  |
-| gemini-4-carbon | unavailable | unavailable |  |
-| gemini-4-hydrogen | unavailable | unavailable |  |
-| gemini-4-neon | unavailable | unavailable |  |
-| gemini-helium | unavailable | unavailable |  |
-| glm-5-3 | unavailable | unavailable |  |
-| glm-5-4 | unavailable | unavailable |  |
-| gpt-6-1-sol | unavailable | unavailable |  |
-| gpt-6-1-terra | unavailable | unavailable |  |
-| gpt-6-3-astra | unavailable | unavailable |  |
-| gpt-6-astra | unavailable | unavailable |  |
-| gpt-6-luna | unavailable | unavailable |  |
-| grok-4-7 | unavailable | unavailable |  |
-| haiku-5-5 | unavailable | unavailable |  |
-| inkling-2-small | unavailable | unavailable |  |
-| kimi-k3-1-pro | unavailable | unavailable |  |
-| minimax-m3-1-flash | unavailable | unavailable |  |
-| minimax-m4 | unavailable | unavailable |  |
-| opus-5-5 | unavailable | unavailable |  |
-| qwen-3-8-max-0902 | unavailable | unavailable |  |
-| qwen-4-max | unavailable | unavailable |  |
-| sonnet-5-5 | unavailable | unavailable |  |
+| gpt-6-3-astra | 3.900 | unavailable | 3.900 |
+| qwen-3-8-max-0902 | 3.800 | unavailable | 3.800 |
+| sonnet-5-5 | 3.800 | unavailable | 3.800 |
+| inkling-2-small | 3.700 | unavailable | 3.700 |
+| gemini-4-hydrogen | 3.500 | unavailable | 3.500 |
+| kimi-k3-1-pro | 3.500 | unavailable | 3.500 |
+| fable-5-2 | 3.400 | unavailable | 3.400 |
+| glm-5-3 | 3.400 | unavailable | 3.400 |
+| qwen-4-max | 3.400 | unavailable | 3.400 |
+| minimax-m4 | 3.300 | unavailable | 3.300 |
+| deepseek-v4-pro | 3.100 | unavailable | 3.100 |
+| gpt-6-1-sol | 3.100 | unavailable | 3.100 |
+| deepseek-v4-1-flash-1214 | 3.000 | unavailable | 3.000 |
+| opus-5-5 | 3.000 | unavailable | 3.000 |
+| beam-1-0 | 2.900 | unavailable | 2.900 |
+| gemini-helium | 2.800 | unavailable | 2.800 |
+| fable-5-1 | 2.700 | unavailable | 2.700 |
+| gemini-4-neon | 2.700 | unavailable | 2.700 |
+| glm-5-4 | 2.700 | unavailable | 2.700 |
+| gpt-6-1-terra | 2.700 | unavailable | 2.700 |
+| gpt-6-astra | 2.700 | unavailable | 2.700 |
+| gpt-6-luna | 2.700 | unavailable | 2.700 |
+| ergo-1-0 | 2.600 | unavailable | 2.600 |
+| gemini-4-carbon | 2.600 | unavailable | 2.600 |
+| grok-4-7 | 2.600 | unavailable | 2.600 |
+| minimax-m3-1-flash | 2.600 | unavailable | 2.600 |
+| haiku-5-5 | 2.100 | unavailable | 2.100 |
 
 ## Archive
 
