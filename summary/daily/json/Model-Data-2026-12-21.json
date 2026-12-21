@@ -3,8 +3,12 @@
   "conflicts": [],
   "date": "2026-12-21",
   "judging": {
-    "reason": "judging not published",
-    "status": "pending"
+    "method": "unrounded arithmetic panel mean from scores",
+    "source": {
+      "path": "pulse-judging/json/2026-12-21.json",
+      "sha256": "53d57f379d97ffed5f018494456d6ccb8f151999385e5f9692803e4944e2a93b"
+    },
+    "status": "complete"
   },
   "models": {
     "beam-1-0": {
@@ -16,14 +20,12 @@
         "consensus_score": "43",
         "ecpts": "6.753720748808450696460223341",
         "elapsed_seconds": "314",
-        "pulse_judge_score": null,
+        "pulse_judge_score": "2.5",
         "pulse_words": "85",
         "story_words": "217",
         "total_tokens": "3990393"
       },
-      "missing": {
-        "pulse_judge_score": "judging pending"
-      },
+      "missing": {},
       "provenance": {
         "cost_method": "historical selected API-equivalent estimate, upper bound when ranged",
         "elapsed_note": "Worker-reported elapsed counter from run.json (elapsed_seconds).",
@@ -55,15 +57,14 @@
         "consensus_score": "76",
         "ecpts": null,
         "elapsed_seconds": "1055",
-        "pulse_judge_score": null,
+        "pulse_judge_score": "3.2",
         "pulse_words": "132",
         "story_words": "292",
         "total_tokens": "13142883"
       },
       "missing": {
         "api_cost": "measurement unavailable in accepted source",
-        "ecpts": "measurement unavailable in accepted source",
-        "pulse_judge_score": "judging pending"
+        "ecpts": "measurement unavailable in accepted source"
       },
       "provenance": {
         "cost_method": "historical selected API-equivalent estimate, upper bound when ranged",
@@ -96,14 +97,12 @@
         "consensus_score": "53",
         "ecpts": "6.134342706080269166065849555",
         "elapsed_seconds": "992",
-        "pulse_judge_score": null,
+        "pulse_judge_score": "3.3",
         "pulse_words": "158",
         "story_words": "253",
         "total_tokens": "6657600"
       },
-      "missing": {
-        "pulse_judge_score": "judging pending"
-      },
+      "missing": {},
       "provenance": {
         "cost_method": "historical selected API-equivalent estimate, upper bound when ranged",
         "elapsed_note": "Elapsed parsed from completion.md prose.",
@@ -135,14 +134,12 @@
         "consensus_score": "57",
         "ecpts": "9.608294619678161902415819913",
         "elapsed_seconds": "811",
-        "pulse_judge_score": null,
+        "pulse_judge_score": "2.9",
         "pulse_words": "137",
         "story_words": "322",
         "total_tokens": "12068739"
       },
-      "missing": {
-        "pulse_judge_score": "judging pending"
-      },
+      "missing": {},
       "provenance": {
         "cost_method": "historical selected API-equivalent estimate, upper bound when ranged",
         "elapsed_note": "Worker-reported elapsed counter from run.json (elapsed_seconds).",
@@ -174,14 +171,12 @@
         "consensus_score": "71",
         "ecpts": "199.4941841885839766417549815",
         "elapsed_seconds": "675",
-        "pulse_judge_score": null,
+        "pulse_judge_score": "3.1",
         "pulse_words": "173",
         "story_words": "342",
         "total_tokens": "4484241"
       },
-      "missing": {
-        "pulse_judge_score": "judging pending"
-      },
+      "missing": {},
       "provenance": {
         "cost_method": "historical selected API-equivalent estimate, upper bound when ranged",
         "elapsed_note": "Worker-reported elapsed counter from run.json (elapsed_seconds).",
@@ -213,14 +208,12 @@
         "consensus_score": "67",
         "ecpts": "144.9667687731670480478739045",
         "elapsed_seconds": "335",
-        "pulse_judge_score": null,
+        "pulse_judge_score": "3.2",
         "pulse_words": "143",
         "story_words": "303",
         "total_tokens": "3897238"
       },
-      "missing": {
-        "pulse_judge_score": "judging pending"
-      },
+      "missing": {},
       "provenance": {
         "cost_method": "historical selected API-equivalent estimate, upper bound when ranged",
         "elapsed_note": "Worker-reported elapsed counter from run.json (elapsed_seconds).",
@@ -252,14 +245,12 @@
         "consensus_score": "58",
         "ecpts": "75.40539306675693341008975825",
         "elapsed_seconds": "1700",
-        "pulse_judge_score": null,
+        "pulse_judge_score": "2.2",
         "pulse_words": "145",
         "story_words": "329",
         "total_tokens": "5388474"
       },
-      "missing": {
-        "pulse_judge_score": "judging pending"
-      },
+      "missing": {},
       "provenance": {
         "cost_method": "historical selected API-equivalent estimate, upper bound when ranged",
         "elapsed_note": "Worker-reported elapsed counter from run.json (elapsed_seconds).",
@@ -291,14 +282,12 @@
         "consensus_score": "58",
         "ecpts": "28.49333077059640854917300382",
         "elapsed_seconds": "206",
-        "pulse_judge_score": null,
+        "pulse_judge_score": "3.0",
         "pulse_words": "134",
         "story_words": "294",
         "total_tokens": "2726252"
       },
-      "missing": {
-        "pulse_judge_score": "judging pending"
-      },
+      "missing": {},
       "provenance": {
         "cost_method": "historical selected API-equivalent estimate, upper bound when ranged",
         "elapsed_note": "Worker-reported elapsed counter from run.json (elapsed_seconds).",
@@ -330,14 +319,12 @@
         "consensus_score": "66",
         "ecpts": "70.26921494733504575782429995",
         "elapsed_seconds": "530",
-        "pulse_judge_score": null,
+        "pulse_judge_score": "2.8",
         "pulse_words": "134",
         "story_words": "331",
         "total_tokens": "1961741"
       },
-      "missing": {
-        "pulse_judge_score": "judging pending"
-      },
+      "missing": {},
       "provenance": {
         "cost_method": "historical selected API-equivalent estimate, upper bound when ranged",
         "elapsed_note": "Worker-reported elapsed counter from run.json (elapsed_seconds).",
@@ -369,14 +356,12 @@
         "consensus_score": "80",
         "ecpts": "45.42038985362193207505161525",
         "elapsed_seconds": "382",
-        "pulse_judge_score": null,
+        "pulse_judge_score": "2.4",
         "pulse_words": "156",
         "story_words": "362",
         "total_tokens": "3880636"
       },
-      "missing": {
-        "pulse_judge_score": "judging pending"
-      },
+      "missing": {},
       "provenance": {
         "cost_method": "historical selected API-equivalent estimate, upper bound when ranged",
         "elapsed_note": "Worker-reported elapsed counter from run.json (elapsed_seconds).",
@@ -408,14 +393,12 @@
         "consensus_score": "67",
         "ecpts": "29.46877661047420027448943262",
         "elapsed_seconds": "305",
-        "pulse_judge_score": null,
+        "pulse_judge_score": "3.2",
         "pulse_words": "113",
         "story_words": "282",
         "total_tokens": "6926314"
       },
-      "missing": {
-        "pulse_judge_score": "judging pending"
-      },
+      "missing": {},
       "provenance": {
         "cost_method": "historical selected API-equivalent estimate, upper bound when ranged",
         "elapsed_note": "Worker-reported elapsed counter from run.json (elapsed_seconds).",
@@ -447,14 +430,12 @@
         "consensus_score": "63",
         "ecpts": "31.60240984539701558560219714",
         "elapsed_seconds": "575",
-        "pulse_judge_score": null,
+        "pulse_judge_score": "2.7",
         "pulse_words": "144",
         "story_words": "362",
         "total_tokens": "4485101"
       },
-      "missing": {
-        "pulse_judge_score": "judging pending"
-      },
+      "missing": {},
       "provenance": {
         "cost_method": "historical selected API-equivalent estimate, upper bound when ranged",
         "elapsed_note": "Worker-reported elapsed counter from run.json (elapsed_seconds).",
@@ -486,14 +467,12 @@
         "consensus_score": "47",
         "ecpts": "24.23007865949649331687005988",
         "elapsed_seconds": "459",
-        "pulse_judge_score": null,
+        "pulse_judge_score": "2.9",
         "pulse_words": "100",
         "story_words": "285",
         "total_tokens": "3399081"
       },
-      "missing": {
-        "pulse_judge_score": "judging pending"
-      },
+      "missing": {},
       "provenance": {
         "cost_method": "historical selected API-equivalent estimate, upper bound when ranged",
         "elapsed_note": "Worker-reported elapsed counter from run.json (elapsed_seconds).",
@@ -525,14 +504,12 @@
         "consensus_score": "38",
         "ecpts": "12.51662551011581343489371382",
         "elapsed_seconds": "239",
-        "pulse_judge_score": null,
+        "pulse_judge_score": "2.2",
         "pulse_words": "63",
         "story_words": "237",
         "total_tokens": "2092417"
       },
-      "missing": {
-        "pulse_judge_score": "judging pending"
-      },
+      "missing": {},
       "provenance": {
         "cost_method": "historical selected API-equivalent estimate, upper bound when ranged",
         "elapsed_note": "Worker-reported elapsed counter from run.json (elapsed_seconds).",
@@ -564,7 +541,7 @@
         "consensus_score": "56",
         "ecpts": null,
         "elapsed_seconds": "356",
-        "pulse_judge_score": null,
+        "pulse_judge_score": "3.7",
         "pulse_words": "83",
         "story_words": "267",
         "total_tokens": null
@@ -572,7 +549,6 @@
       "missing": {
         "api_cost": "measurement unavailable in accepted source",
         "ecpts": "measurement unavailable in accepted source",
-        "pulse_judge_score": "judging pending",
         "total_tokens": "measurement unavailable in accepted source"
       },
       "provenance": {
@@ -606,14 +582,12 @@
         "consensus_score": "48",
         "ecpts": "159.0571622837441536232083130",
         "elapsed_seconds": "694",
-        "pulse_judge_score": null,
+        "pulse_judge_score": "3.2",
         "pulse_words": "91",
         "story_words": "271",
         "total_tokens": "3640075"
       },
-      "missing": {
-        "pulse_judge_score": "judging pending"
-      },
+      "missing": {},
       "provenance": {
         "cost_method": "historical selected API-equivalent estimate, upper bound when ranged",
         "elapsed_note": "Worker-reported elapsed counter from run.json (elapsed_seconds).",
@@ -645,14 +619,12 @@
         "consensus_score": "61",
         "ecpts": "1.306246131907003313845956176",
         "elapsed_seconds": "1306",
-        "pulse_judge_score": null,
+        "pulse_judge_score": "2.4",
         "pulse_words": "138",
         "story_words": "344",
         "total_tokens": "15425883"
       },
-      "missing": {
-        "pulse_judge_score": "judging pending"
-      },
+      "missing": {},
       "provenance": {
         "cost_method": "historical selected API-equivalent estimate, upper bound when ranged",
         "elapsed_note": "Worker-reported elapsed counter from run.json (elapsed_seconds).",
@@ -684,14 +656,12 @@
         "consensus_score": "48",
         "ecpts": "62.13580780139010945114644084",
         "elapsed_seconds": "961",
-        "pulse_judge_score": null,
+        "pulse_judge_score": "3.4",
         "pulse_words": "121",
         "story_words": "354",
         "total_tokens": "6408704"
       },
-      "missing": {
-        "pulse_judge_score": "judging pending"
-      },
+      "missing": {},
       "provenance": {
         "cost_method": "historical selected API-equivalent estimate, upper bound when ranged",
         "elapsed_note": "Worker-reported elapsed counter from run.json (elapsed_seconds).",
@@ -723,14 +693,12 @@
         "consensus_score": "77",
         "ecpts": "8.399098441992417752974802175",
         "elapsed_seconds": "535",
-        "pulse_judge_score": null,
+        "pulse_judge_score": "2.6",
         "pulse_words": "113",
         "story_words": "342",
         "total_tokens": "7546048"
       },
-      "missing": {
-        "pulse_judge_score": "judging pending"
-      },
+      "missing": {},
       "provenance": {
         "cost_method": "historical selected API-equivalent estimate, upper bound when ranged",
         "elapsed_note": "Worker-reported elapsed counter from run.json (elapsed_seconds).",
@@ -762,14 +730,12 @@
         "consensus_score": "52",
         "ecpts": "4.953004175424494494504998652",
         "elapsed_seconds": "672",
-        "pulse_judge_score": null,
+        "pulse_judge_score": "3.0",
         "pulse_words": "97",
         "story_words": "373",
         "total_tokens": "5717742"
       },
-      "missing": {
-        "pulse_judge_score": "judging pending"
-      },
+      "missing": {},
       "provenance": {
         "cost_method": "historical selected API-equivalent estimate, upper bound when ranged",
         "elapsed_note": "Worker-reported elapsed counter from run.json (elapsed_seconds).",
@@ -801,14 +767,12 @@
         "consensus_score": "67",
         "ecpts": "31.83350431294399959823733911",
         "elapsed_seconds": "445",
-        "pulse_judge_score": null,
+        "pulse_judge_score": "3.1",
         "pulse_words": "103",
         "story_words": "269",
         "total_tokens": "5495782"
       },
-      "missing": {
-        "pulse_judge_score": "judging pending"
-      },
+      "missing": {},
       "provenance": {
         "cost_method": "historical selected API-equivalent estimate, upper bound when ranged",
         "elapsed_note": "Worker-reported elapsed counter from a nested run.json timing object.",
@@ -840,14 +804,12 @@
         "consensus_score": "52",
         "ecpts": "2.369107415954953320654844356",
         "elapsed_seconds": "358",
-        "pulse_judge_score": null,
+        "pulse_judge_score": "2.0",
         "pulse_words": "110",
         "story_words": "250",
         "total_tokens": "4161905"
       },
-      "missing": {
-        "pulse_judge_score": "judging pending"
-      },
+      "missing": {},
       "provenance": {
         "cost_method": "historical selected API-equivalent estimate, upper bound when ranged",
         "elapsed_note": "Worker-reported elapsed counter from run.json (elapsed_seconds).",
@@ -879,14 +841,12 @@
         "consensus_score": "63",
         "ecpts": "8.864847714282918554367769596",
         "elapsed_seconds": "449",
-        "pulse_judge_score": null,
+        "pulse_judge_score": "2.5",
         "pulse_words": "157",
         "story_words": "347",
         "total_tokens": "4803241"
       },
-      "missing": {
-        "pulse_judge_score": "judging pending"
-      },
+      "missing": {},
       "provenance": {
         "cost_method": "historical selected API-equivalent estimate, upper bound when ranged",
         "elapsed_note": "Worker-reported elapsed counter from run.json (elapsed_seconds).",
@@ -918,14 +878,12 @@
         "consensus_score": "63",
         "ecpts": "54.18525427783088592261264709",
         "elapsed_seconds": "334",
-        "pulse_judge_score": null,
+        "pulse_judge_score": "3.4",
         "pulse_words": "113",
         "story_words": "308",
         "total_tokens": "5798441"
       },
-      "missing": {
-        "pulse_judge_score": "judging pending"
-      },
+      "missing": {},
       "provenance": {
         "cost_method": "historical selected API-equivalent estimate, upper bound when ranged",
         "elapsed_note": "Worker-reported elapsed counter from run.json (elapsed_seconds).",
@@ -957,14 +915,12 @@
         "consensus_score": "67",
         "ecpts": "38.35973607634099921751944921",
         "elapsed_seconds": "1741",
-        "pulse_judge_score": null,
+        "pulse_judge_score": "3.4",
         "pulse_words": "146",
         "story_words": "365",
         "total_tokens": "5717714"
       },
-      "missing": {
-        "pulse_judge_score": "judging pending"
-      },
+      "missing": {},
       "provenance": {
         "cost_method": "historical selected API-equivalent estimate, upper bound when ranged",
         "elapsed_note": "Worker-reported elapsed counter from run.json (elapsed_seconds).",
@@ -996,14 +952,12 @@
         "consensus_score": "72",
         "ecpts": "14.92767392126866529596294322",
         "elapsed_seconds": "1593",
-        "pulse_judge_score": null,
+        "pulse_judge_score": "2.9",
         "pulse_words": "124",
         "story_words": "317",
         "total_tokens": "11177227"
       },
-      "missing": {
-        "pulse_judge_score": "judging pending"
-      },
+      "missing": {},
       "provenance": {
         "cost_method": "historical selected API-equivalent estimate, upper bound when ranged",
         "elapsed_note": "Worker-reported elapsed counter from run.json (elapsed_seconds).",
@@ -1035,14 +989,12 @@
         "consensus_score": "63",
         "ecpts": "30.87396937672206501111266195",
         "elapsed_seconds": "259",
-        "pulse_judge_score": null,
+        "pulse_judge_score": "3.3",
         "pulse_words": "109",
         "story_words": "330",
         "total_tokens": "4778783"
       },
-      "missing": {
-        "pulse_judge_score": "judging pending"
-      },
+      "missing": {},
       "provenance": {
         "cost_method": "historical selected API-equivalent estimate, upper bound when ranged",
         "elapsed_note": "Worker-reported elapsed counter from run.json (elapsed_seconds).",
