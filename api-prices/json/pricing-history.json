@@ -3,14 +3,15 @@
   "status": "published",
   "updated_semantics": "First recorded or most recent observed numeric rate change per model/tier; not provider effective date.",
   "last_daily_verification": {
-    "checked_at": "2026-12-20T08:06:30.800072+00:00",
-    "status": "unchanged",
-    "changed_models": [],
+    "checked_at": "2026-12-21T08:04:19.866865+00:00",
+    "status": "changed",
+    "changed_models": [
+      "inkling-2-small"
+    ],
     "base": "/home/openclaw/.openclaw/workspace/briefs/model-tests/pricing/2026-12-19T080445984369Z",
     "models_checked": 31,
     "sources_checked": 24,
-    "published": "/home/openclaw/.openclaw/workspace/briefs/model-tests/pricing/2026-12-19T080445984369Z",
-    "note": "Sunday, December 20, 2026 daily check: all 31 entries verified at their official sources across 24 freshly captured official sources. No numeric rate changes and no applicability-condition changes; the 2026-12-19T080445984369Z bundle remains in force. Verification notes: gemini-4-argon is no longer listed as a separately priced section on the Google pricing page, consistent with its recorded 2026-12-15 deprecation and auto-routing to Gemini 4 Carbon at identical rates ($4/$20/$0.20). The aws.amazon.com/bedrock/pricing/ page now renders its Amazon Ergo rate table client-side, so Ergo rates were verified from the official AWS Bulk Price List API (AmazonBedrock us-east-1 index.json), which publishes the same list prices (Global $1.00/$3.00/$0.03/$1.25; US $1.10/$3.30/$0.033/$1.375 per million tokens including 30m cache write). DeepSeek's flash entry now serves DeepSeek-V4.1-Flash-1214 at identical rates. The scheduled Gemini 4 caching change effective 2027-01-12 was re-observed and remains not yet effective. Prior check: 2026-12-19T08:04:45.984307+00:00 (changed: beam-1-0 together/us route)."
+    "published": "/home/openclaw/.openclaw/workspace/briefs/model-tests/pricing/2026-12-21T080419866918Z"
   },
   "rows": [
     {
@@ -1495,22 +1496,56 @@
       "model": "inkling-2-small",
       "tier": "OpenRouter / Cloudflare",
       "first_recorded": "2026-12-09",
-      "last_price_change_observed": null,
-      "updated": "2026-12-09",
+      "last_price_change_observed": "2026-12-21",
+      "updated": "2026-12-21",
       "rates": {
-        "input_uncached": 0.15,
-        "output": 0.5,
-        "cache_read": 0.03,
+        "input_uncached": 0.3,
+        "output": 1.0,
+        "cache_read": 0.0001,
         "cache_write_by_ttl": {}
       },
-      "changes": [],
+      "changes": [
+        {
+          "observed": "2026-12-21",
+          "field": "input_uncached",
+          "old": 0.15,
+          "new": 0.3,
+          "note": "Verified increase from official OpenRouter endpoint API: Cloudflare route prompt price rose from 0.00000015 to 0.0000003 USD/token = $0.30 per million (+100%).",
+          "evidence": {
+            "snapshot": "2026-12-21T080419866918Z/api-pricing.json",
+            "sha256": "ef4abba76568ea1a9bf1dbcc079b5ac78ca0a7a1746f4c18bc6f13fa23bf7140"
+          }
+        },
+        {
+          "observed": "2026-12-21",
+          "field": "output",
+          "old": 0.5,
+          "new": 1.0,
+          "note": "Cloudflare route completion rose from 0.0000005 to 0.000001 USD/token = $1.00 per million (+100%).",
+          "evidence": {
+            "snapshot": "2026-12-21T080419866918Z/api-pricing.json",
+            "sha256": "ef4abba76568ea1a9bf1dbcc079b5ac78ca0a7a1746f4c18bc6f13fa23bf7140"
+          }
+        },
+        {
+          "observed": "2026-12-21",
+          "field": "cache_read",
+          "old": 0.03,
+          "new": 0.0001,
+          "note": "Cloudflare route input_cache_read fell from 0.00000003 to 0.0000000001 USD/token = $0.0001 per million (-99.67%), effectively near-free.",
+          "evidence": {
+            "snapshot": "2026-12-21T080419866918Z/api-pricing.json",
+            "sha256": "ef4abba76568ea1a9bf1dbcc079b5ac78ca0a7a1746f4c18bc6f13fa23bf7140"
+          }
+        }
+      ],
       "first_recorded_evidence": {
         "snapshot": "2026-12-09T073131846871Z/api-pricing.json",
         "sha256": "56854a1d2146334cd677fd01bbe90f40c0eca9e3f32eb1d15e0a0ec79f5a411d"
       },
       "latest_snapshot_evidence": {
-        "snapshot": "2026-12-09T073131846871Z/api-pricing.json",
-        "sha256": "56854a1d2146334cd677fd01bbe90f40c0eca9e3f32eb1d15e0a0ec79f5a411d"
+        "snapshot": "2026-12-21T080419866918Z/api-pricing.json",
+        "sha256": "ef4abba76568ea1a9bf1dbcc079b5ac78ca0a7a1746f4c18bc6f13fa23bf7140"
       },
       "condition": {
         "provider_route": "cloudflare",
@@ -1519,7 +1554,7 @@
       },
       "source": {
         "url": "https://openrouter.ai/api/v1/models/thinkingmachines/inkling-2-small/endpoints",
-        "retrieved_at": "2026-12-09T07:31:31.846871+00:00",
+        "retrieved_at": "2026-12-21T08:02:27.298Z",
         "snapshot": "sources/inkling_openrouter.json",
         "snapshot_truncated": false,
         "kind": "provider-api",
