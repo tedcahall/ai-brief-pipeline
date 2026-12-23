@@ -1921,14 +1921,53 @@
         "other_modes": "Excludes batch, fast mode, US-only inference and third-party routes."
       },
       "selection_rule": "Standard global Anthropic API, all supported context lengths. Use the actual cache-write TTL; without a TTL split report bounds, not an exact cost."
+    },
+    {
+      "model": "sonnet-5-6",
+      "company": "Anthropic",
+      "tier": "Standard",
+      "rates": {
+        "input_uncached": 2,
+        "output": 10,
+        "cache_read": 0.1,
+        "cache_write_by_ttl": {
+          "5m": 2.5,
+          "1h": 4
+        }
+      },
+      "condition": {},
+      "first_recorded": "2026-12-23",
+      "updated": "2026-12-23",
+      "last_price_change_observed": null,
+      "changes": [],
+      "first_recorded_evidence": {
+        "snapshot": "2026-12-23T175542350286Z/api-pricing.json",
+        "sha256": "418b222c2f6ca6c1e22bc44f75713e78f2ac27c92704b9a65c21521a4e835114"
+      },
+      "latest_snapshot_evidence": {
+        "snapshot": "2026-12-23T175542350286Z/api-pricing.json",
+        "sha256": "418b222c2f6ca6c1e22bc44f75713e78f2ac27c92704b9a65c21521a4e835114"
+      },
+      "source": {
+        "url": "https://platform.claude.com/docs/en/about-claude/pricing.md",
+        "rate_unit_tokens": 1000000,
+        "snapshot": "sources/anthropic_sonnet_5_6.json",
+        "retrieved_at": "2026-12-23T17:55:06.357110+00:00",
+        "snapshot_truncated": false
+      },
+      "model_ref": "anthropic/claude-sonnet-5-6",
+      "unsupported": {
+        "other_modes": "Batch, fast mode, US-only inference and third-party pricing do not apply to the standard global direct route."
+      },
+      "selection_rule": "Use Anthropic standard global API-equivalent pricing across the full 1M context. If cache-write TTL is unknown, report 5m and 1h bounds. Keep actual charges separate."
     }
   ],
   "last_model_addition": {
-    "model": "opus-5-6",
+    "model": "sonnet-5-6",
     "company": "Anthropic",
     "evidence": {
-      "snapshot": "2026-12-23T171941426798Z/api-pricing.json",
-      "sha256": "5addd6afbe72ed3d3eed3197af51e5bf31ee688dbbec7545b5be0ddb2c879e8d"
+      "snapshot": "2026-12-23T175542350286Z/api-pricing.json",
+      "sha256": "418b222c2f6ca6c1e22bc44f75713e78f2ac27c92704b9a65c21521a4e835114"
     },
     "note": "Targeted addition only; daily freshness unchanged."
   },

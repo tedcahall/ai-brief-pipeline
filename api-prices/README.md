@@ -1,6 +1,6 @@
 # API Prices — Models in the AI Brief Comparison
 
-**Rate-card date: Wednesday, December 23, 2026 · 31 models · All prices in US dollars per 1 million tokens.**
+**Rate-card date: Wednesday, December 23, 2026 · 32 models · All prices in US dollars per 1 million tokens.**
 
 A readable reference to the saved API pricing used for our model comparisons. Prices describe token categories—not the cost of a finished briefing. For measured run costs, see [token-costs](../token-costs/).
 
@@ -66,6 +66,7 @@ Models are listed alphabetically by their full versioned report IDs. Each distin
 | [qwen-3-8-max-0902](https://www.alibabacloud.com/help/en/model-studio/qwen3-8-max) | Global | $1.65 | $4.951 | $0.206 implicit; $0.137 explicit | $2.063 (explicit) | 2026-10-29 |
 | [qwen-4-max](https://openrouter.ai/api/v1/models/qwen/qwen4-max/endpoints) | OpenRouter / Alibaba | $1.425 | $4.275 | $0.07125 (explicit) | $1.78125 (TTL unspecified) | 2026-11-17 |
 | [sonnet-5-5](https://platform.claude.com/docs/en/about-claude/pricing) | Standard | $2 | $10 | $0.1 | $2.5 (5m); $4 (1h) | 2026-11-08 |
+| [sonnet-5-6](https://platform.claude.com/docs/en/about-claude/pricing.md) | Standard | $2 | $10 | $0.1 | $4 (1h); $2.5 (5m) | 2026-12-23 |
 
 *GLM-5.4 uses published Z.AI direct prices: $1.4 input, $0.26 cached input, and $4.4 output per million tokens. Cached-input storage: Limited-time Free (no published end date). Storage is distinct from a separately priced cache-write token operation.*
 
@@ -180,3 +181,13 @@ Standard global Anthropic API, all supported context lengths. Use the actual cac
 
 - Standard: {}
 - other_modes: Excludes batch, fast mode, US-only inference and third-party routes.
+
+
+### Anthropic / sonnet-5-6
+
+Source: https://platform.claude.com/docs/en/about-claude/pricing.md. Snapshot: `2026-12-23T175542350286Z/api-pricing.json`; SHA-256: `418b222c2f6ca6c1e22bc44f75713e78f2ac27c92704b9a65c21521a4e835114`. Targeted addition, not a full daily freshness check.
+
+Use Anthropic standard global API-equivalent pricing across the full 1M context. If cache-write TTL is unknown, report 5m and 1h bounds. Keep actual charges separate.
+
+- Standard: {}
+- other_modes: Batch, fast mode, US-only inference and third-party pricing do not apply to the standard global direct route.
