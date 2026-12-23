@@ -61,6 +61,7 @@ Models are listed alphabetically by their full versioned report IDs. Each distin
 | [minimax-m3-1-flash](https://www.minimax.io/blog/minimax-m31f) | Direct flat | $0.15 | $0.6 | $0.015 | — | 2026-10-29 |
 | [minimax-m4](https://platform.minimax.io/docs/pricing/overview) | Standard | $0.80 | $3.10 | $0.05 | Not separately published | 2026-12-03 |
 | [opus-5-5](https://platform.claude.com/docs/en/models/opus-5-5/overview) | Standard | $4 | $20 | $0.2 | $5 (5m); $8 (1h) | 2026-10-29 |
+| [opus-5-6](https://platform.claude.com/docs/en/about-claude/pricing.md) | Standard | $4 | $20 | $0.2 | $8 (1h); $5 (5m) | 2026-12-23 |
 | [qwen-3-8-max-0902](https://www.alibabacloud.com/help/en/model-studio/qwen3-8-max) | Singapore / International | $2 | $6 | $0.25 implicit; $0.17 explicit | $2.5 (explicit) | 2026-10-29 |
 | [qwen-3-8-max-0902](https://www.alibabacloud.com/help/en/model-studio/qwen3-8-max) | Global | $1.65 | $4.951 | $0.206 implicit; $0.137 explicit | $2.063 (explicit) | 2026-10-29 |
 | [qwen-4-max](https://openrouter.ai/api/v1/models/qwen/qwen4-max/endpoints) | OpenRouter / Alibaba | $1.425 | $4.275 | $0.07125 (explicit) | $1.78125 (TTL unspecified) | 2026-11-17 |
@@ -169,3 +170,13 @@ Use Standard for default direct Gemini API requests. Use Batch, Flex or Priority
 - Flex: {"service_tier": "flex"}
 - Priority: {"service_tier": "priority"}
 - cache_write: Google does not support explicit caching for Gemini Helium. No separate write rate is listed.
+
+
+### Anthropic / opus-5-6
+
+Source: https://platform.claude.com/docs/en/about-claude/pricing.md. Snapshot: `2026-12-23T171941426798Z/api-pricing.json`; SHA-256: `5addd6afbe72ed3d3eed3197af51e5bf31ee688dbbec7545b5be0ddb2c879e8d`. Targeted addition, not a full daily freshness check.
+
+Standard global Anthropic API, all supported context lengths. Use the actual cache-write TTL; without a TTL split report bounds, not an exact cost.
+
+- Standard: {}
+- other_modes: Excludes batch, fast mode, US-only inference and third-party routes.
