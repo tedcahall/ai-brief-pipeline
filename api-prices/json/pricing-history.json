@@ -3,13 +3,13 @@
   "status": "published",
   "updated_semantics": "First recorded or most recent observed numeric rate change per model/tier; not provider effective date.",
   "last_daily_verification": {
-    "checked_at": "2026-12-23T08:06:58.622450+00:00",
+    "checked_at": "2026-12-24T08:04:23.323700+00:00",
     "status": "unchanged",
     "changed_models": [],
-    "base": "/home/openclaw/.openclaw/workspace/briefs/model-tests/pricing/2026-12-21T080419866918Z",
-    "models_checked": 31,
-    "sources_checked": 24,
-    "note": "No numeric rate or applicability-condition changes; the 2026-12-21T080419866918Z bundle remains in force. Gemini 4 Argon deprecation/auto-routing to Carbon (identical rates) remains in effect. DeepSeek flash continues to serve DeepSeek-V4.1-Flash-1214 at identical rates. Scheduled Gemini 4 caching change (2027-01-12) re-observed, not yet effective. Ergo token prices re-verified via the official AWS meteredUnitMap price list (same list prices, including cache-write 30m $1.25 Global / $1.375 US, retained per Ted's Telegram 17346 confirmation), as the Bedrock pricing page renders its Ergo table client-side."
+    "base": "/home/openclaw/.openclaw/workspace/briefs/model-tests/pricing/2026-12-23T175542350286Z",
+    "models_checked": 33,
+    "sources_checked": 26,
+    "note": "No numeric rate or applicability-condition changes; the 2026-12-23T175542350286Z bundle remains in force. Gemini 4 Argon deprecation/auto-routing to Carbon (identical rates) remains in effect. DeepSeek flash continues to serve DeepSeek-V4.1-Flash-1214 at identical rates. Scheduled Gemini 4 caching change (2027-01-12) re-observed, not yet effective. Ergo token prices re-verified via the official AWS meteredUnitMap price list (same list prices, including cache-write 30m $1.25 Global / $1.375 US, retained per Ted's Telegram 17346 confirmation), as the Bedrock pricing page renders its Ergo table client-side. This is the first full daily verification of the newly added claude-opus-5-6 and claude-sonnet-5-6 entries; both verified unchanged against the official Anthropic pricing page."
   },
   "rows": [
     {
