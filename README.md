@@ -11,7 +11,7 @@ The aim is to demonstrate the trade-offs of each of the non-deterministic steps 
 
 **Seven-calendar-day statistics | 2026-12-18 through 2026-12-24 | Minimum 4 observed days per metric**
 
-Judging update pending. Judging rows retain 2026-12-23. Other rows are current.
+Judging as of 2026-12-24; status: complete.
 
 ### 🏆 Leaders
 
@@ -19,7 +19,7 @@ Judging update pending. Judging rows retain 2026-12-23. Other rows are current.
 |---|---|---:|---:|---:|---:|---:|
 | Ed Selection | Gemini 4 Neon | **82.0/100** | 67.9/100 | 43.6/100 | 82.0/100 | 7 |
 | Selection SD | deepseek-v4-1-flash-1214 | **5.8** | 11.9 | 5.8 | 20.5 | 7 |
-| Editorial Score | gpt-6-3-astra | **3.74/5** | 3.05/5 | 2.59/5 | 3.74/5 | 7 |
+| Editorial Score | gpt-6-3-astra | **3.83/5** | 3.04/5 | 2.44/5 | 3.83/5 | 7 |
 | Ed Score SD | GPT-6.1 Sol | **0.2** | 0.3 | 0.2 | 0.5 | 7 |
 | Lowest Cost | GPT-6 Luna | **$0.09** | $1.88 | $0.09 | $8.32 | 6 |
 | Run Time | beam-1-0 | **2m 39s** | 8m 12s | 2m 39s | 18m 58s | 7 |
@@ -35,8 +35,8 @@ Judging update pending. Judging rows retain 2026-12-23. Other rows are current.
 |---|---|---:|---:|---:|---:|---:|
 | Ed Selection | beam-1-0 | **43.6/100** | 67.9/100 | 43.6/100 | 82.0/100 | 7 |
 | Selection SD | inkling-2-small | **20.5** | 11.9 | 5.8 | 20.5 | 7 |
-| Editorial Score | GPT-6.1 Terra | **2.59/5** | 3.05/5 | 2.59/5 | 3.74/5 | 7 |
-| Ed Score SD | ergo-1-0 | **0.5** | 0.3 | 0.2 | 0.5 | 7 |
+| Editorial Score | GPT-6.1 Terra | **2.44/5** | 3.04/5 | 2.44/5 | 3.83/5 | 7 |
+| Ed Score SD | Grok 4.7 | **0.5** | 0.3 | 0.2 | 0.5 | 7 |
 | Highest Cost | Fable 5.1 | **$8.32** | $1.88 | $0.09 | $8.32 | 7 |
 | Run Time | Gemini 4 Carbon | **18m 58s** | 8m 12s | 2m 39s | 18m 58s | 7 |
 | Token Usage | Qwen4 Max | **10,632,387** | 4,997,528 | 1,281,882 | 10,632,387 | 7 |
