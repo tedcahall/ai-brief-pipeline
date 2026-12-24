@@ -1960,14 +1960,90 @@
         "other_modes": "Batch, fast mode, US-only inference and third-party pricing do not apply to the standard global direct route."
       },
       "selection_rule": "Use Anthropic standard global API-equivalent pricing across the full 1M context. If cache-write TTL is unknown, report 5m and 1h bounds. Keep actual charges separate."
+    },
+    {
+      "model": "hy4.1-flash",
+      "company": "Tencent",
+      "tier": "Tencent FP8 (50% off)",
+      "rates": {
+        "input_uncached": 0.035,
+        "output": 0.1405,
+        "cache_read": 0.0015,
+        "cache_write_by_ttl": {}
+      },
+      "condition": {
+        "endpoint": "tencent/fp8"
+      },
+      "first_recorded": "2026-12-24",
+      "updated": "2026-12-24",
+      "last_price_change_observed": null,
+      "changes": [],
+      "first_recorded_evidence": {
+        "snapshot": "2026-12-24T102814088578Z/api-pricing.json",
+        "sha256": "372603d105197b6e6cf71a4e7bafa2cb5a37e2f35049ff607c09b79a88f4c381"
+      },
+      "latest_snapshot_evidence": {
+        "snapshot": "2026-12-24T102814088578Z/api-pricing.json",
+        "sha256": "372603d105197b6e6cf71a4e7bafa2cb5a37e2f35049ff607c09b79a88f4c381"
+      },
+      "source": {
+        "url": "https://openrouter.ai/api/v1/models/tencent/hy4.1-flash/endpoints",
+        "rate_unit_tokens": 1,
+        "snapshot": "sources/openrouter_tencent_hy41_flash.json",
+        "retrieved_at": "2026-12-24T10:27:54.399339+00:00",
+        "snapshot_truncated": false
+      },
+      "model_ref": "openrouter/tencent/hy4.1-flash",
+      "unsupported": {
+        "cache_write": "Neither OpenRouter endpoint publishes a cache-write rate."
+      },
+      "selection_rule": "Use the serving OpenRouter endpoint. If unknown, report both bounds and use the higher estimate for totals. Published rates already include discounts."
+    },
+    {
+      "model": "hy4.1-flash",
+      "company": "Tencent",
+      "tier": "DeepInfra FP4",
+      "rates": {
+        "input_uncached": 0.07,
+        "output": 0.281,
+        "cache_read": 0.003,
+        "cache_write_by_ttl": {}
+      },
+      "condition": {
+        "endpoint": "deepinfra/fp4"
+      },
+      "first_recorded": "2026-12-24",
+      "updated": "2026-12-24",
+      "last_price_change_observed": null,
+      "changes": [],
+      "first_recorded_evidence": {
+        "snapshot": "2026-12-24T102814088578Z/api-pricing.json",
+        "sha256": "372603d105197b6e6cf71a4e7bafa2cb5a37e2f35049ff607c09b79a88f4c381"
+      },
+      "latest_snapshot_evidence": {
+        "snapshot": "2026-12-24T102814088578Z/api-pricing.json",
+        "sha256": "372603d105197b6e6cf71a4e7bafa2cb5a37e2f35049ff607c09b79a88f4c381"
+      },
+      "source": {
+        "url": "https://openrouter.ai/api/v1/models/tencent/hy4.1-flash/endpoints",
+        "rate_unit_tokens": 1,
+        "snapshot": "sources/openrouter_tencent_hy41_flash.json",
+        "retrieved_at": "2026-12-24T10:27:54.399339+00:00",
+        "snapshot_truncated": false
+      },
+      "model_ref": "openrouter/tencent/hy4.1-flash",
+      "unsupported": {
+        "cache_write": "Neither OpenRouter endpoint publishes a cache-write rate."
+      },
+      "selection_rule": "Use the serving OpenRouter endpoint. If unknown, report both bounds and use the higher estimate for totals. Published rates already include discounts."
     }
   ],
   "last_model_addition": {
-    "model": "sonnet-5-6",
-    "company": "Anthropic",
+    "model": "hy4.1-flash",
+    "company": "Tencent",
     "evidence": {
-      "snapshot": "2026-12-23T175542350286Z/api-pricing.json",
-      "sha256": "418b222c2f6ca6c1e22bc44f75713e78f2ac27c92704b9a65c21521a4e835114"
+      "snapshot": "2026-12-24T102814088578Z/api-pricing.json",
+      "sha256": "372603d105197b6e6cf71a4e7bafa2cb5a37e2f35049ff607c09b79a88f4c381"
     },
     "note": "Targeted addition only; daily freshness unchanged."
   },
