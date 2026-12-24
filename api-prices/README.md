@@ -1,6 +1,6 @@
 # API Prices — Models in the AI Brief Comparison
 
-**Rate-card date: Thursday, December 24, 2026 · 33 models · All prices in US dollars per 1 million tokens.**
+**Rate-card date: Thursday, December 24, 2026 · 34 models · All prices in US dollars per 1 million tokens.**
 
 A readable reference to the saved API pricing used for our model comparisons. Prices describe token categories—not the cost of a finished briefing. For measured run costs, see [token-costs](../token-costs/).
 
@@ -54,6 +54,7 @@ Models are listed alphabetically by their full versioned report IDs. Each distin
 | [grok-4-7](https://docs.x.ai/developers/pricing) | Standard long | $4 | $12 | $1 | — | 2026-10-29 |
 | [haiku-5-5](https://platform.claude.com/docs/en/about-claude/pricing) | Standard short | $0.1 | $0.5 | $0.01 | $0.125 (5m); $0.2 (1h) | 2026-11-08 |
 | [haiku-5-5](https://platform.claude.com/docs/en/about-claude/pricing) | Standard long | $0.5 | $2.5 | $0.05 | $0.625 (5m); $1 (1h) | 2026-11-08 |
+| [hy-4-1-flash](https://openrouter.ai/api/v1/models/tencent/hy4.1-flash/endpoints) | Tencent FP8 (50% off) | $0.035 | $0.1405 | $0.0015 | Not separately published | 2026-12-24 |
 | [hy4.1-flash](https://openrouter.ai/api/v1/models/tencent/hy4.1-flash/endpoints) | Tencent FP8 (50% off) | $0.035 | $0.1405 | $0.0015 | Not separately published | 2026-12-24 |
 | [hy4.1-flash](https://openrouter.ai/api/v1/models/tencent/hy4.1-flash/endpoints) | DeepInfra FP4 | $0.07 | $0.281 | $0.003 | Not separately published | 2026-12-24 |
 | [inkling-2-small](https://openrouter.ai/api/v1/models/thinkingmachines/inkling-2-small/endpoints) | OpenRouter / Cloudflare | $0.3 | $1 | $0.0001 | Not separately published | 2026-12-21 |
@@ -205,4 +206,14 @@ Use the serving OpenRouter endpoint. If unknown, report both bounds and use the 
 
 - Tencent FP8 (50% off): {"endpoint": "tencent/fp8"}
 - DeepInfra FP4: {"endpoint": "deepinfra/fp4"}
+- cache_write: Neither OpenRouter endpoint publishes a cache-write rate.
+
+
+### Tencent / hy-4-1-flash
+
+Source: https://openrouter.ai/api/v1/models/tencent/hy4.1-flash/endpoints. Snapshot: `2026-12-24T102929280591Z/api-pricing.json`; SHA-256: `0f6ee7deeb18790ef78671c6e269a4bc76170dca4ab67c73332f6a19952d72a1`. Targeted addition, not a full daily freshness check.
+
+Tencent FP8 only on openrouter_hy. Discount already included. Do not use DeepInfra rates.
+
+- Tencent FP8 (50% off): {"provider_route": "tencent/fp8"}
 - cache_write: Neither OpenRouter endpoint publishes a cache-write rate.
