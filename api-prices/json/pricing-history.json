@@ -3,13 +3,17 @@
   "status": "published",
   "updated_semantics": "First recorded or most recent observed numeric rate change per model/tier; not provider effective date.",
   "last_daily_verification": {
-    "checked_at": "2026-12-24T08:04:23.323700+00:00",
-    "status": "unchanged",
-    "changed_models": [],
-    "base": "/home/openclaw/.openclaw/workspace/briefs/model-tests/pricing/2026-12-23T175542350286Z",
-    "models_checked": 33,
-    "sources_checked": 26,
-    "note": "No numeric rate or applicability-condition changes; the 2026-12-23T175542350286Z bundle remains in force. Gemini 4 Argon deprecation/auto-routing to Carbon (identical rates) remains in effect. DeepSeek flash continues to serve DeepSeek-V4.1-Flash-1214 at identical rates. Scheduled Gemini 4 caching change (2027-01-12) re-observed, not yet effective. Ergo token prices re-verified via the official AWS meteredUnitMap price list (same list prices, including cache-write 30m $1.25 Global / $1.375 US, retained per Ted's Telegram 17346 confirmation), as the Bedrock pricing page renders its Ergo table client-side. This is the first full daily verification of the newly added claude-opus-5-6 and claude-sonnet-5-6 entries; both verified unchanged against the official Anthropic pricing page."
+    "checked_at": "2026-12-25T08:09:40.233059+00:00",
+    "status": "changed",
+    "changed_models": [
+      "beam-1-0",
+      "hy4.1-flash"
+    ],
+    "base": "/home/openclaw/.openclaw/workspace/briefs/model-tests/pricing/2026-12-24T102929280591Z",
+    "models_checked": 35,
+    "sources_checked": 28,
+    "published": "/home/openclaw/.openclaw/workspace/briefs/model-tests/pricing/2026-12-25T080940233119Z",
+    "note": "Daily verification found two verified changes. Beam 1.0: the OpenRouter / Nebius route no longer appears in the official endpoints API, so that tier was removed from the published rate card as no longer applicable; CoreWeave, DigitalOcean and together/us routes are unchanged. New Reflection and BaseTen endpoints appeared for Beam; BaseTen remains excluded per the recorded guardrail and Reflection was outside the recorded allowed scope, so neither was added. Hy4.1-flash: the DeepInfra FP4 endpoint cut prices (published discount now 20%): input $0.07 to $0.056, output $0.281 to $0.2248, cache read $0.003 to $0.0024 per million; Tencent FP8 unchanged. DeepSeek's flash entry continues to serve DeepSeek-V4.1-Flash-1214 at identical rates. gemini-4-argon remains absent from the Google pricing page, consistent with its recorded deprecation and Carbon auto-routing. Amazon Ergo token prices were re-verified from the official AWS meteredUnitMap price list (same list prices, including cache-write 30m $1.25 Global / $1.375 US, retained per Ted's Telegram 17346 confirmation). The scheduled Gemini 4 caching change effective January 12, 2027 was re-observed and remains an announcement."
   },
   "rows": [
     {
@@ -1274,21 +1278,33 @@
       "tier": "OpenRouter / Nebius",
       "first_recorded": "2026-12-09",
       "last_price_change_observed": null,
-      "updated": "2026-12-09",
+      "updated": "2026-12-25",
       "rates": {
         "input_uncached": 0.25,
         "output": 1.0,
         "cache_read": 0.05,
         "cache_write_by_ttl": {}
       },
-      "changes": [],
+      "changes": [
+        {
+          "observed": "2026-12-25",
+          "field": "tier_availability",
+          "old": "published endpoint (nebius/fp4)",
+          "new": "removed from OpenRouter endpoints API",
+          "note": "Applicability-condition change; recorded rates unchanged. The official OpenRouter endpoints API for reflection/beam-1.0-501b-a23b no longer lists a Nebius route, so the published rate card dropped this tier. The row is retained as history; the route cannot be selected for new calls. Remaining routes: CoreWeave, DigitalOcean, together/us.",
+          "evidence": {
+            "snapshot": "2026-12-25T080940233119Z/api-pricing.json",
+            "sha256": "3df9bb6d298ab52ae79e37934bbb84e658c39a110e960a1c7402f5a6d8341696"
+          }
+        }
+      ],
       "first_recorded_evidence": {
         "snapshot": "2026-12-09T073131846871Z/api-pricing.json",
         "sha256": "56854a1d2146334cd677fd01bbe90f40c0eca9e3f32eb1d15e0a0ec79f5a411d"
       },
       "latest_snapshot_evidence": {
-        "snapshot": "2026-12-09T073131846871Z/api-pricing.json",
-        "sha256": "56854a1d2146334cd677fd01bbe90f40c0eca9e3f32eb1d15e0a0ec79f5a411d"
+        "snapshot": "2026-12-25T080940233119Z/api-pricing.json",
+        "sha256": "3df9bb6d298ab52ae79e37934bbb84e658c39a110e960a1c7402f5a6d8341696"
       },
       "condition": {
         "provider_route": "nebius/fp4",
@@ -1308,7 +1324,8 @@
       },
       "selection_rule": "Select actual serving provider per call. If unknown retain estimates for all four allowed providers, use maximum calculated total as conservative upper estimate, never listed headline price or cheapest provider. Cache-heavy calls can change which provider is most expensive. Recorded charges are separate.",
       "model_ref": "openrouter_beam/reflection/beam-1.0-501b-a23b",
-      "canonical_model_id": "reflection/beam-1.0-501b-a23b-20261016"
+      "canonical_model_id": "reflection/beam-1.0-501b-a23b-20261016",
+      "tier_status": "retired 2026-12-25: removed from OpenRouter endpoints API; row retained as history"
     },
     {
       "model": "beam-1-0",
@@ -2004,25 +2021,59 @@
       "company": "Tencent",
       "tier": "DeepInfra FP4",
       "rates": {
-        "input_uncached": 0.07,
-        "output": 0.281,
-        "cache_read": 0.003,
+        "input_uncached": 0.056,
+        "output": 0.2248,
+        "cache_read": 0.0024,
         "cache_write_by_ttl": {}
       },
       "condition": {
         "endpoint": "deepinfra/fp4"
       },
       "first_recorded": "2026-12-24",
-      "updated": "2026-12-24",
-      "last_price_change_observed": null,
-      "changes": [],
+      "updated": "2026-12-25",
+      "last_price_change_observed": "2026-12-25",
+      "changes": [
+        {
+          "observed": "2026-12-25",
+          "field": "input_uncached",
+          "old": 0.07,
+          "new": 0.056,
+          "note": "Verified decrease from the official OpenRouter DeepInfra FP4 endpoint for tencent/hy4.1-flash-20261224; published prices now reflect a 20% discount (prompt 0.000000056, completion 0.0000002248, input_cache_read 0.0000000024 USD/token).",
+          "evidence": {
+            "snapshot": "2026-12-25T080940233119Z/api-pricing.json",
+            "sha256": "3df9bb6d298ab52ae79e37934bbb84e658c39a110e960a1c7402f5a6d8341696"
+          }
+        },
+        {
+          "observed": "2026-12-25",
+          "field": "output",
+          "old": 0.281,
+          "new": 0.2248,
+          "note": "Verified decrease from the official OpenRouter DeepInfra FP4 endpoint for tencent/hy4.1-flash-20261224; published prices now reflect a 20% discount (prompt 0.000000056, completion 0.0000002248, input_cache_read 0.0000000024 USD/token).",
+          "evidence": {
+            "snapshot": "2026-12-25T080940233119Z/api-pricing.json",
+            "sha256": "3df9bb6d298ab52ae79e37934bbb84e658c39a110e960a1c7402f5a6d8341696"
+          }
+        },
+        {
+          "observed": "2026-12-25",
+          "field": "cache_read",
+          "old": 0.003,
+          "new": 0.0024,
+          "note": "Verified decrease from the official OpenRouter DeepInfra FP4 endpoint for tencent/hy4.1-flash-20261224; published prices now reflect a 20% discount (prompt 0.000000056, completion 0.0000002248, input_cache_read 0.0000000024 USD/token).",
+          "evidence": {
+            "snapshot": "2026-12-25T080940233119Z/api-pricing.json",
+            "sha256": "3df9bb6d298ab52ae79e37934bbb84e658c39a110e960a1c7402f5a6d8341696"
+          }
+        }
+      ],
       "first_recorded_evidence": {
         "snapshot": "2026-12-24T102814088578Z/api-pricing.json",
         "sha256": "372603d105197b6e6cf71a4e7bafa2cb5a37e2f35049ff607c09b79a88f4c381"
       },
       "latest_snapshot_evidence": {
-        "snapshot": "2026-12-24T102814088578Z/api-pricing.json",
-        "sha256": "372603d105197b6e6cf71a4e7bafa2cb5a37e2f35049ff607c09b79a88f4c381"
+        "snapshot": "2026-12-25T080940233119Z/api-pricing.json",
+        "sha256": "3df9bb6d298ab52ae79e37934bbb84e658c39a110e960a1c7402f5a6d8341696"
       },
       "source": {
         "url": "https://openrouter.ai/api/v1/models/tencent/hy4.1-flash/endpoints",
