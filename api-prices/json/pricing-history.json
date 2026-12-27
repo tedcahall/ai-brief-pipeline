@@ -3,17 +3,16 @@
   "status": "published",
   "updated_semantics": "First recorded or most recent observed numeric rate change per model/tier; not provider effective date.",
   "last_daily_verification": {
-    "checked_at": "2026-12-25T08:09:40.233059+00:00",
+    "checked_at": "2026-12-27T08:09:56.559066+00:00",
     "status": "changed",
     "changed_models": [
-      "beam-1-0",
-      "hy4.1-flash"
+      "beam-1-0"
     ],
-    "base": "/home/openclaw/.openclaw/workspace/briefs/model-tests/pricing/2026-12-24T102929280591Z",
+    "base": "/home/openclaw/.openclaw/workspace/briefs/model-tests/pricing/2026-12-25T080940233119Z",
     "models_checked": 35,
     "sources_checked": 28,
-    "published": "/home/openclaw/.openclaw/workspace/briefs/model-tests/pricing/2026-12-25T080940233119Z",
-    "note": "Daily verification found two verified changes. Beam 1.0: the OpenRouter / Nebius route no longer appears in the official endpoints API, so that tier was removed from the published rate card as no longer applicable; CoreWeave, DigitalOcean and together/us routes are unchanged. New Reflection and BaseTen endpoints appeared for Beam; BaseTen remains excluded per the recorded guardrail and Reflection was outside the recorded allowed scope, so neither was added. Hy4.1-flash: the DeepInfra FP4 endpoint cut prices (published discount now 20%): input $0.07 to $0.056, output $0.281 to $0.2248, cache read $0.003 to $0.0024 per million; Tencent FP8 unchanged. DeepSeek's flash entry continues to serve DeepSeek-V4.1-Flash-1214 at identical rates. gemini-4-argon remains absent from the Google pricing page, consistent with its recorded deprecation and Carbon auto-routing. Amazon Ergo token prices were re-verified from the official AWS meteredUnitMap price list (same list prices, including cache-write 30m $1.25 Global / $1.375 US, retained per Ted's Telegram 17346 confirmation). The scheduled Gemini 4 caching change effective January 12, 2027 was re-observed and remains an announcement."
+    "published": "/home/openclaw/.openclaw/workspace/briefs/model-tests/pricing/2026-12-27T080956559118Z",
+    "note": "Daily verification found one verified change. Beam 1.0: the OpenRouter / Together route (together/us, $0.50/$1.50/$0.05 per million) no longer appears in the official endpoints API, so that tier was removed from the published rate card as no longer applicable; CoreWeave ($0.26/$1.00/$0.04) and DigitalOcean ($0.40/$1.20/$0.04) are unchanged. All 34 other models verified unchanged, including all OpenAI, Anthropic, Google, Z.AI, Kimi, DeepSeek, Qwen, MiniMax, Grok, Ergo and Inkling entries. DeepSeek's flash entry continues to serve DeepSeek-V4.1-Flash-1214 at identical rates. gemini-4-argon remains absent from the Google pricing page, consistent with its recorded deprecation and Carbon auto-routing. Amazon Ergo token prices were re-verified from the official AWS meteredUnitMap price list (same list prices, including cache-write 30m $1.25 Global / $1.375 US, retained per Ted's Telegram 17346 confirmation). The scheduled Gemini 4 caching change effective January 12, 2027 was re-observed and remains an announcement, not yet effective."
   },
   "rows": [
     {
@@ -1303,8 +1302,8 @@
         "sha256": "56854a1d2146334cd677fd01bbe90f40c0eca9e3f32eb1d15e0a0ec79f5a411d"
       },
       "latest_snapshot_evidence": {
-        "snapshot": "2026-12-25T080940233119Z/api-pricing.json",
-        "sha256": "3df9bb6d298ab52ae79e37934bbb84e658c39a110e960a1c7402f5a6d8341696"
+        "snapshot": "2026-12-27T080956559118Z/api-pricing.json",
+        "sha256": "1957bc72395631aac57415ea9222ef71d86d3b6017088712007a15a8185afcca"
       },
       "condition": {
         "provider_route": "nebius/fp4",
@@ -1357,8 +1356,8 @@
         "sha256": "56854a1d2146334cd677fd01bbe90f40c0eca9e3f32eb1d15e0a0ec79f5a411d"
       },
       "latest_snapshot_evidence": {
-        "snapshot": "2026-12-18T081000971115Z/api-pricing.json",
-        "sha256": "05305664c7fcaf949d7455c510ff96c2f03dcf7c90799d74a89012cf73db285d"
+        "snapshot": "2026-12-27T080956559118Z/api-pricing.json",
+        "sha256": "1957bc72395631aac57415ea9222ef71d86d3b6017088712007a15a8185afcca"
       },
       "condition": {
         "provider_route": "coreweave/nvfp4",
@@ -1398,8 +1397,8 @@
         "sha256": "56854a1d2146334cd677fd01bbe90f40c0eca9e3f32eb1d15e0a0ec79f5a411d"
       },
       "latest_snapshot_evidence": {
-        "snapshot": "2026-12-09T073131846871Z/api-pricing.json",
-        "sha256": "56854a1d2146334cd677fd01bbe90f40c0eca9e3f32eb1d15e0a0ec79f5a411d"
+        "snapshot": "2026-12-27T080956559118Z/api-pricing.json",
+        "sha256": "1957bc72395631aac57415ea9222ef71d86d3b6017088712007a15a8185afcca"
       },
       "condition": {
         "provider_route": "digitalocean",
@@ -1426,7 +1425,7 @@
       "tier": "OpenRouter / Together",
       "first_recorded": "2026-12-09",
       "last_price_change_observed": "2026-12-19",
-      "updated": "2026-12-19",
+      "updated": "2026-12-27",
       "rates": {
         "input_uncached": 0.5,
         "output": 1.5,
@@ -1477,6 +1476,17 @@
             "snapshot": "2026-12-19T080445984369Z/api-pricing.json",
             "sha256": "d5a053abfaa3225423e11aa50316a518f3663b7c0f84a6879d147c04afeec3a6"
           }
+        },
+        {
+          "observed": "2026-12-27",
+          "field": "tier_availability",
+          "old": "published endpoint (together/us)",
+          "new": "removed from OpenRouter endpoints API",
+          "note": "Applicability-condition change; recorded rates unchanged. The official OpenRouter endpoints API for reflection/beam-1.0-501b-a23b no longer lists any Together route, so the published rate card dropped this tier. The row is retained as history; the route cannot be selected for new calls. Remaining routes: CoreWeave, DigitalOcean. Nebius was previously retired 2026-12-25.",
+          "evidence": {
+            "snapshot": "2026-12-27T080956559118Z/api-pricing.json",
+            "sha256": "1957bc72395631aac57415ea9222ef71d86d3b6017088712007a15a8185afcca"
+          }
         }
       ],
       "first_recorded_evidence": {
@@ -1484,8 +1494,8 @@
         "sha256": "56854a1d2146334cd677fd01bbe90f40c0eca9e3f32eb1d15e0a0ec79f5a411d"
       },
       "latest_snapshot_evidence": {
-        "snapshot": "2026-12-19T080445984369Z/api-pricing.json",
-        "sha256": "d5a053abfaa3225423e11aa50316a518f3663b7c0f84a6879d147c04afeec3a6"
+        "snapshot": "2026-12-27T080956559118Z/api-pricing.json",
+        "sha256": "1957bc72395631aac57415ea9222ef71d86d3b6017088712007a15a8185afcca"
       },
       "condition": {
         "provider_route": "together/us",
@@ -1505,7 +1515,8 @@
       },
       "selection_rule": "Select actual serving provider per call. If unknown retain estimates for all four allowed providers, use maximum calculated total as conservative upper estimate, never listed headline price or cheapest provider. Cache-heavy calls can change which provider is most expensive. Recorded charges are separate.",
       "model_ref": "openrouter_beam/reflection/beam-1.0-501b-a23b",
-      "canonical_model_id": "reflection/beam-1.0-501b-a23b-20261016"
+      "canonical_model_id": "reflection/beam-1.0-501b-a23b-20261016",
+      "tier_status": "retired 2026-12-27: removed from OpenRouter endpoints API; row retained as history"
     },
     {
       "model": "inkling-2-small",
