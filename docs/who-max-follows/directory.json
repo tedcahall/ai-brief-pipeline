@@ -1,6 +1,6 @@
 {
   "title": "Who Max Follows",
-  "profile_snapshot_at": "2026-12-20T14:30:47.088254+00:00",
+  "profile_snapshot_at": "2026-12-27T14:30:49.198736+00:00",
   "accounts": [
     {
       "id": "61559439",
@@ -796,9 +796,21 @@
       "companies": [
         "Mistral AI"
       ],
-      "bio": "#1 in Sovereign AI",
+      "bio": "#1 in Sovereign AI - https://t.co/gDE7VlWdIp",
       "location": "Paris, France",
-      "entities": {}
+      "entities": {
+        "description": {
+          "urls": [
+            {
+              "display_url": "mistral.ai",
+              "end": 44,
+              "expanded_url": "http://mistral.ai",
+              "start": 21,
+              "url": "https://t.co/gDE7VlWdIp"
+            }
+          ]
+        }
+      }
     },
     {
       "id": "1995710751097659392",
@@ -1009,16 +1021,16 @@
       "companies": [
         "Moonshot AI"
       ],
-      "bio": "Built by Moonshot AI to empower everyone to be superhuman. \nPR: globalpr@moonshot.ai\nDC: https://t.co/wBsBTn6fmE",
+      "bio": "Seeking the optimal energy-to-intelligence solution.\nPR: globalpr@moonshot.ai\nDC: https://t.co/wBsBTn6fmE",
       "location": "",
       "entities": {
         "description": {
           "urls": [
             {
               "display_url": "discord.gg/9SY8CenBNh",
-              "end": 112,
+              "end": 105,
               "expanded_url": "https://discord.gg/9SY8CenBNh",
-              "start": 89,
+              "start": 82,
               "url": "https://t.co/wBsBTn6fmE"
             }
           ]
@@ -1105,12 +1117,10 @@
     },
     {
       "id": "1875078099538423808",
-      "handle": "MiniMax_AI",
+      "handle": "MiniMax__AI",
       "name": "MiniMax (official)",
       "name_unverified": false,
-      "companies": [
-        "MiniMax"
-      ],
+      "companies": [],
       "bio": "Code: @MiniMax_Code \nMiniMax Design: @Hailuo_AI\nAPI: https://t.co/fHRdSV73Hr\nM Plan: https://t.co/XfJWSyauda",
       "location": "San Francisco",
       "entities": {
@@ -1452,12 +1462,10 @@
     },
     {
       "id": "1670869422733393966",
-      "handle": "latentspacepod",
+      "handle": "LatentSpace",
       "name": "Latent.Space",
       "name_unverified": false,
-      "companies": [
-        "Latent Space"
-      ],
+      "companies": [],
       "bio": "AI Engineering podcast, newsletter & community. Technical news today you’ll use at work tomorrow. Business: business@latent.space · Tips: tips@latent.space",
       "location": "youtube.com/@latentspacepod",
       "entities": {
@@ -2215,7 +2223,7 @@
               "end": 23,
               "expanded_url": "https://www.langchain.com/",
               "start": 0,
-              "url": "https://t.co/Sh5ftHbph2"
+              "url": "https://t.co/Sh5ftHbX6A"
             }
           ]
         }
@@ -2251,42 +2259,35 @@
       "companies": [
         "StepFun"
       ],
-      "bio": "Scale-up possibilities for everyone.\nAPI Platform: https://t.co/XlaiCy4DGm\nHuggingFace: https://t.co/isMgbv7XSm\nDiscord: https://t.co/X2oz9DFqnB",
+      "bio": "Scale-up possibilities for everyone.\nHuggingFace: https://t.co/isMgbv7XSm\nDiscord: https://t.co/MihvlykcuL",
       "location": "",
       "entities": {
         "description": {
           "urls": [
             {
-              "display_url": "platform.stepfun.ai",
-              "end": 74,
-              "expanded_url": "https://platform.stepfun.ai/",
-              "start": 51,
-              "url": "https://t.co/XlaiCy4DGm"
-            },
-            {
               "display_url": "huggingface.co/stepfun-ai",
-              "end": 111,
+              "end": 73,
               "expanded_url": "http://huggingface.co/stepfun-ai",
-              "start": 88,
+              "start": 50,
               "url": "https://t.co/isMgbv7XSm"
             },
             {
-              "display_url": "discord.gg/F4EAbdD",
-              "end": 144,
-              "expanded_url": "http://discord.gg/F4EAbdD",
-              "start": 121,
-              "url": "https://t.co/X2oz9DFqnB"
+              "display_url": "discord.com/invite/F4EAbdD…",
+              "end": 106,
+              "expanded_url": "https://discord.com/invite/F4EAbdDzRu",
+              "start": 83,
+              "url": "https://t.co/MihvlykcuL"
             }
           ]
         },
         "url": {
           "urls": [
             {
-              "display_url": "stepfun.ai",
+              "display_url": "platform.stepfun.ai",
               "end": 23,
-              "expanded_url": "https://stepfun.ai",
+              "expanded_url": "https://platform.stepfun.ai/",
               "start": 0,
-              "url": "https://t.co/JmNt1O66oO"
+              "url": "https://t.co/XlaiCy4DGm"
             }
           ]
         }
@@ -2878,7 +2879,7 @@
       "companies": [
         "Anthropic"
       ],
-      "bio": "Research @AnthropicAI",
+      "bio": "Research @AnthropicAI, host of Inside Anthropic podcast",
       "location": "San Francisco",
       "entities": {
         "description": {
@@ -2895,9 +2896,9 @@
             {
               "display_url": "alexalbert.me",
               "end": 23,
-              "expanded_url": "https://alexalbert.me/",
+              "expanded_url": "https://alexalbert.me",
               "start": 0,
-              "url": "https://t.co/DJKa5PB8u1"
+              "url": "https://t.co/KNrYjT9wRI"
             }
           ]
         }
@@ -2961,35 +2962,35 @@
         "Cognition",
         "Temporal"
       ],
-      "bio": "achieve ambition with intentionality, intensity, integrity & insanity.\n\naffiliations:\n- @smol_ai\n- @cognition\n- @temporalio\n- @aidotengineer\n- @latentspacepod",
+      "bio": "achieve ambition with intentionality, intensity, integrity & insanity.\n\naffiliations:\n- @AIE\n- @smol_ai\n- @cognition\n- @temporalio\n- @latentspace",
       "location": "san francisco / singapore",
       "entities": {
         "description": {
           "mentions": [
             {
-              "end": 96,
+              "end": 92,
               "start": 88,
+              "username": "AIE"
+            },
+            {
+              "end": 103,
+              "start": 95,
               "username": "smol_ai"
             },
             {
-              "end": 109,
-              "start": 99,
+              "end": 116,
+              "start": 106,
               "username": "cognition"
             },
             {
-              "end": 123,
-              "start": 112,
+              "end": 130,
+              "start": 119,
               "username": "temporalio"
             },
             {
-              "end": 140,
-              "start": 126,
-              "username": "aidotengineer"
-            },
-            {
-              "end": 158,
-              "start": 143,
-              "username": "latentspacepod"
+              "end": 145,
+              "start": 133,
+              "username": "latentspace"
             }
           ]
         },
@@ -3309,15 +3310,20 @@
       "name": "Riley Brown",
       "name_unverified": false,
       "companies": [],
-      "bio": "YouTuber, Founder, Investor\nEmail: riley@rakugomedia.com\nBuilding @v2video",
+      "bio": "YouTuber, Founder, Investor\nEmail: riley@rakugomedia.com\nBuilding a tool @v2video\nBuilding a company @agentnative_",
       "location": "Brooklyn",
       "entities": {
         "description": {
           "mentions": [
             {
-              "end": 74,
-              "start": 66,
+              "end": 81,
+              "start": 73,
               "username": "v2video"
+            },
+            {
+              "end": 114,
+              "start": 101,
+              "username": "agentnative_"
             }
           ]
         },
@@ -3452,19 +3458,19 @@
     {
       "id": "1836078160653246464",
       "handle": "Hesamation",
-      "name": "ℏεsam",
+      "name": "hesam",
       "name_unverified": true,
       "companies": [],
-      "bio": "building ai agents or stuff with agents\n\nCrusaderBench: https://t.co/Ib0DkhWkEm",
+      "bio": "building ai agents or stuff with agents • CrusaderBench: https://t.co/Ib0DkhWkEm",
       "location": "the loss landscape",
       "entities": {
         "description": {
           "urls": [
             {
               "display_url": "crusbench.com",
-              "end": 79,
+              "end": 80,
               "expanded_url": "http://crusbench.com",
-              "start": 56,
+              "start": 57,
               "url": "https://t.co/Ib0DkhWkEm"
             }
           ]
@@ -4043,7 +4049,7 @@
       "name": "Danijar Hafner",
       "name_unverified": false,
       "companies": [],
-      "bio": "CEO of @EmboAI | Prev @GoogleDeepMind @UCBerkeley",
+      "bio": "CEO of @EmboAI | Building the humanoid brain\nPrev @GoogleDeepMind @UCBerkeley",
       "location": "SF",
       "entities": {
         "description": {
@@ -4054,13 +4060,13 @@
               "username": "EmboAI"
             },
             {
-              "end": 37,
-              "start": 22,
+              "end": 65,
+              "start": 50,
               "username": "GoogleDeepMind"
             },
             {
-              "end": 49,
-              "start": 38,
+              "end": 77,
+              "start": 66,
               "username": "UCBerkeley"
             }
           ]
