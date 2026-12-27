@@ -2174,14 +2174,52 @@
         "cache_write": "OpenRouter Meta endpoint publishes no cache-write rate."
       },
       "selection_rule": "OpenRouter Meta (meta) only for meta/muse-ember-1.1. Do not substitute other provider rates."
+    },
+    {
+      "model": "muse-glimmer-1-5",
+      "company": "Meta",
+      "tier": "OpenRouter / Inworld",
+      "rates": {
+        "input_uncached": 0.3,
+        "output": 1.2,
+        "cache_read": 0.04,
+        "cache_write_by_ttl": {}
+      },
+      "condition": {
+        "provider_route": "inworld/us"
+      },
+      "first_recorded": "2026-12-27",
+      "updated": "2026-12-27",
+      "last_price_change_observed": null,
+      "changes": [],
+      "first_recorded_evidence": {
+        "snapshot": "2026-12-27T125848837513Z/api-pricing.json",
+        "sha256": "86a0fa411563214632233005a9572858522b01dfed9de58f38242cfae69ad1e1"
+      },
+      "latest_snapshot_evidence": {
+        "snapshot": "2026-12-27T125848837513Z/api-pricing.json",
+        "sha256": "86a0fa411563214632233005a9572858522b01dfed9de58f38242cfae69ad1e1"
+      },
+      "source": {
+        "url": "https://openrouter.ai/api/v1/models/meta/muse-glimmer-1.5/endpoints",
+        "rate_unit_tokens": 1,
+        "snapshot": "sources/openrouter_muse_glimmer_1_5.json",
+        "retrieved_at": "2026-12-27T12:58:09.202507+00:00",
+        "snapshot_truncated": false
+      },
+      "model_ref": "openrouter_muse/meta/muse-glimmer-1.5",
+      "unsupported": {
+        "cache_write": "OpenRouter Inworld endpoint publishes no cache-write rate."
+      },
+      "selection_rule": "OpenRouter Inworld (inworld/us) only for meta/muse-glimmer-1.5. Do not substitute other provider rates."
     }
   ],
   "last_model_addition": {
-    "model": "muse-ember-1-1",
+    "model": "muse-glimmer-1-5",
     "company": "Meta",
     "evidence": {
-      "snapshot": "2026-12-27T125833859641Z/api-pricing.json",
-      "sha256": "4cb48cf9308d9b3a81ec401213f9c036ccf625af23a05ab10ff1b18452bb8407"
+      "snapshot": "2026-12-27T125848837513Z/api-pricing.json",
+      "sha256": "86a0fa411563214632233005a9572858522b01dfed9de58f38242cfae69ad1e1"
     },
     "note": "Targeted addition only; daily freshness unchanged."
   },

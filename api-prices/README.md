@@ -1,6 +1,6 @@
 # API Prices — Models in the AI Brief Comparison
 
-**Rate-card date: Sunday, December 27, 2026 · 35 models · All prices in US dollars per 1 million tokens.**
+**Rate-card date: Sunday, December 27, 2026 · 36 models · All prices in US dollars per 1 million tokens.**
 
 A readable reference to the saved API pricing used for our model comparisons. Prices describe token categories—not the cost of a finished briefing. For measured run costs, see [token-costs](../token-costs/).
 
@@ -64,6 +64,7 @@ Models are listed alphabetically by their full versioned report IDs. Each distin
 | [minimax-m3-1-flash](https://www.minimax.io/blog/minimax-m31f) | Direct flat | $0.15 | $0.6 | $0.015 | — | 2026-10-29 |
 | [minimax-m4](https://platform.minimax.io/docs/pricing/overview) | Standard | $0.80 | $3.10 | $0.05 | Not separately published | 2026-12-03 |
 | [muse-ember-1-1](https://openrouter.ai/api/v1/models/meta/muse-ember-1.1/endpoints) | OpenRouter / Meta | $0.07 | $0.35 | $0.002 | Not separately published | 2026-12-27 |
+| [muse-glimmer-1-5](https://openrouter.ai/api/v1/models/meta/muse-glimmer-1.5/endpoints) | OpenRouter / Inworld | $0.3 | $1.2 | $0.04 | Not separately published | 2026-12-27 |
 | [opus-5-5](https://platform.claude.com/docs/en/models/opus-5-5/overview) | Standard | $4 | $20 | $0.2 | $5 (5m); $8 (1h) | 2026-10-29 |
 | [opus-5-6](https://platform.claude.com/docs/en/about-claude/pricing.md) | Standard | $4 | $20 | $0.2 | $8 (1h); $5 (5m) | 2026-12-23 |
 | [qwen-3-8-max-0902](https://www.alibabacloud.com/help/en/model-studio/qwen3-8-max) | Singapore / International | $2 | $6 | $0.25 implicit; $0.17 explicit | $2.5 (explicit) | 2026-10-29 |
@@ -232,3 +233,13 @@ OpenRouter Meta (meta) only for meta/muse-ember-1.1. Do not substitute other pro
 
 - OpenRouter / Meta: {"provider_route": "meta"}
 - cache_write: OpenRouter Meta endpoint publishes no cache-write rate.
+
+
+### Meta / muse-glimmer-1-5
+
+Source: https://openrouter.ai/api/v1/models/meta/muse-glimmer-1.5/endpoints. Snapshot: `2026-12-27T125848837513Z/api-pricing.json`; SHA-256: `86a0fa411563214632233005a9572858522b01dfed9de58f38242cfae69ad1e1`. Targeted addition, not a full daily freshness check.
+
+OpenRouter Inworld (inworld/us) only for meta/muse-glimmer-1.5. Do not substitute other provider rates.
+
+- OpenRouter / Inworld: {"provider_route": "inworld/us"}
+- cache_write: OpenRouter Inworld endpoint publishes no cache-write rate.
