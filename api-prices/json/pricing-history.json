@@ -2136,14 +2136,52 @@
         "cache_write": "Neither OpenRouter endpoint publishes a cache-write rate."
       },
       "selection_rule": "Tencent FP8 only on openrouter_hy. Discount already included. Do not use DeepInfra rates."
+    },
+    {
+      "model": "muse-ember-1-1",
+      "company": "Meta",
+      "tier": "OpenRouter / Meta",
+      "rates": {
+        "input_uncached": 0.07,
+        "output": 0.35,
+        "cache_read": 0.002,
+        "cache_write_by_ttl": {}
+      },
+      "condition": {
+        "provider_route": "meta"
+      },
+      "first_recorded": "2026-12-27",
+      "updated": "2026-12-27",
+      "last_price_change_observed": null,
+      "changes": [],
+      "first_recorded_evidence": {
+        "snapshot": "2026-12-27T125833859641Z/api-pricing.json",
+        "sha256": "4cb48cf9308d9b3a81ec401213f9c036ccf625af23a05ab10ff1b18452bb8407"
+      },
+      "latest_snapshot_evidence": {
+        "snapshot": "2026-12-27T125833859641Z/api-pricing.json",
+        "sha256": "4cb48cf9308d9b3a81ec401213f9c036ccf625af23a05ab10ff1b18452bb8407"
+      },
+      "source": {
+        "url": "https://openrouter.ai/api/v1/models/meta/muse-ember-1.1/endpoints",
+        "rate_unit_tokens": 1,
+        "snapshot": "sources/openrouter_muse_ember_1_1.json",
+        "retrieved_at": "2026-12-27T12:58:09.110289+00:00",
+        "snapshot_truncated": false
+      },
+      "model_ref": "openrouter_muse/meta/muse-ember-1.1",
+      "unsupported": {
+        "cache_write": "OpenRouter Meta endpoint publishes no cache-write rate."
+      },
+      "selection_rule": "OpenRouter Meta (meta) only for meta/muse-ember-1.1. Do not substitute other provider rates."
     }
   ],
   "last_model_addition": {
-    "model": "hy-4-1-flash",
-    "company": "Tencent",
+    "model": "muse-ember-1-1",
+    "company": "Meta",
     "evidence": {
-      "snapshot": "2026-12-24T102929280591Z/api-pricing.json",
-      "sha256": "0f6ee7deeb18790ef78671c6e269a4bc76170dca4ab67c73332f6a19952d72a1"
+      "snapshot": "2026-12-27T125833859641Z/api-pricing.json",
+      "sha256": "4cb48cf9308d9b3a81ec401213f9c036ccf625af23a05ab10ff1b18452bb8407"
     },
     "note": "Targeted addition only; daily freshness unchanged."
   },

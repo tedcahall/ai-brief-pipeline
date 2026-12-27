@@ -63,6 +63,7 @@ Models are listed alphabetically by their full versioned report IDs. Each distin
 | [kimi-k3-1-pro](https://www.kimi.ai/resources/kimi-k3-1-pro-pricing) | Standard flat | $2 | $10 | $0.2 | $2 (5m); $4 (1h) | 2026-10-29 |
 | [minimax-m3-1-flash](https://www.minimax.io/blog/minimax-m31f) | Direct flat | $0.15 | $0.6 | $0.015 | — | 2026-10-29 |
 | [minimax-m4](https://platform.minimax.io/docs/pricing/overview) | Standard | $0.80 | $3.10 | $0.05 | Not separately published | 2026-12-03 |
+| [muse-ember-1-1](https://openrouter.ai/api/v1/models/meta/muse-ember-1.1/endpoints) | OpenRouter / Meta | $0.07 | $0.35 | $0.002 | Not separately published | 2026-12-27 |
 | [opus-5-5](https://platform.claude.com/docs/en/models/opus-5-5/overview) | Standard | $4 | $20 | $0.2 | $5 (5m); $8 (1h) | 2026-10-29 |
 | [opus-5-6](https://platform.claude.com/docs/en/about-claude/pricing.md) | Standard | $4 | $20 | $0.2 | $8 (1h); $5 (5m) | 2026-12-23 |
 | [qwen-3-8-max-0902](https://www.alibabacloud.com/help/en/model-studio/qwen3-8-max) | Singapore / International | $2 | $6 | $0.25 implicit; $0.17 explicit | $2.5 (explicit) | 2026-10-29 |
@@ -221,3 +222,13 @@ Tencent FP8 only on openrouter_hy. Discount already included. Do not use DeepInf
 
 - Tencent FP8 (50% off): {"provider_route": "tencent/fp8"}
 - cache_write: Neither OpenRouter endpoint publishes a cache-write rate.
+
+
+### Meta / muse-ember-1-1
+
+Source: https://openrouter.ai/api/v1/models/meta/muse-ember-1.1/endpoints. Snapshot: `2026-12-27T125833859641Z/api-pricing.json`; SHA-256: `4cb48cf9308d9b3a81ec401213f9c036ccf625af23a05ab10ff1b18452bb8407`. Targeted addition, not a full daily freshness check.
+
+OpenRouter Meta (meta) only for meta/muse-ember-1.1. Do not substitute other provider rates.
+
+- OpenRouter / Meta: {"provider_route": "meta"}
+- cache_write: OpenRouter Meta endpoint publishes no cache-write rate.
