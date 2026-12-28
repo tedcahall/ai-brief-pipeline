@@ -1,0 +1,1993 @@
+{
+  "source": "/home/openclaw/.openclaw/workspace/briefs/model-tests/2026-12-28/usage-audit-ken/usage-and-cost.json",
+  "source_sha256": "b839bddd55131ef1134836c2820df0232461114773955cf8baa343b57f160d34",
+  "selected": [
+    {
+      "display_name": "gemini-4-neon",
+      "job": "Gemini 4 Neon",
+      "job_id": "444fd909-312d-4c6f-bd50-985f5356acb3",
+      "slug": "gemini-4-neon",
+      "role": "comparison",
+      "run_at": "2026-12-28T08:33:45-05:00",
+      "duration_s": 405,
+      "status": "ok",
+      "completion_status": "succeeded",
+      "session_id": "92c1b8fb-e0b7-4fbe-9a42-e3948c54afd1",
+      "provider": "google",
+      "model": "gemini-4-neon",
+      "route": "google",
+      "billing": "unknown",
+      "source": "openclaw-agent.sqlite transcript_events (per assistant message)",
+      "api_calls": 23,
+      "usage": {
+        "input_uncached": 156262,
+        "output": 44103,
+        "cache_read": 1978798,
+        "cache_write": 0
+      },
+      "reasoning_tokens": null,
+      "cron_usage": {
+        "input_uncached": 156262,
+        "output": 44103,
+        "cache_read": 1978798,
+        "cache_write": 0
+      },
+      "cron_usage_check": "exact",
+      "model_ref": "google/gemini-4-neon",
+      "pricing_key": "gemini-4-neon",
+      "pricing_source_url": "https://aistudio.google.com/docs/pricing",
+      "api_equivalent_usd": 1.4272,
+      "api_equivalent_range_usd": null,
+      "tiers_used": {
+        "Standard": 23
+      },
+      "openrouter_billed_usd": null,
+      "openrouter_billed_calls": null,
+      "gaps": [],
+      "model_ref_source": "run.json expected_model",
+      "pricing_match": {
+        "identity": "gemini-4-neon",
+        "method": "route-independent-model-id",
+        "status": "matched",
+        "candidates": [
+          "gemini-4-neon"
+        ],
+        "key": "gemini-4-neon"
+      }
+    },
+    {
+      "display_name": "gemini-helium",
+      "job": "Gemini Helium",
+      "job_id": "ce426433-fc53-4419-a480-376188ba7141",
+      "slug": "gemini-helium",
+      "role": "comparison",
+      "run_at": "2026-12-28T09:01:57-05:00",
+      "duration_s": 406,
+      "status": "ok",
+      "completion_status": "succeeded",
+      "session_id": "9426b357-9f69-4e90-8ca1-d7c2e726a81b",
+      "provider": "google",
+      "model": "gemini-helium",
+      "route": "google",
+      "billing": "unknown",
+      "source": "openclaw-agent.sqlite transcript_events (per assistant message)",
+      "api_calls": 30,
+      "usage": {
+        "input_uncached": 473845,
+        "output": 57738,
+        "cache_read": 2837642,
+        "cache_write": 0
+      },
+      "reasoning_tokens": null,
+      "cron_usage": {
+        "input_uncached": 473845,
+        "output": 57738,
+        "cache_read": 2837642,
+        "cache_write": 0
+      },
+      "cron_usage_check": "exact",
+      "model_ref": "google/gemini-helium",
+      "pricing_key": "gemini-helium",
+      "pricing_source_url": "https://aistudio.google.com/docs/pricing",
+      "api_equivalent_usd": null,
+      "api_equivalent_range_usd": {
+        "low": 0.6783,
+        "high": 2.4419
+      },
+      "tiers_used": {
+        "Standard": 30,
+        "Batch": 30,
+        "Flex": 30,
+        "Priority": 30
+      },
+      "openrouter_billed_usd": null,
+      "openrouter_billed_calls": null,
+      "gaps": [
+        "tier not determinable from usage (Standard / Batch / Flex / Priority)"
+      ],
+      "model_ref_source": "run.json expected_model",
+      "pricing_match": {
+        "identity": "gemini-helium",
+        "method": "route-independent-model-id",
+        "status": "matched",
+        "candidates": [
+          "gemini-helium"
+        ],
+        "key": "gemini-helium"
+      }
+    },
+    {
+      "display_name": "muse-ember-1-1",
+      "job": "Muse Ember 1.1",
+      "job_id": "258212b1-7266-4b6b-880d-22e225e3f0d6",
+      "slug": "muse-ember-1-1",
+      "role": "comparison",
+      "run_at": "2026-12-28T09:25:18-05:00",
+      "duration_s": 127,
+      "status": "ok",
+      "completion_status": "succeeded",
+      "session_id": "8d00ebef-caa9-4a46-a44d-b8ef084ee261",
+      "provider": "openrouter_muse",
+      "model": "meta/muse-ember-1.1",
+      "route": "openrouter",
+      "billing": "billed",
+      "source": "openclaw-agent.sqlite transcript_events (per assistant message)",
+      "api_calls": 37,
+      "usage": {
+        "input_uncached": 124675,
+        "output": 20733,
+        "cache_read": 2897616,
+        "cache_write": 0
+      },
+      "reasoning_tokens": 4965,
+      "cron_usage": {
+        "input_uncached": 124675,
+        "output": 20733,
+        "cache_read": 2897616,
+        "cache_write": 0
+      },
+      "cron_usage_check": "exact",
+      "model_ref": "openrouter_muse/meta/muse-ember-1.1",
+      "pricing_key": "muse-ember-1-1",
+      "pricing_source_url": "https://openrouter.ai/api/v1/models/meta/muse-ember-1.1/endpoints",
+      "api_equivalent_usd": 0.0218,
+      "api_equivalent_range_usd": null,
+      "tiers_used": {
+        "OpenRouter / Meta": 37
+      },
+      "openrouter_billed_usd": 0.0218,
+      "openrouter_billed_calls": "37/37",
+      "gaps": [],
+      "model_ref_source": "run.json expected_model",
+      "pricing_match": {
+        "identity": "muse-ember-1.1",
+        "method": "route-independent-model-id",
+        "status": "matched",
+        "candidates": [
+          "muse-ember-1-1"
+        ],
+        "key": "muse-ember-1-1"
+      }
+    },
+    {
+      "display_name": "opus-5-5",
+      "job": "Opus 5.5 subscription",
+      "job_id": "bc4c73fb-6e62-4180-9d07-eb7609565f2c",
+      "slug": "opus-5-5",
+      "role": "comparison",
+      "run_at": "2026-12-28T07:43:04-05:00",
+      "duration_s": 298,
+      "status": "ok",
+      "completion_status": "succeeded",
+      "session_id": "41d23105-e3c6-481b-81c8-b15ed85497a6",
+      "provider": "anthropic",
+      "model": "claude-opus-5-5",
+      "route": "claude-code",
+      "billing": "subscription",
+      "source": "Claude Code log ~/.claude/projects/-home-openclaw--openclaw-workspace/cce3c5a9-00c3-4cc1-8711-ec3ddc95e5ec.jsonl (deduped by message id, run window)",
+      "api_calls": 43,
+      "usage": {
+        "input_uncached": 92,
+        "output": 31385,
+        "cache_read": 5502577,
+        "cache_write": 195040
+      },
+      "reasoning_tokens": null,
+      "cron_usage": {
+        "input_uncached": 2,
+        "output": 1064,
+        "cache_read": 194379,
+        "cache_write": 661
+      },
+      "cron_usage_check": null,
+      "model_ref": "anthropic/claude-opus-5-5",
+      "pricing_key": "claude-opus-5-5",
+      "pricing_source_url": "https://platform.claude.com/docs/en/models/opus-5-5/overview",
+      "api_equivalent_usd": 3.2889,
+      "api_equivalent_range_usd": null,
+      "tiers_used": {
+        "Standard": 43
+      },
+      "openrouter_billed_usd": null,
+      "openrouter_billed_calls": null,
+      "gaps": [],
+      "model_ref_source": "run.json expected_model",
+      "cron_usage_note": "cron/OpenClaw record carries only the last API call per claude-cli turn",
+      "cache_write_by_ttl": {
+        "5m": 0,
+        "1h": 195040
+      },
+      "pricing_match": {
+        "identity": "claude-opus-5-5",
+        "method": "route-independent-model-id",
+        "status": "matched",
+        "candidates": [
+          "claude-opus-5-5"
+        ],
+        "key": "claude-opus-5-5"
+      }
+    },
+    {
+      "display_name": "qwen-4-max",
+      "job": "Qwen4 Max",
+      "job_id": "8a7b3d20-ffb0-49ca-acef-257e4614f05e",
+      "slug": "qwen-4-max",
+      "role": "comparison",
+      "run_at": "2026-12-28T08:19:59-05:00",
+      "duration_s": 816,
+      "status": "ok",
+      "completion_status": "succeeded",
+      "session_id": "241b96fb-9d0f-4022-9781-b29ab6fcd2b9",
+      "provider": "openrouter_qwenmax",
+      "model": "qwen/qwen4-max",
+      "route": "openrouter",
+      "billing": "billed",
+      "source": "openclaw-agent.sqlite transcript_events (per assistant message)",
+      "api_calls": 42,
+      "usage": {
+        "input_uncached": 217802,
+        "output": 70582,
+        "cache_read": 5479680,
+        "cache_write": 0
+      },
+      "reasoning_tokens": 45172,
+      "cron_usage": {
+        "input_uncached": 217802,
+        "output": 70582,
+        "cache_read": 5479680,
+        "cache_write": 0
+      },
+      "cron_usage_check": "exact",
+      "model_ref": "openrouter_qwenmax/qwen/qwen4-max",
+      "pricing_key": "qwen4-max",
+      "pricing_source_url": "https://openrouter.ai/api/v1/models/qwen/qwen4-max/endpoints",
+      "api_equivalent_usd": 1.0025,
+      "api_equivalent_range_usd": null,
+      "tiers_used": {
+        "OpenRouter / Alibaba": 42
+      },
+      "openrouter_billed_usd": 1.0025,
+      "openrouter_billed_calls": "42/42",
+      "gaps": [],
+      "model_ref_source": "run.json expected_model",
+      "pricing_match": {
+        "identity": "qwen4-max",
+        "method": "route-independent-model-id",
+        "status": "matched",
+        "candidates": [
+          "qwen4-max"
+        ],
+        "key": "qwen4-max"
+      }
+    },
+    {
+      "display_name": "glm-5-4",
+      "job": "GLM-5.4",
+      "job_id": "a4612b77-67ce-421e-986d-b495ed39d511",
+      "slug": null,
+      "role": "extra (not the run.json run)",
+      "run_at": "2026-12-28T08:40:58-05:00",
+      "duration_s": 253,
+      "status": "ok",
+      "completion_status": "succeeded",
+      "session_id": "00fc0cd3-29b9-4ea7-a30c-7c956ac55099",
+      "provider": "openrouter_eich",
+      "model": "z-ai/glm-5.4",
+      "route": "openrouter",
+      "billing": "billed",
+      "source": "openclaw-agent.sqlite transcript_events (per assistant message)",
+      "api_calls": 33,
+      "usage": {
+        "input_uncached": 136534,
+        "output": 22017,
+        "cache_read": 3564608,
+        "cache_write": 0
+      },
+      "reasoning_tokens": 5380,
+      "cron_usage": {
+        "input_uncached": 136534,
+        "output": 22017,
+        "cache_read": 3564608,
+        "cache_write": 0
+      },
+      "cron_usage_check": "exact",
+      "model_ref": "openrouter_eich/z-ai/glm-5.4@openrouter_eich:manual",
+      "pricing_key": "glm-5-4",
+      "pricing_source_url": "https://openrouter.ai/api/v1/models/z-ai/glm-5.4/endpoints",
+      "api_equivalent_usd": 1.2148,
+      "api_equivalent_range_usd": null,
+      "tiers_used": {
+        "OpenRouter / Z.AI": 33
+      },
+      "openrouter_billed_usd": 1.0326,
+      "openrouter_billed_calls": "33/33",
+      "gaps": [],
+      "model_ref_source": "cron job payload model",
+      "pricing_match": {
+        "identity": "glm-5.4",
+        "method": "route-independent-model-id",
+        "status": "matched",
+        "candidates": [
+          "glm-5-4"
+        ],
+        "key": "glm-5-4"
+      }
+    },
+    {
+      "display_name": "minimax-m4",
+      "job": "MiniMax M4",
+      "job_id": "82e67d23-7e88-437b-acff-ed2166d3a490",
+      "slug": "minimax-m4",
+      "role": "comparison",
+      "run_at": "2026-12-28T09:16:33-05:00",
+      "duration_s": 549,
+      "status": "ok",
+      "completion_status": "succeeded",
+      "session_id": "2bbff4a6-5e85-4cfc-8eed-0cf3d74b6395",
+      "provider": "openrouter_mini",
+      "model": "minimax/minimax-m4",
+      "route": "openrouter",
+      "billing": "billed",
+      "source": "openclaw-agent.sqlite transcript_events (per assistant message)",
+      "api_calls": 66,
+      "usage": {
+        "input_uncached": 160039,
+        "output": 40246,
+        "cache_read": 8455568,
+        "cache_write": 0
+      },
+      "reasoning_tokens": 19818,
+      "cron_usage": {
+        "input_uncached": 160039,
+        "output": 40246,
+        "cache_read": 8455568,
+        "cache_write": 0
+      },
+      "cron_usage_check": "exact",
+      "model_ref": "openrouter_mini/minimax/minimax-m4",
+      "pricing_key": "minimax-m4",
+      "pricing_source_url": "https://platform.minimax.io/docs/pricing/overview",
+      "api_equivalent_usd": 0.6756,
+      "api_equivalent_range_usd": null,
+      "tiers_used": {
+        "Standard": 66
+      },
+      "openrouter_billed_usd": 0.6756,
+      "openrouter_billed_calls": "65/66",
+      "gaps": [],
+      "model_ref_source": "run.json expected_model",
+      "pricing_match": {
+        "identity": "minimax-m4",
+        "method": "route-independent-model-id",
+        "status": "matched",
+        "candidates": [
+          "minimax-m4"
+        ],
+        "key": "minimax-m4"
+      }
+    },
+    {
+      "display_name": "fable-5-2",
+      "job": "Fable 5.2 subscription",
+      "job_id": "e330975c-8981-468b-8f72-cf103f2cff09",
+      "slug": "fable-5-2",
+      "role": "comparison",
+      "run_at": "2026-12-28T07:36:06-05:00",
+      "duration_s": 389,
+      "status": "ok",
+      "completion_status": "succeeded",
+      "session_id": "6874c1ea-fe54-421a-a78d-04eae22d6db5",
+      "provider": "anthropic",
+      "model": "claude-fable-5-2",
+      "route": "claude-code",
+      "billing": "subscription",
+      "source": "Claude Code log ~/.claude/projects/-home-openclaw--openclaw-workspace/614bd3cb-07f4-4874-a47d-05888ce54bcc.jsonl (deduped by message id, run window)",
+      "api_calls": 28,
+      "usage": {
+        "input_uncached": 60,
+        "output": 35828,
+        "cache_read": 3705154,
+        "cache_write": 220078
+      },
+      "reasoning_tokens": null,
+      "cron_usage": {
+        "input_uncached": 2,
+        "output": 1238,
+        "cache_read": 216216,
+        "cache_write": 3862
+      },
+      "cron_usage_check": null,
+      "model_ref": "anthropic/claude-fable-5-2",
+      "pricing_key": "claude-fable-5-2",
+      "pricing_source_url": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "api_equivalent_usd": 5.6959,
+      "api_equivalent_range_usd": null,
+      "tiers_used": {
+        "Standard": 28
+      },
+      "openrouter_billed_usd": null,
+      "openrouter_billed_calls": null,
+      "gaps": [],
+      "model_ref_source": "run.json expected_model",
+      "cron_usage_note": "cron/OpenClaw record carries only the last API call per claude-cli turn",
+      "cache_write_by_ttl": {
+        "5m": 0,
+        "1h": 220078
+      },
+      "pricing_match": {
+        "identity": "claude-fable-5-2",
+        "method": "route-independent-model-id",
+        "status": "matched",
+        "candidates": [
+          "claude-fable-5-2"
+        ],
+        "key": "claude-fable-5-2"
+      }
+    },
+    {
+      "display_name": "sonnet-5-6",
+      "job": "Sonnet 5.6",
+      "job_id": "05474eb2-fd79-4a7b-b713-c2d2cf13f9c6",
+      "slug": "sonnet-5-6",
+      "role": "comparison",
+      "run_at": "2026-12-28T09:32:29-05:00",
+      "duration_s": 168,
+      "status": "ok",
+      "completion_status": "succeeded",
+      "session_id": "9517d2a5-3a34-4a73-9a4b-b9c5d022deaa",
+      "provider": "anthropic",
+      "model": "claude-sonnet-5-6",
+      "route": "claude-code",
+      "billing": "subscription",
+      "source": "Claude Code log ~/.claude/projects/-home-openclaw--openclaw-workspace/b78de1a9-ad31-4cce-9c2f-03a02a0ee3d6.jsonl (deduped by message id, run window)",
+      "api_calls": 20,
+      "usage": {
+        "input_uncached": 44,
+        "output": 23083,
+        "cache_read": 2332290,
+        "cache_write": 180509
+      },
+      "reasoning_tokens": null,
+      "cron_usage": {
+        "input_uncached": 2,
+        "output": 899,
+        "cache_read": 177499,
+        "cache_write": 3010
+      },
+      "cron_usage_check": null,
+      "model_ref": "anthropic/claude-sonnet-5-6",
+      "pricing_key": "claude-sonnet-5-6",
+      "pricing_source_url": "https://platform.claude.com/docs/en/about-claude/pricing.md",
+      "api_equivalent_usd": 1.1862,
+      "api_equivalent_range_usd": null,
+      "tiers_used": {
+        "Standard": 20
+      },
+      "openrouter_billed_usd": null,
+      "openrouter_billed_calls": null,
+      "gaps": [],
+      "model_ref_source": "run.json expected_model",
+      "cron_usage_note": "cron/OpenClaw record carries only the last API call per claude-cli turn",
+      "cache_write_by_ttl": {
+        "5m": 0,
+        "1h": 180509
+      },
+      "pricing_match": {
+        "identity": "claude-sonnet-5-6",
+        "method": "route-independent-model-id",
+        "status": "matched",
+        "candidates": [
+          "claude-sonnet-5-6"
+        ],
+        "key": "claude-sonnet-5-6"
+      }
+    },
+    {
+      "display_name": "deepseek-v4-1-flash-1214",
+      "job": "DeepSeek v4.1 Flash 1214",
+      "job_id": "4ef8de30-4990-4434-883b-247b7dac538d",
+      "slug": "deepseek-v4-1-flash-1214",
+      "role": "comparison",
+      "run_at": "2026-12-28T08:36:49-05:00",
+      "duration_s": 466,
+      "status": "ok",
+      "completion_status": "succeeded",
+      "session_id": "4765d9bf-adbb-4a9c-ac86-24e8e2382518",
+      "provider": "openrouter_flash",
+      "model": "deepseek/deepseek-v4.1-flash-1214",
+      "route": "openrouter",
+      "billing": "billed",
+      "source": "openclaw-agent.sqlite transcript_events (per assistant message)",
+      "api_calls": 60,
+      "usage": {
+        "input_uncached": 143600,
+        "output": 47777,
+        "cache_read": 7426560,
+        "cache_write": 0
+      },
+      "reasoning_tokens": 23802,
+      "cron_usage": {
+        "input_uncached": 143600,
+        "output": 47777,
+        "cache_read": 7426560,
+        "cache_write": 0
+      },
+      "cron_usage_check": "exact",
+      "model_ref": "openrouter_flash/deepseek/deepseek-v4.1-flash-1214",
+      "pricing_key": null,
+      "pricing_source_url": null,
+      "api_equivalent_usd": null,
+      "api_equivalent_range_usd": null,
+      "tiers_used": {},
+      "openrouter_billed_usd": 0.0725,
+      "openrouter_billed_calls": "60/60",
+      "gaps": [
+        "no unique route-independent pricing identity for openrouter_flash/deepseek/deepseek-v4.1-flash-1214"
+      ],
+      "model_ref_source": "run.json expected_model",
+      "pricing_match": {
+        "identity": "deepseek-v4.1-flash-1214",
+        "method": "route-independent-model-id",
+        "status": "unknown",
+        "candidates": [],
+        "key": null
+      }
+    },
+    {
+      "display_name": "glm-5-3",
+      "job": "GLM-5.3",
+      "job_id": "f7bfaf98-68ff-4c37-924d-8ee4e6ff8d12",
+      "slug": "glm-5-3",
+      "role": "comparison",
+      "run_at": "2026-12-28T07:50:15-05:00",
+      "duration_s": 252,
+      "status": "ok",
+      "completion_status": "succeeded",
+      "session_id": "a7284342-dc59-4ded-ab82-26ce71e823dd",
+      "provider": "openrouter_eich",
+      "model": "z-ai/glm-5.3",
+      "route": "openrouter",
+      "billing": "billed",
+      "source": "openclaw-agent.sqlite transcript_events (per assistant message)",
+      "api_calls": 52,
+      "usage": {
+        "input_uncached": 96370,
+        "output": 21760,
+        "cache_read": 3245307,
+        "cache_write": 0
+      },
+      "reasoning_tokens": 5961,
+      "cron_usage": {
+        "input_uncached": 96370,
+        "output": 21760,
+        "cache_read": 3245307,
+        "cache_write": 0
+      },
+      "cron_usage_check": "exact",
+      "model_ref": "openrouter_eich/z-ai/glm-5.3",
+      "pricing_key": "glm-5.3",
+      "pricing_source_url": "https://docs.z.ai/guides/overview/pricing",
+      "api_equivalent_usd": 1.0744,
+      "api_equivalent_range_usd": null,
+      "tiers_used": {
+        "Z.AI direct": 52
+      },
+      "openrouter_billed_usd": 0.2686,
+      "openrouter_billed_calls": "52/52",
+      "gaps": [],
+      "model_ref_source": "run.json expected_model",
+      "pricing_match": {
+        "identity": "glm-5.3",
+        "method": "route-independent-model-id",
+        "status": "matched",
+        "candidates": [
+          "glm-5.3"
+        ],
+        "key": "glm-5.3"
+      }
+    },
+    {
+      "display_name": "inkling-2-small",
+      "job": "Inkling 2 Small",
+      "job_id": "bdb55acc-1da1-42a8-80ef-47f5ecf32060",
+      "slug": "inkling-2-small",
+      "role": "comparison",
+      "run_at": "2026-12-28T08:54:24-05:00",
+      "duration_s": 180,
+      "status": "ok",
+      "completion_status": "succeeded",
+      "session_id": "711d8576-ce10-4080-ba59-884db4b9fcd9",
+      "provider": "openrouter_inkling",
+      "model": "thinkingmachines/inkling-2-small",
+      "route": "openrouter",
+      "billing": "billed",
+      "source": "openclaw-agent.sqlite transcript_events (per assistant message)",
+      "api_calls": 59,
+      "usage": {
+        "input_uncached": 196345,
+        "output": 30181,
+        "cache_read": 4288000,
+        "cache_write": 0
+      },
+      "reasoning_tokens": 9295,
+      "cron_usage": {
+        "input_uncached": 196345,
+        "output": 30181,
+        "cache_read": 4288000,
+        "cache_write": 0
+      },
+      "cron_usage_check": "exact",
+      "model_ref": "openrouter_inkling/thinkingmachines/inkling-2-small",
+      "pricing_key": "inkling-2-small",
+      "pricing_source_url": "https://openrouter.ai/api/v1/models/thinkingmachines/inkling-2-small/endpoints",
+      "api_equivalent_usd": null,
+      "api_equivalent_range_usd": {
+        "low": 0.0895,
+        "high": 0.2177
+      },
+      "tiers_used": {
+        "OpenRouter / Cloudflare": 59,
+        "OpenRouter / Fireworks": 59,
+        "OpenRouter / Together": 59
+      },
+      "openrouter_billed_usd": 0.2177,
+      "openrouter_billed_calls": "59/59",
+      "gaps": [
+        "tier not determinable from usage (OpenRouter / Cloudflare / OpenRouter / Fireworks / OpenRouter / Together)"
+      ],
+      "model_ref_source": "run.json expected_model",
+      "pricing_match": {
+        "identity": "inkling-2-small",
+        "method": "route-independent-model-id",
+        "status": "matched",
+        "candidates": [
+          "inkling-2-small"
+        ],
+        "key": "inkling-2-small"
+      }
+    },
+    {
+      "display_name": "gemini-4-carbon",
+      "job": "Gemini 4 Carbon",
+      "job_id": "cb24593a-c995-4e60-870d-9473306844cf",
+      "slug": "gemini-4-carbon",
+      "role": "comparison",
+      "run_at": "2026-12-28T07:54:46-05:00",
+      "duration_s": 1489,
+      "status": "ok",
+      "completion_status": "succeeded",
+      "session_id": "74124262-102b-4ba3-b31f-dadbbf1f716b",
+      "provider": "google",
+      "model": "gemini-4-carbon",
+      "route": "google",
+      "billing": "unknown",
+      "source": "openclaw-agent.sqlite transcript_events (per assistant message)",
+      "api_calls": 39,
+      "usage": {
+        "input_uncached": 289636,
+        "output": 94446,
+        "cache_read": 6444049,
+        "cache_write": 0
+      },
+      "reasoning_tokens": null,
+      "cron_usage": {
+        "input_uncached": 289636,
+        "output": 94446,
+        "cache_read": 6444049,
+        "cache_write": 0
+      },
+      "cron_usage_check": "exact",
+      "model_ref": "google/gemini-4-carbon",
+      "pricing_key": "gemini-4-carbon",
+      "pricing_source_url": "https://aistudio.google.com/docs/pricing",
+      "api_equivalent_usd": null,
+      "api_equivalent_range_usd": {
+        "low": 4.3363,
+        "high": 4.3363
+      },
+      "tiers_used": {
+        "Standard": 39
+      },
+      "openrouter_billed_usd": null,
+      "openrouter_billed_calls": null,
+      "gaps": [
+        "tier not determinable from usage (Standard)"
+      ],
+      "model_ref_source": "run.json expected_model",
+      "pricing_match": {
+        "identity": "gemini-4-carbon",
+        "method": "route-independent-model-id",
+        "status": "matched",
+        "candidates": [
+          "gemini-4-carbon"
+        ],
+        "key": "gemini-4-carbon"
+      }
+    },
+    {
+      "display_name": "gemini-4-hydrogen",
+      "job": "Gemini 4 Hydrogen",
+      "job_id": "2ef418fd-1d9c-4af4-87b5-dc79db9aa288",
+      "slug": "gemini-4-hydrogen",
+      "role": "comparison",
+      "run_at": "2026-12-28T09:09:09-05:00",
+      "duration_s": 393,
+      "status": "ok",
+      "completion_status": "succeeded",
+      "session_id": "b0636a34-d05b-46b3-9351-5a1224fd704f",
+      "provider": "google",
+      "model": "gemini-4-hydrogen",
+      "route": "google",
+      "billing": "unknown",
+      "source": "openclaw-agent.sqlite transcript_events (per assistant message)",
+      "api_calls": 41,
+      "usage": {
+        "input_uncached": 272224,
+        "output": 61644,
+        "cache_read": 5839298,
+        "cache_write": 0
+      },
+      "reasoning_tokens": null,
+      "cron_usage": {
+        "input_uncached": 272224,
+        "output": 61644,
+        "cache_read": 5839298,
+        "cache_write": 0
+      },
+      "cron_usage_check": "exact",
+      "model_ref": "google/gemini-4-hydrogen",
+      "pricing_key": "gemini-4-hydrogen",
+      "pricing_source_url": "https://aistudio.google.com/docs/pricing",
+      "api_equivalent_usd": 1.3086,
+      "api_equivalent_range_usd": null,
+      "tiers_used": {
+        "Standard": 41
+      },
+      "openrouter_billed_usd": null,
+      "openrouter_billed_calls": null,
+      "gaps": [],
+      "model_ref_source": "cron job payload model",
+      "pricing_match": {
+        "identity": "gemini-4-hydrogen",
+        "method": "route-independent-model-id",
+        "status": "matched",
+        "candidates": [
+          "gemini-4-hydrogen"
+        ],
+        "key": "gemini-4-hydrogen"
+      }
+    },
+    {
+      "display_name": "haiku-5-5",
+      "job": "Haiku 5.5 subscription",
+      "job_id": "6f6bfc80-fd47-42d8-b094-f2ed8ec61d8c",
+      "slug": "haiku-5-5",
+      "role": "comparison",
+      "run_at": "2026-12-28T09:28:35-05:00",
+      "duration_s": 368,
+      "status": "ok",
+      "completion_status": "succeeded",
+      "session_id": "33d007fa-a8b5-441a-b7cf-7cf65539c8b8",
+      "provider": "anthropic",
+      "model": "claude-haiku-5-5",
+      "route": "claude-code",
+      "billing": "subscription",
+      "source": "Claude Code log ~/.claude/projects/-home-openclaw--openclaw-workspace/51e3f977-30d9-4b95-ac84-bd6ea8a30bc0.jsonl (deduped by message id, run window)",
+      "api_calls": 43,
+      "usage": {
+        "input_uncached": 86,
+        "output": 53970,
+        "cache_read": 2790689,
+        "cache_write": 186384
+      },
+      "reasoning_tokens": null,
+      "cron_usage": {
+        "input_uncached": 2,
+        "output": 839,
+        "cache_read": 87649,
+        "cache_write": 3557
+      },
+      "cron_usage_check": null,
+      "model_ref": "anthropic/claude-haiku-5-5",
+      "pricing_key": "claude-haiku-5-5",
+      "pricing_source_url": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "api_equivalent_usd": 0.0922,
+      "api_equivalent_range_usd": null,
+      "tiers_used": {
+        "Standard short": 43
+      },
+      "openrouter_billed_usd": null,
+      "openrouter_billed_calls": null,
+      "gaps": [],
+      "model_ref_source": "run.json expected_model",
+      "cron_usage_note": "cron/OpenClaw record carries only the last API call per claude-cli turn",
+      "cache_write_by_ttl": {
+        "5m": 0,
+        "1h": 186384
+      },
+      "pricing_match": {
+        "identity": "claude-haiku-5-5",
+        "method": "route-independent-model-id",
+        "status": "matched",
+        "candidates": [
+          "claude-haiku-5-5"
+        ],
+        "key": "claude-haiku-5-5"
+      }
+    },
+    {
+      "display_name": "kimi-k3-1-pro",
+      "job": "Kimi K3.1 Pro",
+      "job_id": "4b0d8f13-0df6-4a0c-a2a5-f6aee96545aa",
+      "slug": "kimi-k3-1-pro",
+      "role": "comparison",
+      "run_at": "2026-12-28T07:58:15-05:00",
+      "duration_s": 781,
+      "status": "ok",
+      "completion_status": "succeeded",
+      "session_id": "3bb968d6-852b-423c-ad2d-62a59c007238",
+      "provider": "openrouter_kimi",
+      "model": "moonshotai/kimi-k3.1-pro",
+      "route": "openrouter",
+      "billing": "billed",
+      "source": "openclaw-agent.sqlite transcript_events (per assistant message)",
+      "api_calls": 39,
+      "usage": {
+        "input_uncached": 115671,
+        "output": 25383,
+        "cache_read": 3398784,
+        "cache_write": 0
+      },
+      "reasoning_tokens": 6294,
+      "cron_usage": {
+        "input_uncached": 115671,
+        "output": 25383,
+        "cache_read": 3398784,
+        "cache_write": 0
+      },
+      "cron_usage_check": "exact",
+      "model_ref": "openrouter_kimi/moonshotai/kimi-k3.1-pro@openrouter_kimi:default",
+      "pricing_key": "kimi-k3.1-pro",
+      "pricing_source_url": "https://www.kimi.ai/resources/kimi-k3-1-pro-pricing",
+      "api_equivalent_usd": 1.1649,
+      "api_equivalent_range_usd": null,
+      "tiers_used": {
+        "Standard flat": 39
+      },
+      "openrouter_billed_usd": 1.1649,
+      "openrouter_billed_calls": "35/39",
+      "gaps": [],
+      "model_ref_source": "cron job payload model",
+      "pricing_match": {
+        "identity": "kimi-k3.1-pro",
+        "method": "route-independent-model-id",
+        "status": "matched",
+        "candidates": [
+          "kimi-k3.1-pro"
+        ],
+        "key": "kimi-k3.1-pro"
+      }
+    },
+    {
+      "display_name": "muse-glimmer-1-5",
+      "job": "Muse Glimmer 1.5",
+      "job_id": "cc14e800-9cd7-4fb5-b13d-62405a3f3505",
+      "slug": "muse-glimmer-1-5",
+      "role": "comparison",
+      "run_at": "2026-12-28T09:35:26-05:00",
+      "duration_s": 107,
+      "status": "ok",
+      "completion_status": "succeeded",
+      "session_id": "355a01f4-520c-4a68-b23e-4e708267d544",
+      "provider": "openrouter_muse",
+      "model": "meta/muse-glimmer-1.5",
+      "route": "openrouter",
+      "billing": "billed",
+      "source": "openclaw-agent.sqlite transcript_events (per assistant message)",
+      "api_calls": 33,
+      "usage": {
+        "input_uncached": 83270,
+        "output": 16709,
+        "cache_read": 2725584,
+        "cache_write": 0
+      },
+      "reasoning_tokens": 2001,
+      "cron_usage": {
+        "input_uncached": 83270,
+        "output": 16709,
+        "cache_read": 2725584,
+        "cache_write": 0
+      },
+      "cron_usage_check": "exact",
+      "model_ref": "openrouter_muse/meta/muse-glimmer-1.5",
+      "pricing_key": "muse-glimmer-1-5",
+      "pricing_source_url": "https://openrouter.ai/api/v1/models/meta/muse-glimmer-1.5/endpoints",
+      "api_equivalent_usd": 0.1541,
+      "api_equivalent_range_usd": null,
+      "tiers_used": {
+        "OpenRouter / Inworld": 33
+      },
+      "openrouter_billed_usd": 0.1541,
+      "openrouter_billed_calls": "33/33",
+      "gaps": [],
+      "model_ref_source": "run.json expected_model",
+      "pricing_match": {
+        "identity": "muse-glimmer-1.5",
+        "method": "route-independent-model-id",
+        "status": "matched",
+        "candidates": [
+          "muse-glimmer-1-5"
+        ],
+        "key": "muse-glimmer-1-5"
+      }
+    },
+    {
+      "display_name": "opus-5-6",
+      "job": "Opus 5.6",
+      "job_id": "4b866782-3406-49b5-90eb-737ebe9099ef",
+      "slug": "opus-5-6",
+      "role": "comparison",
+      "run_at": "2026-12-28T09:27:48-05:00",
+      "duration_s": 245,
+      "status": "ok",
+      "completion_status": "succeeded",
+      "session_id": "864cf161-30ab-4b03-9dd6-6ba316144520",
+      "provider": "anthropic",
+      "model": "claude-opus-5-6",
+      "route": "claude-code",
+      "billing": "subscription",
+      "source": "Claude Code log ~/.claude/projects/-home-openclaw--openclaw-workspace/f0093b69-8117-49fb-a621-2208465d91d7.jsonl (deduped by message id, run window)",
+      "api_calls": 18,
+      "usage": {
+        "input_uncached": 40,
+        "output": 26411,
+        "cache_read": 2685934,
+        "cache_write": 230925
+      },
+      "reasoning_tokens": null,
+      "cron_usage": {
+        "input_uncached": 2,
+        "output": 963,
+        "cache_read": 228442,
+        "cache_write": 3356
+      },
+      "cron_usage_check": null,
+      "model_ref": "anthropic/claude-opus-5-6",
+      "pricing_key": "claude-opus-5-6",
+      "pricing_source_url": "https://platform.claude.com/docs/en/about-claude/pricing.md",
+      "api_equivalent_usd": 2.913,
+      "api_equivalent_range_usd": null,
+      "tiers_used": {
+        "Standard": 18
+      },
+      "openrouter_billed_usd": null,
+      "openrouter_billed_calls": null,
+      "gaps": [],
+      "model_ref_source": "run.json expected_model",
+      "cron_usage_note": "cron/OpenClaw record carries only the last API call per claude-cli turn",
+      "cache_write_by_ttl": {
+        "5m": 0,
+        "1h": 230925
+      },
+      "pricing_match": {
+        "identity": "claude-opus-5-6",
+        "method": "route-independent-model-id",
+        "status": "matched",
+        "candidates": [
+          "claude-opus-5-6"
+        ],
+        "key": "claude-opus-5-6"
+      }
+    },
+    {
+      "display_name": "sonnet-5-5",
+      "job": "Sonnet 5.5 subscription",
+      "job_id": "3d0f3e66-2d2f-4052-ae10-b32f9832fe45",
+      "slug": "sonnet-5-5",
+      "role": "comparison",
+      "run_at": "2026-12-28T08:45:15-05:00",
+      "duration_s": 224,
+      "status": "ok",
+      "completion_status": "succeeded",
+      "session_id": "df9ebee6-f434-49b9-8ba4-977fc19c116d",
+      "provider": "anthropic",
+      "model": "claude-sonnet-5-5",
+      "route": "claude-code",
+      "billing": "subscription",
+      "source": "Claude Code log ~/.claude/projects/-home-openclaw--openclaw-workspace/1c8ddd0d-bb3d-4397-941f-238057bfd8f7.jsonl (deduped by message id, run window)",
+      "api_calls": 32,
+      "usage": {
+        "input_uncached": 68,
+        "output": 28519,
+        "cache_read": 2974284,
+        "cache_write": 139682
+      },
+      "reasoning_tokens": null,
+      "cron_usage": {
+        "input_uncached": 2,
+        "output": 1102,
+        "cache_read": 138802,
+        "cache_write": 880
+      },
+      "cron_usage_check": null,
+      "model_ref": "anthropic/claude-sonnet-5-5",
+      "pricing_key": "claude-sonnet-5-5",
+      "pricing_source_url": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "api_equivalent_usd": 1.1415,
+      "api_equivalent_range_usd": null,
+      "tiers_used": {
+        "Standard": 32
+      },
+      "openrouter_billed_usd": null,
+      "openrouter_billed_calls": null,
+      "gaps": [],
+      "model_ref_source": "run.json expected_model",
+      "cron_usage_note": "cron/OpenClaw record carries only the last API call per claude-cli turn",
+      "cache_write_by_ttl": {
+        "5m": 0,
+        "1h": 139682
+      },
+      "pricing_match": {
+        "identity": "claude-sonnet-5-5",
+        "method": "route-independent-model-id",
+        "status": "matched",
+        "candidates": [
+          "claude-sonnet-5-5"
+        ],
+        "key": "claude-sonnet-5-5"
+      }
+    },
+    {
+      "display_name": "fable-5-1",
+      "job": "Fable 5.1 subscription",
+      "job_id": "289305de-c104-423f-b0ca-1285b3bc3fc4",
+      "slug": "fable-5-1",
+      "role": "comparison",
+      "run_at": "2026-12-28T06:25:29-05:00",
+      "duration_s": 599,
+      "status": "ok",
+      "completion_status": "succeeded",
+      "session_id": "8d55154b-ee73-4d71-8d48-8a016216cfd3",
+      "provider": "anthropic",
+      "model": "claude-fable-5-1",
+      "route": "claude-code",
+      "billing": "subscription",
+      "source": "Claude Code log ~/.claude/projects/-home-openclaw--openclaw-workspace/a80b62c4-cb60-4d62-b6b6-47790c8239f6.jsonl (deduped by message id, run window)",
+      "api_calls": 26,
+      "usage": {
+        "input_uncached": 802,
+        "output": 50351,
+        "cache_read": 5445622,
+        "cache_write": 291752
+      },
+      "reasoning_tokens": null,
+      "cron_usage": {
+        "input_uncached": 32,
+        "output": 1111,
+        "cache_read": 291018,
+        "cache_write": 734
+      },
+      "cron_usage_check": null,
+      "model_ref": "anthropic/claude-fable-5-1",
+      "pricing_key": "claude-fable-5-1",
+      "pricing_source_url": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "api_equivalent_usd": 9.722,
+      "api_equivalent_range_usd": null,
+      "tiers_used": {
+        "Standard": 26
+      },
+      "openrouter_billed_usd": null,
+      "openrouter_billed_calls": null,
+      "gaps": [],
+      "model_ref_source": "run.json expected_model",
+      "cron_usage_note": "cron/OpenClaw record carries only the last API call per claude-cli turn",
+      "cache_write_by_ttl": {
+        "5m": 0,
+        "1h": 291752
+      },
+      "pricing_match": {
+        "identity": "claude-fable-5-1",
+        "method": "route-independent-model-id",
+        "status": "matched",
+        "candidates": [
+          "claude-fable-5-1"
+        ],
+        "key": "claude-fable-5-1"
+      }
+    },
+    {
+      "display_name": "grok-4-7",
+      "job": "Grok-4.7",
+      "job_id": "70bb0234-4fc4-41a1-a4f0-dca94999b855",
+      "slug": "grok-4-7",
+      "role": "comparison",
+      "run_at": "2026-12-28T08:21:56-05:00",
+      "duration_s": 866,
+      "status": "ok",
+      "completion_status": "succeeded",
+      "session_id": "68b8fea7-bdb1-44cf-b9eb-2a72c40034f4",
+      "provider": "xai",
+      "model": "grok-4.7",
+      "route": "xai",
+      "billing": "billed",
+      "source": "openclaw-agent.sqlite transcript_events (per assistant message)",
+      "api_calls": 44,
+      "usage": {
+        "input_uncached": 344776,
+        "output": 66398,
+        "cache_read": 5155584,
+        "cache_write": 0
+      },
+      "reasoning_tokens": 35237,
+      "cron_usage": {
+        "input_uncached": 344776,
+        "output": 66398,
+        "cache_read": 5155584,
+        "cache_write": 0
+      },
+      "cron_usage_check": "exact",
+      "model_ref": "xai/grok-4.7",
+      "pricing_key": "grok-4.7",
+      "pricing_source_url": "https://docs.x.ai/developers/pricing",
+      "api_equivalent_usd": 3.6657,
+      "api_equivalent_range_usd": null,
+      "tiers_used": {
+        "Standard short": 44
+      },
+      "openrouter_billed_usd": null,
+      "openrouter_billed_calls": null,
+      "gaps": [],
+      "model_ref_source": "run.json expected_model",
+      "pricing_match": {
+        "identity": "grok-4.7",
+        "method": "route-independent-model-id",
+        "status": "matched",
+        "candidates": [
+          "grok-4.7"
+        ],
+        "key": "grok-4.7"
+      }
+    },
+    {
+      "display_name": "qwen-3-8-max-0902",
+      "job": "Qwen 3.8 Max 0902",
+      "job_id": "cdc175f0-cd52-4da0-9098-1cf813c72296",
+      "slug": "qwen-3-8-max-0902",
+      "role": "comparison",
+      "run_at": "2026-12-28T08:53:57-05:00",
+      "duration_s": 1332,
+      "status": "ok",
+      "completion_status": "succeeded",
+      "session_id": "a6c42d79-061c-4399-a89e-4944570617ea",
+      "provider": "openrouter_qwenmax",
+      "model": "qwen/qwen3.8-max-0902",
+      "route": "openrouter",
+      "billing": "billed",
+      "source": "openclaw-agent.sqlite transcript_events (per assistant message)",
+      "api_calls": 65,
+      "usage": {
+        "input_uncached": 223124,
+        "output": 70115,
+        "cache_read": 7858944,
+        "cache_write": 0
+      },
+      "reasoning_tokens": 37510,
+      "cron_usage": {
+        "input_uncached": 223124,
+        "output": 70115,
+        "cache_read": 7858944,
+        "cache_write": 0
+      },
+      "cron_usage_check": "exact",
+      "model_ref": "openrouter_qwenmax/qwen/qwen3.8-max-0902",
+      "pricing_key": "qwen3.8-max-0902",
+      "pricing_source_url": "https://www.alibabacloud.com/help/en/model-studio/qwen3-8-max",
+      "api_equivalent_usd": null,
+      "api_equivalent_range_usd": {
+        "low": 2.3342,
+        "high": 2.8317
+      },
+      "tiers_used": {
+        "Singapore / International": 65,
+        "Global": 65
+      },
+      "openrouter_billed_usd": 2.8317,
+      "openrouter_billed_calls": "65/65",
+      "gaps": [
+        "tier not determinable from usage (Singapore / International / Global)"
+      ],
+      "model_ref_source": "run.json expected_model",
+      "pricing_match": {
+        "identity": "qwen3.8-max-0902",
+        "method": "route-independent-model-id",
+        "status": "matched",
+        "candidates": [
+          "qwen3.8-max-0902"
+        ],
+        "key": "qwen3.8-max-0902"
+      }
+    },
+    {
+      "display_name": "hy-4-1-flash",
+      "job": "Hy4.1 Flash",
+      "job_id": "ef149db2-0dd0-4dde-8c1e-f11d5472a257",
+      "slug": "hy-4-1-flash",
+      "role": "comparison",
+      "run_at": "2026-12-28T09:15:52-05:00",
+      "duration_s": 530,
+      "status": "ok",
+      "completion_status": "succeeded",
+      "session_id": "b8ebfe94-732f-4157-a5a4-ce2fa4cedb50",
+      "provider": "openrouter_hy",
+      "model": "tencent/hy4.1-flash",
+      "route": "openrouter",
+      "billing": "billed",
+      "source": "openclaw-agent.sqlite transcript_events (per assistant message)",
+      "api_calls": 82,
+      "usage": {
+        "input_uncached": 171571,
+        "output": 31906,
+        "cache_read": 9359808,
+        "cache_write": 0
+      },
+      "reasoning_tokens": 10005,
+      "cron_usage": {
+        "input_uncached": 171571,
+        "output": 31906,
+        "cache_read": 9359808,
+        "cache_write": 0
+      },
+      "cron_usage_check": "exact",
+      "model_ref": "openrouter_hy/tencent/hy4.1-flash",
+      "pricing_key": null,
+      "pricing_source_url": null,
+      "api_equivalent_usd": 0.024527,
+      "api_equivalent_range_usd": null,
+      "tiers_used": {},
+      "openrouter_billed_usd": 0.0245,
+      "openrouter_billed_calls": "82/82",
+      "gaps": [
+        "no unique route-independent pricing identity for openrouter_hy/tencent/hy4.1-flash"
+      ],
+      "model_ref_source": "cron job payload model",
+      "pricing_match": {
+        "identity": "hy4.1-flash",
+        "method": "route-independent-model-id",
+        "status": "ambiguous",
+        "candidates": [
+          "hy4.1-flash",
+          "hy-4-1-flash"
+        ],
+        "key": null
+      },
+      "api_equivalent_usd_collector": null,
+      "api_equivalent_usd_source": "card-resolved via pricing-handoffs/hy-4-1-flash.json to key hy-4-1-flash in the 2026-12-27 card (collector route-identity gap)"
+    },
+    {
+      "display_name": "ergo-1-0",
+      "job": "Amazon Ergo 1.0",
+      "job_id": "88a376ee-19e6-4b6d-a9c4-149b1d7ee2ed",
+      "slug": "ergo-1-0",
+      "role": "comparison",
+      "run_at": "2026-12-28T08:45:30-05:00",
+      "duration_s": 518,
+      "status": "ok",
+      "completion_status": "succeeded",
+      "session_id": "a8546b79-0a0e-4b9d-ac42-7e61c9dc0e61",
+      "provider": "openrouter_ergo",
+      "model": "amazon/ergo-1.0",
+      "route": "openrouter",
+      "billing": "billed",
+      "source": "openclaw-agent.sqlite transcript_events (per assistant message)",
+      "api_calls": 44,
+      "usage": {
+        "input_uncached": 176,
+        "output": 62489,
+        "cache_read": 9476663,
+        "cache_write": 304933
+      },
+      "reasoning_tokens": 26016,
+      "cron_usage": {
+        "input_uncached": 176,
+        "output": 62489,
+        "cache_read": 9476663,
+        "cache_write": 304933
+      },
+      "cron_usage_check": "exact",
+      "model_ref": "openrouter_ergo/amazon/ergo-1.0",
+      "pricing_key": "ergo-1-0",
+      "pricing_source_url": "https://aws.amazon.com/bedrock/pricing/",
+      "api_equivalent_usd": null,
+      "api_equivalent_range_usd": {
+        "low": 0.8531,
+        "high": 0.9384
+      },
+      "tiers_used": {
+        "OpenRouter / amazon-bedrock/global": 44,
+        "OpenRouter / amazon-bedrock/us": 44
+      },
+      "openrouter_billed_usd": 0.8531,
+      "openrouter_billed_calls": "44/44",
+      "gaps": [
+        "tier not determinable from usage (OpenRouter / amazon-bedrock/global / OpenRouter / amazon-bedrock/us)"
+      ],
+      "model_ref_source": "run.json expected_model",
+      "pricing_match": {
+        "identity": "ergo-1.0",
+        "method": "route-independent-model-id",
+        "status": "matched",
+        "candidates": [
+          "ergo-1-0"
+        ],
+        "key": "ergo-1-0"
+      }
+    },
+    {
+      "display_name": "gpt-6-1-terra",
+      "job": "GPT-6.1 Terra",
+      "job_id": "de7dcddc-d032-496d-ac19-f59e8efb20bc",
+      "slug": "gpt-6-1-terra",
+      "role": "comparison",
+      "run_at": "2026-12-28T07:43:36-05:00",
+      "duration_s": 301,
+      "status": "ok",
+      "completion_status": "succeeded",
+      "session_id": "dceaf4f3-018a-44b1-9aae-06d1a3671ea3",
+      "provider": "openai",
+      "model": "gpt-6.1-terra",
+      "route": "codex",
+      "billing": "subscription",
+      "source": "codex rollout rollout-2026-12-28T07-43-39-01a2bcad-8a42-7e01-ba8e-830014615503.jsonl (last_token_usage per call; uncached = input - cached)",
+      "api_calls": 29,
+      "usage": {
+        "input_uncached": 120800,
+        "output": 11863,
+        "cache_read": 2515011,
+        "cache_write": 0
+      },
+      "reasoning_tokens": 1188,
+      "cron_usage": {
+        "input_uncached": 120800,
+        "output": 11863,
+        "cache_read": 2515011,
+        "cache_write": 0
+      },
+      "cron_usage_check": "exact",
+      "model_ref": "openai/gpt-6.1-terra",
+      "pricing_key": "gpt-6.1-terra",
+      "pricing_source_url": "https://developers.openai.com/api/docs/pricing",
+      "api_equivalent_usd": 0.3059,
+      "api_equivalent_range_usd": null,
+      "tiers_used": {
+        "Standard short": 29
+      },
+      "openrouter_billed_usd": null,
+      "openrouter_billed_calls": null,
+      "gaps": [],
+      "model_ref_source": "run.json expected_model",
+      "pricing_match": {
+        "identity": "gpt-6.1-terra",
+        "method": "route-independent-model-id",
+        "status": "matched",
+        "candidates": [
+          "gpt-6.1-terra"
+        ],
+        "key": "gpt-6.1-terra"
+      }
+    },
+    {
+      "display_name": "gpt-6-3-astra",
+      "job": "gpt-6-3-astra",
+      "job_id": "96b8835c-994a-4ac9-b506-d16644d47a42",
+      "slug": "gpt-6-3-astra",
+      "role": "comparison",
+      "run_at": "2026-12-28T08:57:51-05:00",
+      "duration_s": 227,
+      "status": "ok",
+      "completion_status": "succeeded",
+      "session_id": "86ec9e0b-5bd8-4138-9bb9-dc75af16785a",
+      "provider": "openai",
+      "model": "gpt-6.3-astra",
+      "route": "codex",
+      "billing": "subscription",
+      "source": "codex rollout rollout-2026-12-28T08-57-56-01a2bcf1-898a-7293-8c3e-1a1ad7e36adf.jsonl (last_token_usage per call; uncached = input - cached)",
+      "api_calls": 22,
+      "usage": {
+        "input_uncached": 68508,
+        "output": 6863,
+        "cache_read": 977409,
+        "cache_write": 0
+      },
+      "reasoning_tokens": 57,
+      "cron_usage": {
+        "input_uncached": 68508,
+        "output": 6863,
+        "cache_read": 977409,
+        "cache_write": 0
+      },
+      "cron_usage_check": "exact",
+      "model_ref": "openai/gpt-6.3-astra",
+      "pricing_key": "gpt-6.3-astra",
+      "pricing_source_url": "https://developers.openai.com/api/docs/pricing.md",
+      "api_equivalent_usd": 1.2135,
+      "api_equivalent_range_usd": null,
+      "tiers_used": {
+        "Standard short": 22
+      },
+      "openrouter_billed_usd": null,
+      "openrouter_billed_calls": null,
+      "gaps": [],
+      "model_ref_source": "run.json expected_model",
+      "pricing_match": {
+        "identity": "gpt-6.3-astra",
+        "method": "route-independent-model-id",
+        "status": "matched",
+        "candidates": [
+          "gpt-6.3-astra"
+        ],
+        "key": "gpt-6.3-astra"
+      }
+    },
+    {
+      "display_name": "gpt-6-astra",
+      "job": "GPT-6 Astra",
+      "job_id": "25f6516c-644d-41b0-bde9-10a3b8875494",
+      "slug": "gpt-6-astra",
+      "role": "comparison",
+      "run_at": "2026-12-28T06:25:29-05:00",
+      "duration_s": 205,
+      "status": "ok",
+      "completion_status": "succeeded",
+      "session_id": "0126f133-17e9-4324-9144-43a6047c7598",
+      "provider": "openai",
+      "model": "gpt-6-astra",
+      "route": "codex",
+      "billing": "subscription",
+      "source": "codex rollout rollout-2026-12-28T06-25-33-01a2bc66-05f2-7ad2-9b34-685bbcd07a71.jsonl (last_token_usage per call; uncached = input - cached)",
+      "api_calls": 18,
+      "usage": {
+        "input_uncached": 107590,
+        "output": 7116,
+        "cache_read": 1273888,
+        "cache_write": 0
+      },
+      "reasoning_tokens": 254,
+      "cron_usage": {
+        "input_uncached": 107590,
+        "output": 7116,
+        "cache_read": 1273888,
+        "cache_write": 0
+      },
+      "cron_usage_check": "exact",
+      "model_ref": "openai/gpt-6-astra",
+      "pricing_key": "gpt-6-astra",
+      "pricing_source_url": "https://developers.openai.com/api/docs/pricing",
+      "api_equivalent_usd": 2.7056,
+      "api_equivalent_range_usd": null,
+      "tiers_used": {
+        "Standard short": 18
+      },
+      "openrouter_billed_usd": null,
+      "openrouter_billed_calls": null,
+      "gaps": [],
+      "model_ref_source": "run.json expected_model",
+      "pricing_match": {
+        "identity": "gpt-6-astra",
+        "method": "route-independent-model-id",
+        "status": "matched",
+        "candidates": [
+          "gpt-6-astra"
+        ],
+        "key": "gpt-6-astra"
+      }
+    },
+    {
+      "display_name": "gpt-6-1-sol",
+      "job": "GPT-6.1 Sol",
+      "job_id": "955b293b-4a01-486f-8437-bf680e523c96",
+      "slug": "gpt-6-1-sol",
+      "role": "comparison",
+      "run_at": "2026-12-28T07:36:07-05:00",
+      "duration_s": 416,
+      "status": "ok",
+      "completion_status": "succeeded",
+      "session_id": "65efe2cb-5998-4c04-b4bf-9bf4f754d981",
+      "provider": "openai",
+      "model": "gpt-6.1-sol",
+      "route": "codex",
+      "billing": "subscription",
+      "source": "codex rollout rollout-2026-12-28T07-36-15-01a2bca6-c1e1-7351-9d36-d9ba253d4126.jsonl (last_token_usage per call; uncached = input - cached)",
+      "api_calls": 29,
+      "usage": {
+        "input_uncached": 184461,
+        "output": 14294,
+        "cache_read": 3324035,
+        "cache_write": 0
+      },
+      "reasoning_tokens": 1343,
+      "cron_usage": {
+        "input_uncached": 184461,
+        "output": 14294,
+        "cache_read": 3324035,
+        "cache_write": 0
+      },
+      "cron_usage_check": "exact",
+      "model_ref": "openai/gpt-6.1-sol",
+      "pricing_key": "gpt-6.1-sol",
+      "pricing_source_url": "https://developers.openai.com/api/docs/pricing",
+      "api_equivalent_usd": 0.8443,
+      "api_equivalent_range_usd": null,
+      "tiers_used": {
+        "Standard short": 29
+      },
+      "openrouter_billed_usd": null,
+      "openrouter_billed_calls": null,
+      "gaps": [],
+      "model_ref_source": "run.json expected_model",
+      "pricing_match": {
+        "identity": "gpt-6.1-sol",
+        "method": "route-independent-model-id",
+        "status": "matched",
+        "candidates": [
+          "gpt-6.1-sol"
+        ],
+        "key": "gpt-6.1-sol"
+      }
+    },
+    {
+      "display_name": "minimax-m3-1-flash",
+      "job": "MiniMax M3.1 Flash",
+      "job_id": "2378a8db-f400-4b0a-a680-7c0acd2f32a1",
+      "slug": "minimax-m3-1-flash",
+      "role": "comparison",
+      "run_at": "2026-12-28T08:11:25-05:00",
+      "duration_s": 604,
+      "status": "ok",
+      "completion_status": "succeeded",
+      "session_id": "02b888d4-a3ae-4138-87af-4bb750ab8bb6",
+      "provider": "openrouter_mini",
+      "model": "minimax/minimax-m3.1-flash",
+      "route": "openrouter",
+      "billing": "billed",
+      "source": "openclaw-agent.sqlite transcript_events (per assistant message)",
+      "api_calls": 65,
+      "usage": {
+        "input_uncached": 439485,
+        "output": 60609,
+        "cache_read": 8277376,
+        "cache_write": 0
+      },
+      "reasoning_tokens": 33525,
+      "cron_usage": {
+        "input_uncached": 439485,
+        "output": 60609,
+        "cache_read": 8277376,
+        "cache_write": 0
+      },
+      "cron_usage_check": "exact",
+      "model_ref": "openrouter_mini/minimax/minimax-m3.1-flash",
+      "pricing_key": "MiniMax-M3.1-Flash",
+      "pricing_source_url": "https://www.minimax.io/blog/minimax-m31f",
+      "api_equivalent_usd": 0.2264,
+      "api_equivalent_range_usd": null,
+      "tiers_used": {
+        "Direct flat": 65
+      },
+      "openrouter_billed_usd": 0.2264,
+      "openrouter_billed_calls": "65/65",
+      "gaps": [],
+      "model_ref_source": "run.json expected_model",
+      "pricing_match": {
+        "identity": "minimax-m3.1-flash",
+        "method": "route-independent-model-id",
+        "status": "matched",
+        "candidates": [
+          "MiniMax-M3.1-Flash"
+        ],
+        "key": "MiniMax-M3.1-Flash"
+      }
+    },
+    {
+      "display_name": "deepseek-v4-pro",
+      "job": "DeepSeek v4 Pro",
+      "job_id": "bbf54543-7337-4d6d-bb66-15bb11a11607",
+      "slug": null,
+      "role": "extra (not the run.json run)",
+      "run_at": "2026-12-28T07:48:12-05:00",
+      "duration_s": 574,
+      "status": "ok",
+      "completion_status": "succeeded",
+      "session_id": "66429110-58d5-4c46-a4e1-b095eb9cb9a2",
+      "provider": "openrouter_deek",
+      "model": "deepseek/deepseek-v4-pro",
+      "route": "openrouter",
+      "billing": "billed",
+      "source": "openclaw-agent.sqlite transcript_events (per assistant message)",
+      "api_calls": 99,
+      "usage": {
+        "input_uncached": 139021,
+        "output": 36771,
+        "cache_read": 8013312,
+        "cache_write": 0
+      },
+      "reasoning_tokens": null,
+      "cron_usage": {
+        "input_uncached": 139021,
+        "output": 36771,
+        "cache_read": 8013312,
+        "cache_write": 0
+      },
+      "cron_usage_check": "exact",
+      "model_ref": "openrouter_deek/deepseek/deepseek-v4-pro@openrouter_deek:default",
+      "pricing_key": "deepseek-v4-pro",
+      "pricing_source_url": "https://api-docs.deepseek.com/quick_start/pricing/",
+      "api_equivalent_usd": 0.3409,
+      "api_equivalent_range_usd": null,
+      "tiers_used": {
+        "Off-peak": 99
+      },
+      "openrouter_billed_usd": 0.8621,
+      "openrouter_billed_calls": "99/99",
+      "gaps": [],
+      "model_ref_source": "cron job payload model",
+      "pricing_match": {
+        "identity": "deepseek-v4-pro",
+        "method": "route-independent-model-id",
+        "status": "matched",
+        "candidates": [
+          "deepseek-v4-pro"
+        ],
+        "key": "deepseek-v4-pro"
+      }
+    },
+    {
+      "display_name": "beam-1-0",
+      "job": "Reflection Beam 1.0",
+      "job_id": "44d7e529-9d6d-4d85-94ae-3e20e650a844",
+      "slug": "beam-1-0",
+      "role": "comparison",
+      "run_at": "2026-12-28T09:25:57-05:00",
+      "duration_s": 90,
+      "status": "ok",
+      "completion_status": "succeeded",
+      "session_id": "6e4ce0fd-e681-4f5e-abf8-6c7486fb63a9",
+      "provider": "openrouter_beam",
+      "model": "reflection/beam-1.0-501b-a23b",
+      "route": "openrouter",
+      "billing": "billed",
+      "source": "openclaw-agent.sqlite transcript_events (per assistant message)",
+      "api_calls": 62,
+      "usage": {
+        "input_uncached": 73883,
+        "output": 18456,
+        "cache_read": 3009216,
+        "cache_write": 0
+      },
+      "reasoning_tokens": 5480,
+      "cron_usage": {
+        "input_uncached": 73883,
+        "output": 18456,
+        "cache_read": 3009216,
+        "cache_write": 0
+      },
+      "cron_usage_check": "exact",
+      "model_ref": "openrouter_beam/reflection/beam-1.0-501b-a23b",
+      "pricing_key": "beam-1-0",
+      "pricing_source_url": "https://openrouter.ai/api/v1/models/reflection/beam-1.0-501b-a23b/endpoints",
+      "api_equivalent_usd": null,
+      "api_equivalent_range_usd": {
+        "low": 0.158,
+        "high": 0.1721
+      },
+      "tiers_used": {
+        "OpenRouter / CoreWeave": 62,
+        "OpenRouter / DigitalOcean": 62
+      },
+      "openrouter_billed_usd": 0.158,
+      "openrouter_billed_calls": "62/62",
+      "gaps": [
+        "tier not determinable from usage (OpenRouter / CoreWeave / OpenRouter / DigitalOcean)"
+      ],
+      "model_ref_source": "run.json expected_model",
+      "pricing_match": {
+        "identity": "beam-1.0-501b-a23b",
+        "method": "route-independent-model-id",
+        "status": "matched",
+        "candidates": [
+          "beam-1-0"
+        ],
+        "key": "beam-1-0"
+      }
+    }
+  ],
+  "failed_attempts": [
+    {
+      "display_name": "gpt-6-luna attempt 1",
+      "job": "GPT-6 Luna",
+      "job_id": "6c6c5ae2-d150-445a-b4e7-98ae164d68b2",
+      "slug": null,
+      "role": "extra (not the run.json run)",
+      "run_at": "2026-12-28T07:49:17-05:00",
+      "duration_s": 30,
+      "status": "ok",
+      "completion_status": "succeeded",
+      "session_id": "41252c14-8e8f-44fb-83c5-21ae92fc077a",
+      "provider": "openai",
+      "model": "gpt-6-luna",
+      "route": "codex",
+      "billing": "subscription",
+      "source": "codex rollout rollout-2026-12-28T07-49-21-01a2bcb2-c1a2-7a10-baac-67e24d770070.jsonl (last_token_usage per call; uncached = input - cached)",
+      "api_calls": 6,
+      "usage": {
+        "input_uncached": 39312,
+        "output": 985,
+        "cache_read": 177686,
+        "cache_write": 0
+      },
+      "reasoning_tokens": null,
+      "cron_usage": {
+        "input_uncached": 39312,
+        "output": 985,
+        "cache_read": 177686,
+        "cache_write": 0
+      },
+      "cron_usage_check": "exact",
+      "model_ref": "openai/gpt-6-luna@openai:cahall@cahall.com",
+      "pricing_key": "gpt-6-luna",
+      "pricing_source_url": "https://developers.openai.com/api/docs/pricing",
+      "api_equivalent_usd": 0.0062,
+      "api_equivalent_range_usd": null,
+      "tiers_used": {
+        "Standard short": 6
+      },
+      "openrouter_billed_usd": null,
+      "openrouter_billed_calls": null,
+      "gaps": [],
+      "model_ref_source": "cron job payload model",
+      "pricing_match": {
+        "identity": "gpt-6-luna",
+        "method": "route-independent-model-id",
+        "status": "matched",
+        "candidates": [
+          "gpt-6-luna"
+        ],
+        "key": "gpt-6-luna"
+      }
+    },
+    {
+      "display_name": "gpt-6-luna attempt 2",
+      "job": "GPT-6 Luna",
+      "job_id": "6c6c5ae2-d150-445a-b4e7-98ae164d68b2",
+      "slug": null,
+      "role": "extra (not the run.json run)",
+      "run_at": "2026-12-28T09:27:42-05:00",
+      "duration_s": 19,
+      "status": "ok",
+      "completion_status": "succeeded",
+      "session_id": "2575fa57-b427-450f-8d1b-c1a6395d5762",
+      "provider": "openai",
+      "model": "gpt-6-luna",
+      "route": "codex",
+      "billing": "subscription",
+      "source": "codex rollout rollout-2026-12-28T09-27-45-01a2bd0c-d647-7043-9929-d9772bb46bdd.jsonl (last_token_usage per call; uncached = input - cached)",
+      "api_calls": 5,
+      "usage": {
+        "input_uncached": 38503,
+        "output": 553,
+        "cache_read": 137376,
+        "cache_write": 0
+      },
+      "reasoning_tokens": null,
+      "cron_usage": {
+        "input_uncached": 38503,
+        "output": 553,
+        "cache_read": 137376,
+        "cache_write": 0
+      },
+      "cron_usage_check": "exact",
+      "model_ref": "openai/gpt-6-luna@openai:cahall@cahall.com",
+      "pricing_key": "gpt-6-luna",
+      "pricing_source_url": "https://developers.openai.com/api/docs/pricing",
+      "api_equivalent_usd": 0.0055,
+      "api_equivalent_range_usd": null,
+      "tiers_used": {
+        "Standard short": 5
+      },
+      "openrouter_billed_usd": null,
+      "openrouter_billed_calls": null,
+      "gaps": [],
+      "model_ref_source": "cron job payload model",
+      "pricing_match": {
+        "identity": "gpt-6-luna",
+        "method": "route-independent-model-id",
+        "status": "matched",
+        "candidates": [
+          "gpt-6-luna"
+        ],
+        "key": "gpt-6-luna"
+      }
+    },
+    {
+      "display_name": "haiku-5-5 failed first attempt (superseded)",
+      "job": "Haiku 5.5 subscription",
+      "job_id": "6f6bfc80-fd47-42d8-b094-f2ed8ec61d8c",
+      "slug": "haiku-5-5",
+      "role": "comparison",
+      "run_at": "2026-12-28T08:49:15-05:00",
+      "duration_s": 252,
+      "status": "ok",
+      "completion_status": "succeeded",
+      "session_id": "b3271f49-4590-4668-a8f6-76d2e0cfedb2",
+      "provider": "anthropic",
+      "model": "claude-haiku-5-5",
+      "route": "claude-code",
+      "billing": "subscription",
+      "source": "Claude Code log ~/.claude/projects/-home-openclaw--openclaw-workspace/dce80e0b-139d-4ba1-b0f8-fb9b642b650c.jsonl (deduped by message id, run window)",
+      "api_calls": 35,
+      "usage": {
+        "input_uncached": 70,
+        "output": 34787,
+        "cache_read": 2074279,
+        "cache_write": 256448
+      },
+      "reasoning_tokens": null,
+      "cron_usage": {
+        "input_uncached": 2,
+        "output": 752,
+        "cache_read": 64838,
+        "cache_write": 1318
+      },
+      "cron_usage_check": null,
+      "model_ref": "anthropic/claude-haiku-5-5",
+      "pricing_key": "claude-haiku-5-5",
+      "pricing_source_url": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "api_equivalent_usd": 0.0894,
+      "api_equivalent_range_usd": null,
+      "tiers_used": {
+        "Standard short": 35
+      },
+      "openrouter_billed_usd": null,
+      "openrouter_billed_calls": null,
+      "gaps": [],
+      "model_ref_source": "run.json expected_model",
+      "cron_usage_note": "cron/OpenClaw record carries only the last API call per claude-cli turn",
+      "cache_write_by_ttl": {
+        "5m": 0,
+        "1h": 256448
+      },
+      "pricing_match": {
+        "identity": "claude-haiku-5-5",
+        "method": "route-independent-model-id",
+        "status": "matched",
+        "candidates": [
+          "claude-haiku-5-5"
+        ],
+        "key": "claude-haiku-5-5"
+      }
+    }
+  ],
+  "failed_attempts_estimate_usd": 0.1011,
+  "excluded_unbound_attempts": [],
+  "unbound_note": "no unbound collector rows this date; every row binds to a coordinator attempt",
+  "token_totals": {
+    "input_uncached": 4340860,
+    "output": 1189746,
+    "cache_read": 143259290,
+    "cache_write": 1749303
+  },
+  "api_estimate_total": 52.3485,
+  "hy41_flash_estimate": {
+    "method": "card-resolved via pricing-handoffs/hy-4-1-flash.json to key hy-4-1-flash in pricing/2026-12-27T125848837513Z/api-pricing.json (sha256 86a0fa411563214632233005a9572858522b01dfed9de58f38242cfae69ad1e1)",
+    "rates_usd_per_million": {
+      "input_uncached": 0.035,
+      "output": 0.1405,
+      "cache_read": 0.0015,
+      "cache_write": null
+    },
+    "estimate_usd": 0.024527,
+    "recorded_openrouter_usd": 0.0245,
+    "note": "collector route-identity gap; estimate computed from exact per-call counters"
+  },
+  "glm54_estimate": {
+    "method": "collector-resolved via verified snapshot key glm-5-4",
+    "rates_usd_per_million": {
+      "input": 1.4,
+      "output": 4.4,
+      "cache_read": 0.26,
+      "cache_write": null
+    },
+    "estimate_usd": 1.2148,
+    "recorded_openrouter_usd": 1.0326
+  },
+  "glm53_estimate": {
+    "method": "collector-resolved via verified snapshot key glm-5.3",
+    "estimate_usd": 1.0744,
+    "recorded_openrouter_usd": 0.2686
+  },
+  "dsv4pro_estimate": {
+    "method": "collector-resolved card identity deepseek-v4-pro (off-peak tier from call times)",
+    "estimate_usd": 0.3409,
+    "recorded_openrouter_usd": 0.8621
+  },
+  "muse_estimates": {
+    "muse-ember-1-1": {
+      "method": "collector-resolved single OpenRouter / Meta tier from the verified 2026-12-27 card",
+      "estimate_usd": 0.0218,
+      "recorded_openrouter_usd": 0.0218
+    },
+    "muse-glimmer-1-5": {
+      "method": "collector-resolved single OpenRouter / Inworld tier from the verified 2026-12-27 card",
+      "estimate_usd": 0.1541,
+      "recorded_openrouter_usd": 0.1541
+    }
+  },
+  "qwen38_selection": "higher regional estimate (tier not determinable this date); equals recorded charge",
+  "qwen4_selection": "OpenRouter/Alibaba tier estimate (single value this date)",
+  "beam_selection": "provider tiers on the verified 2026-12-27 card (CoreWeave, DigitalOcean); serving provider not determinable, conservative maximum 0.1721 displayed, recorded charge 0.158",
+  "inkling_selection": "serving provider not determinable (Cloudflare/Fireworks/Together tiers), conservative maximum 0.2177 displayed; recorded charge 0.2177",
+  "cohort_note": "partial batch 31 of 32 final editions; gpt-6-luna failed after two attempts with no HTML; haiku-5-5 rerun after one failed attempt; gemini-4-argon retired from 2026-12-15",
+  "carbon_helium_selection": "Google Standard rates from the verified 2026-12-27 snapshot; Carbon single-tier (Dec-1 Standard rates) this date, Helium tier not determinable with conservative upper bound displayed; no recorded provider charge on the google route",
+  "ds1214_pricing_gap": "no unique route-independent pricing identity for openrouter_flash/deepseek/deepseek-v4.1-flash-1214; API-equivalent cost unavailable, recorded OpenRouter charge shown separately; non-blocking per standing instruction",
+  "ergo_selection": "Ted-approved Bedrock basis with Amazon official 30m cache-write rates; serving tier not determinable, conservative upper bound 0.9384 displayed, recorded charge 0.8531",
+  "pricing_file": "/home/openclaw/.openclaw/workspace/briefs/model-tests/pricing/2026-12-27T125848837513Z/api-pricing.json",
+  "pricing_wrapper": "collector-selected pricing/2026-12-27T125848837513Z/api-pricing.json snapshot, as of 2026-12-27, verification passed, fallback_used=True, age 1 day(s)",
+  "pricing_age_days": 1,
+  "recorded_openrouter_total": 9.5661,
+  "unpriced_models": [
+    "deepseek-v4-1-flash-1214"
+  ],
+  "percall_vs_aggregate_differences": [],
+  "session_binding": {
+    "gpt-6-astra": "0126f133-17e9-4324-9144-43a6047c7598",
+    "gpt-6-1-sol": "65efe2cb-5998-4c04-b4bf-9bf4f754d981",
+    "gpt-6-1-terra": "dceaf4f3-018a-44b1-9aae-06d1a3671ea3",
+    "glm-5-3": "a7284342-dc59-4ded-ab82-26ce71e823dd",
+    "gemini-4-carbon": "74124262-102b-4ba3-b31f-dadbbf1f716b",
+    "qwen-4-max": "241b96fb-9d0f-4022-9781-b29ab6fcd2b9",
+    "gemini-4-neon": "92c1b8fb-e0b7-4fbe-9a42-e3948c54afd1",
+    "glm-5-4": "00fc0cd3-29b9-4ea7-a30c-7c956ac55099",
+    "ergo-1-0": "a8546b79-0a0e-4b9d-ac42-7e61c9dc0e61",
+    "inkling-2-small": "711d8576-ce10-4080-ba59-884db4b9fcd9",
+    "gpt-6-3-astra": "86ec9e0b-5bd8-4138-9bb9-dc75af16785a",
+    "gemini-helium": "9426b357-9f69-4e90-8ca1-d7c2e726a81b",
+    "gemini-4-hydrogen": "b0636a34-d05b-46b3-9351-5a1224fd704f",
+    "hy-4-1-flash": "b8ebfe94-732f-4157-a5a4-ce2fa4cedb50",
+    "muse-ember-1-1": "8d00ebef-caa9-4a46-a44d-b8ef084ee261",
+    "fable-5-1": "8d55154b-ee73-4d71-8d48-8a016216cfd3",
+    "fable-5-2": "6874c1ea-fe54-421a-a78d-04eae22d6db5",
+    "opus-5-5": "41d23105-e3c6-481b-81c8-b15ed85497a6",
+    "deepseek-v4-pro": "66429110-58d5-4c46-a4e1-b095eb9cb9a2",
+    "kimi-k3-1-pro": "3bb968d6-852b-423c-ad2d-62a59c007238",
+    "minimax-m3-1-flash": "02b888d4-a3ae-4138-87af-4bb750ab8bb6",
+    "grok-4-7": "68b8fea7-bdb1-44cf-b9eb-2a72c40034f4",
+    "deepseek-v4-1-flash-1214": "4765d9bf-adbb-4a9c-ac86-24e8e2382518",
+    "sonnet-5-5": "df9ebee6-f434-49b9-8ba4-977fc19c116d",
+    "haiku-5-5": "33d007fa-a8b5-441a-b7cf-7cf65539c8b8",
+    "qwen-3-8-max-0902": "a6c42d79-061c-4399-a89e-4944570617ea",
+    "minimax-m4": "2bbff4a6-5e85-4cfc-8eed-0cf3d74b6395",
+    "beam-1-0": "6e4ce0fd-e681-4f5e-abf8-6c7486fb63a9",
+    "opus-5-6": "864cf161-30ab-4b03-9dd6-6ba316144520",
+    "sonnet-5-6": "9517d2a5-3a34-4a73-9a4b-b9c5d022deaa",
+    "muse-glimmer-1-5": "355a01f4-520c-4a68-b23e-4e708267d544"
+  }
+}
