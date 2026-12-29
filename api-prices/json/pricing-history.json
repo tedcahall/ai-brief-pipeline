@@ -3,13 +3,13 @@
   "status": "published",
   "updated_semantics": "First recorded or most recent observed numeric rate change per model/tier; not provider effective date.",
   "last_daily_verification": {
-    "checked_at": "2026-12-28T08:04:52.835461+00:00",
+    "checked_at": "2026-12-29T08:07:45.082374+00:00",
     "status": "unchanged",
     "changed_models": [],
     "base": "/home/openclaw/.openclaw/workspace/briefs/model-tests/pricing/2026-12-27T125848837513Z",
     "models_checked": 37,
     "sources_checked": 30,
-    "note": "Daily verification found no numeric rate or applicability-condition changes, so no new bundle was published; the 2026-12-27T080956559118Z bundle remains in force. All 37 models verified unchanged at official sources, including the first full daily verification of the newly added muse-ember-1-1 (Meta endpoint $0.07/$0.35/$0.002) and muse-glimmer-1-5 (Inworld endpoint $0.30/$1.20/$0.04). gemini-4-argon remains absent from the Google pricing page, consistent with its recorded deprecation and Carbon auto-routing. DeepSeek's flash entry continues to serve DeepSeek-V4.1-Flash-1214 at identical rates. Amazon Ergo token prices were re-verified from the official AWS meteredUnitMap price list (same list prices, including cache-write 30m $1.25 Global / $1.375 US, retained per Ted's Telegram 17346 confirmation). The scheduled Gemini 4 caching change effective January 12, 2027 was re-observed and remains an announcement, not yet effective."
+    "note": "Daily verification found no numeric rate or applicability-condition changes, so no new bundle was published; the 2026-12-27T080956559118Z bundle remains in force. All 37 models verified unchanged at official sources. gemini-4-argon remains absent from the Google pricing page; its deprecation and auto-routing to Gemini 4 Carbon (identical rates) were confirmed on the official gemini-4-argon model page. DeepSeek's flash entry continues to serve DeepSeek-V4.1-Flash-1214 at identical rates. Amazon Ergo token prices were re-verified from the official AWS Price List Bulk API (AmazonBedrock us-east-1 index; same list prices, including cache-write 30m $1.25 Global / $1.375 US, retained per Ted's Telegram 17346 confirmation). The scheduled Gemini 4 caching change effective January 12, 2027 was re-observed and remains an announcement, not yet effective."
   },
   "rows": [
     {
