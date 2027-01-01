@@ -11,7 +11,7 @@ The aim is to demonstrate the trade-offs of each of the non-deterministic steps 
 
 **Seven-calendar-day statistics | 2026-12-26 through 2027-01-01 | Minimum 4 observed days per metric**
 
-Judging update pending. Judging rows retain 2026-12-31. Other rows are current.
+Judging as of 2027-01-01; status: complete.
 
 ### 🏆 Leaders
 
@@ -19,8 +19,8 @@ Judging update pending. Judging rows retain 2026-12-31. Other rows are current.
 |---|---|---:|---:|---:|---:|---:|
 | Ed Selection | gemini-helium | **83.0/100** | 62.1/100 | 32.0/100 | 83.0/100 | 7 |
 | Selection SD | Sonnet 5.5 | **5.4** | 10.2 | 5.4 | 18.5 | 7 |
-| Editorial Score | gpt-6-3-astra | **3.44/5** | 2.88/5 | 2.11/5 | 3.44/5 | 7 |
-| Ed Score SD | GPT-6 Astra | **0.1** | 0.3 | 0.1 | 0.6 | 7 |
+| Editorial Score | gpt-6-3-astra | **3.50/5** | 2.89/5 | 2.33/5 | 3.50/5 | 7 |
+| Ed Score SD | Opus 5.5 | **0.1** | 0.3 | 0.1 | 0.7 | 7 |
 | Lowest Cost | muse-ember-1-1 | **$0.02** | $1.77 | $0.02 | $9.01 | 5 |
 | Run Time | muse-glimmer-1-5 | **1m 38s** | 7m 08s | 1m 38s | 20m 48s | 5 |
 | Token Usage | gpt-6-3-astra | **1,142,909** | 5,029,304 | 1,142,909 | 10,156,806 | 7 |
@@ -35,8 +35,8 @@ Judging update pending. Judging rows retain 2026-12-31. Other rows are current.
 |---|---|---:|---:|---:|---:|---:|
 | Ed Selection | beam-1-0 | **32.0/100** | 62.1/100 | 32.0/100 | 83.0/100 | 7 |
 | Selection SD | MiniMax M3.1 Flash | **18.5** | 10.2 | 5.4 | 18.5 | 7 |
-| Editorial Score | beam-1-0 | **2.11/5** | 2.88/5 | 2.11/5 | 3.44/5 | 7 |
-| Ed Score SD | Haiku 5.5 | **0.6** | 0.3 | 0.1 | 0.6 | 7 |
+| Editorial Score | GPT-6.1 Terra | **2.33/5** | 2.89/5 | 2.33/5 | 3.50/5 | 7 |
+| Ed Score SD | beam-1-0 | **0.7** | 0.3 | 0.1 | 0.7 | 7 |
 | Highest Cost | Fable 5.1 | **$9.01** | $1.77 | $0.02 | $9.01 | 7 |
 | Run Time | Gemini 4 Carbon | **20m 48s** | 7m 08s | 1m 38s | 20m 48s | 7 |
 | Token Usage | Qwen4 Max | **10,156,806** | 5,029,304 | 1,142,909 | 10,156,806 | 7 |
